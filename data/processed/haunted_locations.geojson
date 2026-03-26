@@ -1,0 +1,1685 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Haunted Locations in Spain",
+    "description": "Comprehensive dataset of haunted buildings, ghost villages, and paranormal phenomena across Spain. Compiled from published sources, paranormal investigation reports, and folklore.",
+    "generated": "2026-03-26T15:00:56.652543Z",
+    "count": 51
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.54,
+          36.72
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-001",
+        "name": "Cortijo Jurado",
+        "name_es": "Cortijo Jurado",
+        "category": "haunted_building",
+        "description": "19th-century country estate considered the most haunted house in Spain. Reports include screams, apparitions, bloodstains that reappear, and claims of ritual murders in its basement. Multiple paranormal investigation teams have documented anomalous activity.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Cortijo Jurado — España Fascinante",
+            "url": "https://www.espanafascinante.com/que-ver/cortijo-jurado-malaga/",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "most_haunted",
+          "abandoned",
+          "screams",
+          "apparitions",
+          "andalusia"
+        ],
+        "date": "1850",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75,
+          41.3
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-002",
+        "name": "Ghost Village of Belchite",
+        "name_es": "Pueblo Viejo de Belchite",
+        "category": "haunted_village",
+        "description": "Ruins of the original town destroyed during the Battle of Belchite in the Spanish Civil War (August-September 1937). Left as a memorial. Visitors report hearing screams, footsteps, and seeing shadowy figures among the ruins. Thousands died here.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Belchite — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Belchite",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "civil_war",
+          "ruins",
+          "abandoned_village",
+          "battle_site",
+          "aragon"
+        ],
+        "date": "1937-08",
+        "date_precision": "month"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.38,
+          37.72
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-001",
+        "name": "Bélmez Faces",
+        "name_es": "Las Caras de Bélmez",
+        "category": "paranormal_phenomenon",
+        "description": "In August 1971, María Gómez Cámara noticed a face-like image forming on her kitchen floor. When destroyed and re-cemented, new faces appeared. Investigated by parapsychologists including Germán de Argumosa. Floor was excavated revealing medieval human remains. Considered one of the best-documented paranormal cases in Spain.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Bélmez Faces — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/B%C3%A9lmez_faces",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Iker Jiménez — Caras de Bélmez investigation",
+            "url": "https://www.ikerjimenez.com",
+            "type": "research"
+          }
+        ],
+        "tags": [
+          "faces",
+          "poltergeist",
+          "investigated",
+          "famous",
+          "andalusia"
+        ],
+        "date": "1971-08-23",
+        "date_precision": "day"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.22,
+          37.94
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-003",
+        "name": "Castillo de Lopera",
+        "name_es": "Castillo de Lopera",
+        "category": "haunted_building",
+        "description": "Knights Templar castle dating to the 13th century. Legend holds that ghostly Templar knights can be seen patrolling the battlements at night. Some visitors report cold spots and an overwhelming sense of being watched.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillos encantados de España",
+            "url": "https://www.espanafascinante.com/que-ver/castillos-encantados-espana/",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "templar",
+          "castle",
+          "medieval",
+          "andalusia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69,
+          40.42
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-004",
+        "name": "Palacio de Linares",
+        "name_es": "Palacio de Linares",
+        "category": "haunted_building",
+        "description": "Opulent 19th-century palace at Plaza de Cibeles, now Casa de América. Legend says the Marquis of Linares unknowingly married his half-sister and their daughter was murdered to hide the scandal. In 1990 a paranormal investigation recorded an EVP whispering 'Mamá, mamá.' The recording attracted international media attention.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Palacio de Linares — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Palacio_de_Linares",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "palace",
+          "evp",
+          "madrid",
+          "investigated",
+          "famous"
+        ],
+        "date": "1990",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.49,
+          37.41
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-005",
+        "name": "Palace of the Counts of Benavente (Belén de Lucena)",
+        "name_es": "Palacio de los Condes de Benavente (Belén de Lucena)",
+        "category": "haunted_building",
+        "description": "Aristocratic palace in Lucena with reports of spectral figures in period dress, doors opening on their own, and unexplained sounds. Local legend links the hauntings to a noble family tragedy.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Palacios encantados de Andalucía",
+            "url": "https://www.espanafascinante.com",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "palace",
+          "aristocratic",
+          "andalusia",
+          "lucena"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.68,
+          41.91
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-006",
+        "name": "Castle of Cardona",
+        "name_es": "Castillo de Cardona",
+        "category": "haunted_building",
+        "description": "Medieval fortress now a Parador hotel. Guests and staff report sightings of a spectral woman in white — believed to be Adalés, daughter of Duke Ferran of Cardona, who was supposedly locked in a tower to prevent her marriage. Room 712 is reputed to be the most haunted.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Parador de Cardona — haunted room",
+            "url": "https://www.parador.es/es/paradores/parador-de-cardona",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "castle",
+          "parador",
+          "hotel",
+          "catalonia",
+          "white_lady"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0817,
+          41.3803
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-007",
+        "name": "Monastery of Poblet",
+        "name_es": "Monasterio de Poblet",
+        "category": "haunted_building",
+        "description": "UNESCO World Heritage Cistercian monastery founded in 1151. Ghostly monks have been reported walking the cloisters at night. Some visitors describe Gregorian chanting with no identifiable source.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Monasterio de Poblet — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Poblet_Monastery",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "monastery",
+          "monks",
+          "cistercian",
+          "unesco",
+          "catalonia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0158,
+          41.5685
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-008",
+        "name": "Hospital del Tòrax",
+        "name_es": "Hospital del Tòrax",
+        "category": "haunted_building",
+        "description": "Abandoned tuberculosis sanatorium built in 1952, closed in 1997. Hundreds of patients died here. Paranormal investigators report shadow figures, screams, and equipment malfunctions. One of the most visited abandoned sites in Spain by urban explorers and paranormal teams.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Hospital del Tòrax — Atlas Obscura",
+            "url": "https://www.atlasobscura.com/places/hospital-del-torax",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned",
+          "hospital",
+          "tuberculosis",
+          "catalonia",
+          "urban_exploration"
+        ],
+        "date": "1952",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.68,
+          42.82
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-009",
+        "name": "Ghost Village of Ochate",
+        "name_es": "Pueblo de Ochate",
+        "category": "haunted_village",
+        "description": "Abandoned village in an enclave of Burgos within the Basque Country. Reports include mysterious lights, compass anomalies, photographic anomalies, and radio interference. Three epidemics wiped out the population in the 19th century (smallpox 1860, typhus 1871, cholera 1880s). Known as the 'Spanish Bermuda Triangle' in paranormal literature.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Ochate — misterios de España",
+            "url": "https://www.espanafascinante.com/que-ver/ochate-pueblo-maldito-burgos/",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned_village",
+          "lights",
+          "epidemics",
+          "basque_country",
+          "bermuda_triangle"
+        ],
+        "date": "1980",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.92,
+          41.3
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-010",
+        "name": "Castle of La Mota",
+        "name_es": "Castillo de la Mota",
+        "category": "haunted_building",
+        "description": "15th-century castle where Queen Isabella I of Castile spent significant time. Legend says her ghost walks the ramparts. The castle also served as a state prison; anguished cries are reported from the dungeons.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de la Mota — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_la_Mota",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "queen_isabella",
+          "prison",
+          "castile_leon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4065,
+          43.3861
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-011",
+        "name": "Tower of Hercules Legends",
+        "name_es": "Torre de Hércules — Leyendas",
+        "category": "haunted_building",
+        "description": "Ancient Roman lighthouse, UNESCO World Heritage Site. According to legend, Hercules slew the giant tyrant Geryon here and buried his head beneath the tower. Locals report ghostly lights and the sound of clashing weapons on stormy nights.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Tower of Hercules — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tower_of_Hercules",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "lighthouse",
+          "roman",
+          "unesco",
+          "galicia",
+          "legend"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2924,
+          43.3875
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-012",
+        "name": "Cemetery of Comillas",
+        "name_es": "Cementerio de Comillas",
+        "category": "haunted_building",
+        "description": "Gothic cemetery on a hill overlooking the sea, built over the ruins of a medieval church. Features a dramatic winged angel statue by Josep Llimona. Visitors report ghostly figures among the tombs and an oppressive atmosphere, especially at dusk.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Cementerio de Comillas",
+            "url": "https://www.turismodecantabria.com/disfrutala/que-visitar/173-cementerio-de-comillas",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "cemetery",
+          "gothic",
+          "cantabria",
+          "angel_statue"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.641,
+          42.798
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-013",
+        "name": "Sanatorio de Agramonte",
+        "name_es": "Sanatorio de Agramonte",
+        "category": "haunted_building",
+        "description": "Abandoned tuberculosis sanatorium in the mountains of Navarra, built in the 1930s. Hundreds of patients died within its walls. Paranormal teams report shadow figures, sudden temperature drops, and EVP recordings. Frequent destination for ghost-hunting groups.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Sanatorio de Agramonte — Lugares Abandonados",
+            "url": "https://www.lugaresabandonados.com/sanatorio-de-agramonte",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned",
+          "sanatorium",
+          "tuberculosis",
+          "navarra"
+        ],
+        "date": "1930",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8,
+          38.09
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-002",
+        "name": "Casa Consistorial de Cehegín Poltergeist",
+        "name_es": "Poltergeist de la Casa Consistorial de Cehegín",
+        "category": "paranormal_phenomenon",
+        "description": "Cehegín's town hall experienced sustained poltergeist activity including objects moving, doors slamming, and electrical disturbances. Municipal workers and elected officials witnessed events. A priest was called to perform a blessing.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Fenómenos paranormales en Cehegín",
+            "url": "https://www.laverdad.es",
+            "type": "newspaper"
+          }
+        ],
+        "tags": [
+          "poltergeist",
+          "town_hall",
+          "murcia",
+          "official_witnesses"
+        ],
+        "date": "2000",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.75,
+          40.26
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-014",
+        "name": "Ghost Village of Granadilla",
+        "name_es": "Pueblo de Granadilla",
+        "category": "haunted_village",
+        "description": "Medieval walled village evacuated in 1965 when the Gabriel y Galán reservoir was built. Though the waters never reached the town, it was never repopulated. Visitors report an eerie silence, shadowy figures in doorways, and the sound of children playing.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Granadilla — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Granadilla_(%C3%81vila)",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "abandoned_village",
+          "reservoir",
+          "medieval",
+          "extremadura"
+        ],
+        "date": "1965",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.166,
+          41.3635
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-015",
+        "name": "Castle of Montjuïc",
+        "name_es": "Castillo de Montjuïc",
+        "category": "haunted_building",
+        "description": "Military fortress used as a political prison and execution site, particularly during and after the Spanish Civil War. Thousands were imprisoned, tortured, and executed here, including Catalan president Lluís Companys in 1940. Guards and visitors report anguished screams at night and cold spots.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Castillo de Montjuïc — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Montju%C3%AFc_Castle",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "prison",
+          "civil_war",
+          "executions",
+          "catalonia",
+          "barcelona"
+        ],
+        "date": "1940",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1558,
+          40.6422
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-016",
+        "name": "Valley of the Fallen (Cuelgamuros)",
+        "name_es": "Valle de los Caídos (Cuelgamuros)",
+        "category": "haunted_building",
+        "description": "Monumental basilica and mass burial site containing the remains of over 33,000 Civil War dead from both sides. Built by political prisoners, many of whom died during construction. Visitors describe an overwhelming heaviness, whispers, and cold drafts with no apparent source.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Valley of the Fallen — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Valley_of_the_Fallen",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "mass_grave",
+          "civil_war",
+          "basilica",
+          "madrid",
+          "memorial"
+        ],
+        "date": "1959",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6498,
+          42.481
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-017",
+        "name": "Royal Palace of Olite",
+        "name_es": "Palacio Real de Olite",
+        "category": "haunted_building",
+        "description": "13th-15th century royal palace, one of the most luxurious medieval palaces in Europe. Legends tell of ghostly royals in the galleries and a spectral lady who appears in the tower windows at dawn. Unexplained footsteps have been reported by Parador staff.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Palacio de Olite — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Palacio_Real_de_Olite",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "palace",
+          "medieval",
+          "navarra",
+          "parador"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6517,
+          40.3825
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-003",
+        "name": "Vallecas Haunted House",
+        "name_es": "Casa Encantada de Vallecas",
+        "category": "paranormal_phenomenon",
+        "description": "In November 1990, police responded to a call from a family in the Vallecas district of Madrid. Officers witnessed a crucifix violently torn from a wall, doors opening by themselves, and brown stains appearing on a table. The official police report, filed by Inspector José Pedro Negri, confirms unexplained phenomena — making this one of the only cases in Spain where paranormal activity is documented in an official police report.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Expediente Vallecas — Cuarto Milenio",
+            "url": "https://www.cuatro.com/cuarto-milenio/",
+            "type": "television"
+          },
+          {
+            "title": "Vallecas case — Iker Jiménez",
+            "url": "https://www.ikerjimenez.com",
+            "type": "research"
+          }
+        ],
+        "tags": [
+          "poltergeist",
+          "police_report",
+          "madrid",
+          "famous",
+          "investigated",
+          "official_documentation"
+        ],
+        "date": "1990-11",
+        "date_precision": "month"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.75,
+          42.0
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-018",
+        "name": "Palace of the Counts of Benavente (Zamora)",
+        "name_es": "Palacio de los Condes de Benavente (Zamora)",
+        "category": "haunted_building",
+        "description": "Medieval palace in Benavente with reports of spectral figures, cold spots, and doors that open and close on their own. The tower is said to be haunted by a former count who died under mysterious circumstances.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo-Palacio de los Condes de Benavente",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_Benavente",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "palace",
+          "castle",
+          "castile_leon",
+          "zamora"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5336,
+          41.7908
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-019",
+        "name": "Castle of Montsoriu",
+        "name_es": "Castillo de Montsoriu",
+        "category": "haunted_building",
+        "description": "Imposing 10th-century castle in the Montseny mountains, one of the largest Gothic castles in Catalonia. Associated with legends of the Cabrera viscounts. Visitors report apparitions of medieval knights and horses, and strange mists that form around the ruins.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Montsoriu — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_Montsoriu",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "gothic",
+          "medieval",
+          "catalonia",
+          "girona"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7014,
+          37.6714
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-020",
+        "name": "Castle and Hotel of Lorca",
+        "name_es": "Castillo de Lorca",
+        "category": "haunted_building",
+        "description": "Medieval fortress complex dating to the 9th century. Now partly a Parador hotel. Staff and guests report unexplained noises, spectral figures in the towers, and the scent of incense in the Jewish quarter ruins.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Lorca — turismo",
+            "url": "https://www.lorcatallerdeltiempo.es",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "castle",
+          "parador",
+          "medieval",
+          "murcia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664,
+          40.9612
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-021",
+        "name": "Cave of Salamanca",
+        "name_es": "Cueva de Salamanca",
+        "category": "haunted_building",
+        "description": "According to medieval legend, this underground chamber beneath the old church of San Cebrián was a school of black magic run by the Devil himself. Students supposedly included the Marquis of Villena. Cervantes referenced it. The crypt is associated with necromancy and witchcraft traditions.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Cueva de Salamanca — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Cueva_de_Salamanca",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "cave",
+          "witchcraft",
+          "devil",
+          "legend",
+          "medieval",
+          "castile_leon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1717,
+          42.635
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-022",
+        "name": "Monastery of Leyre",
+        "name_es": "Monasterio de Leyre",
+        "category": "haunted_building",
+        "description": "Ancient Benedictine monastery dating to the 9th century, burial site of early Navarrese kings. Monks report hearing plainchant when no services are being held, and seeing hooded figures in the Romanesque crypt — believed to be the spirits of medieval monks.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Monasterio de Leyre — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Monasterio_de_Leyre",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "monastery",
+          "benedictine",
+          "crypt",
+          "navarra",
+          "medieval"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8825,
+          41.2992
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-023",
+        "name": "Alhama de Aragón Spa Resort",
+        "name_es": "Balneario de Alhama de Aragón",
+        "category": "haunted_building",
+        "description": "Historic thermal spa resort with underground lake. Guests and staff report spectral sightings in the older wings, including a woman in 19th-century dress who vanishes near the thermal caves.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Balneario Alhama de Aragón",
+            "url": "https://www.balnearioalhama.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "spa",
+          "thermal_springs",
+          "aragon",
+          "ghost_woman"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7017,
+          39.5622
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-024",
+        "name": "Castle of Belmonte",
+        "name_es": "Castillo de Belmonte",
+        "category": "haunted_building",
+        "description": "15th-century castle associated with the Marquis of Villena, rumored practitioner of alchemy and black magic. Legend says his ghost still wanders the chambers, carrying out arcane experiments. Used as a film location for El Cid (1961).",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Belmonte — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_Belmonte",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "alchemy",
+          "villena",
+          "castile_la_mancha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4597,
+          36.8381
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-004",
+        "name": "Casa de los Truenos",
+        "name_es": "Casa de los Truenos",
+        "category": "paranormal_phenomenon",
+        "description": "Abandoned mansion in Almería known for its unexplained thunderous noises heard from within, even on clear nights. Local legend attributes the sounds to a cursed family whose violent history reverberates through the walls.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Misterios de Almería",
+            "url": "https://www.espanafascinante.com",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned",
+          "thunder",
+          "almeria",
+          "andalusia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2756,
+          42.6305
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-025",
+        "name": "Ghost Village of Búbal",
+        "name_es": "Pueblo Abandonado de Búbal",
+        "category": "haunted_village",
+        "description": "Village partially submerged by the Búbal Reservoir in the Aragonese Pyrenees. When water levels drop, ruins of the old village emerge. Locals report seeing lights and hearing church bells from beneath the water. The cemetery was relocated but some believe not all remains were moved.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Pueblos abandonados del Pirineo",
+            "url": "https://www.turismodeobservacion.com",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned_village",
+          "reservoir",
+          "submerged",
+          "aragon",
+          "pyrenees"
+        ],
+        "date": "1971",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2256,
+          43.3289
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-026",
+        "name": "Pazo de Meirás",
+        "name_es": "Pazo de Meirás",
+        "category": "haunted_building",
+        "description": "Historic manor house originally owned by writer Emilia Pardo Bazán, later appropriated by Francisco Franco. Said to be haunted by Pardo Bazán herself. Workers during restoration reported books flying off shelves and the smell of old perfume.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Pazo de Meirás — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Pazo_de_Meir%C3%A1s",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "manor",
+          "galicia",
+          "pardo_bazan",
+          "franco"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5964,
+          42.5448
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-027",
+        "name": "Castle of Ponferrada",
+        "name_es": "Castillo de Ponferrada",
+        "category": "haunted_building",
+        "description": "12th-century Knights Templar castle on the Camino de Santiago. Visitors and guards report seeing hooded figures in the keep, hearing swords clashing, and feeling sudden cold winds in sealed rooms. The Templars were dissolved in 1312 and local legend says their spirits guard hidden treasure.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Ponferrada — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ponferrada_Castle",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "templar",
+          "castle",
+          "camino_santiago",
+          "leon",
+          "castile_leon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7106,
+          40.4275
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-028",
+        "name": "Cuartel del Conde Duque",
+        "name_es": "Cuartel del Conde Duque",
+        "category": "haunted_building",
+        "description": "18th-century military barracks now a cultural center. Staff report spectral soldiers in period uniforms, unexplained footsteps in empty corridors, and the sound of drums at night. The basement archives are considered particularly active.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Conde Duque Centro Cultural",
+            "url": "https://www.condeduquemadrid.es",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "barracks",
+          "military",
+          "cultural_center",
+          "madrid"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1192,
+          40.9467
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-029",
+        "name": "Casa de los Picos",
+        "name_es": "Casa de los Picos",
+        "category": "haunted_building",
+        "description": "15th-century mansion with a distinctive diamond-pointed facade. Local legend says the unusual stonework was designed to ward off evil spirits, and that the house was cursed by a Moorish sorcerer. Strange sounds are reported on winter nights.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Casa de los Picos — Segovia turismo",
+            "url": "https://www.turismodesegovia.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "mansion",
+          "medieval",
+          "segovia",
+          "castile_leon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6884,
+          40.4254
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-030",
+        "name": "Wax Museum — Passage of Terror",
+        "name_es": "Museo de Cera — Pasaje del Terror",
+        "category": "haunted_building",
+        "description": "Madrid's wax museum and its adjacent Passage of Terror. Staff have reported wax figures being found in different positions overnight, cold spots, and electrical anomalies. Some attribute this to the building's history as an aristocratic residence.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Museo de Cera de Madrid",
+            "url": "https://www.museoceramadrid.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "museum",
+          "wax_museum",
+          "madrid"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6397,
+          41.0686
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-031",
+        "name": "Castle of Sigüenza",
+        "name_es": "Castillo de Sigüenza",
+        "category": "haunted_building",
+        "description": "12th-century castle now a Parador hotel. The ghost of Doña Blanca de Borbón, imprisoned and murdered here by order of King Pedro I 'The Cruel' in 1361, is said to appear as a white figure near the tower. Guests have reported hearing sobbing.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Parador de Sigüenza",
+            "url": "https://www.parador.es/es/paradores/parador-de-siguenza",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "castle",
+          "parador",
+          "medieval",
+          "guadalajara",
+          "castile_la_mancha",
+          "white_lady"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1897,
+          41.4353
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-032",
+        "name": "Cemetery of Sant Andreu",
+        "name_es": "Cementerio de Sant Andreu",
+        "category": "haunted_building",
+        "description": "Historic cemetery in the Sant Andreu district of Barcelona. Night watchmen have reported spectral figures, cold spots, and the sound of whispering among the older graves dating to the 19th century.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Cementerios de Barcelona",
+            "url": "https://www.barcelonaturisme.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "cemetery",
+          "barcelona",
+          "catalonia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1,
+          42.13
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-033",
+        "name": "Ghost Village of Turruncún",
+        "name_es": "Pueblo Abandonado de Turruncún",
+        "category": "haunted_village",
+        "description": "Abandoned village in La Rioja depopulated during the rural exodus of the 1960s-70s. Hikers report hearing church bells, seeing lights in empty buildings at night, and an oppressive sensation when exploring the ruins.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Pueblos abandonados de La Rioja",
+            "url": "https://www.lariojaturismo.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "abandoned_village",
+          "la_rioja",
+          "rural_exodus"
+        ],
+        "date": "1970",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.4083,
+          40.3575
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-034",
+        "name": "Castle of Peñíscola — Pope Luna's Ghost",
+        "name_es": "Castillo de Peñíscola — El Fantasma del Papa Luna",
+        "category": "haunted_building",
+        "description": "Templar castle where antipope Benedict XIII ('Papa Luna') spent his last years in exile and died in 1423. His ghost is said to roam the corridors, still stubbornly refusing to renounce his claim to the papacy. Guards report hearing Latin prayers at night.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Peñíscola — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_Pe%C3%B1%C3%ADscola",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "templar",
+          "antipope",
+          "papa_luna",
+          "castellon",
+          "valencia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0556,
+          36.8458
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-035",
+        "name": "Cortijo El Fraile — Blood Wedding Site",
+        "name_es": "Cortijo El Fraile — Bodas de Sangre",
+        "category": "haunted_building",
+        "description": "Abandoned farmstead where the real-life events that inspired Federico García Lorca's 'Blood Wedding' took place. On July 22, 1928, a bride eloped with her cousin on the eve of her wedding; the groom's brother pursued them and killed the cousin. Visitors report hearing a woman weeping and seeing a figure in a wedding dress.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Cortijo El Fraile — Crimen de Níjar",
+            "url": "https://es.wikipedia.org/wiki/Crimen_de_N%C3%ADjar",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "lorca",
+          "blood_wedding",
+          "murder",
+          "almeria",
+          "andalusia"
+        ],
+        "date": "1928-07-22",
+        "date_precision": "day"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6403,
+          42.3247
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-036",
+        "name": "San Simón Island — Civil War Prison",
+        "name_es": "Isla de San Simón",
+        "category": "haunted_building",
+        "description": "Small island in the Ría de Vigo used as a concentration camp during and after the Spanish Civil War (1936-1943). Thousands of Republican prisoners were held in appalling conditions; many died or were executed. Now a cultural venue, but workers report ghostly figures, sounds of suffering, and cold zones.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Isla de San Simón — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Isla_de_San_Sim%C3%B3n",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "island",
+          "civil_war",
+          "prison_camp",
+          "galicia",
+          "pontevedra"
+        ],
+        "date": "1936",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6869,
+          42.5089
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-037",
+        "name": "Monastery of San Juan de la Peña",
+        "name_es": "Monasterio de San Juan de la Peña",
+        "category": "haunted_building",
+        "description": "Ancient monastery built into a cliff face, burial site of Aragonese kings. Legends associate it with the Holy Grail. Monks have reported ghostly chanting echoing through the Romanesque cloister and shadowy figures in the royal pantheon.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "San Juan de la Peña — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Monastery_of_San_Juan_de_la_Pe%C3%B1a",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "monastery",
+          "cliff",
+          "holy_grail",
+          "aragon",
+          "royal_pantheon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0167,
+          42.6167
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-038",
+        "name": "Abandoned Village of Amendoeira (Ruesta)",
+        "name_es": "Pueblo Abandonado de Ruesta",
+        "category": "haunted_village",
+        "description": "Medieval village on the Camino de Santiago evacuated when the Yesa Reservoir was built. Though it sits above the waterline, it was never repopulated. Pilgrims report ghostly processions on the old path and hearing a bell toll from the ruined church.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Ruesta — Camino de Santiago",
+            "url": "https://www.caminodesantiago.gal",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "abandoned_village",
+          "camino_santiago",
+          "reservoir",
+          "aragon"
+        ],
+        "date": "1960",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5214,
+          41.2142
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-039",
+        "name": "Castillo de Coca",
+        "name_es": "Castillo de Coca",
+        "category": "haunted_building",
+        "description": "Stunning 15th-century Mudéjar castle. The ghost of the Infante Don Juan is said to haunt the castle, murdered by his brother King Pedro I. Visitors report hearing dragging chains in the dungeon and seeing a pale figure at the highest window.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Coca — Wikipedia",
+            "url": "https://es.wikipedia.org/wiki/Castillo_de_Coca",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "castle",
+          "mudejar",
+          "segovia",
+          "castile_leon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5383,
+          43.2697
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-005",
+        "name": "Zugarramurdi Witch Caves",
+        "name_es": "Cuevas de Zugarramurdi",
+        "category": "paranormal_phenomenon",
+        "description": "Site of the 1610 Logroño witch trials, the largest witch trial in Spanish history. 31 people were accused and 11 burned. The large natural cave was said to host akelarre (witches' sabbaths). Visitors report strange sensations, whispers, and the smell of burning inside the cave.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Zugarramurdi — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Zugarramurdi",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Museo de las Brujas",
+            "url": "https://www.turismo.navarra.es",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "witchcraft",
+          "cave",
+          "witch_trials",
+          "inquisition",
+          "navarra",
+          "basque"
+        ],
+        "date": "1610",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5164,
+          42.7517
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-040",
+        "name": "Abandoned Canfranc International Railway Station",
+        "name_es": "Estación Internacional de Canfranc",
+        "category": "haunted_building",
+        "description": "Massive Art Deco railway station opened in 1928, closed in 1970. At 241m long, it was one of Europe's largest stations. Used for Nazi gold smuggling in WWII. Its vast empty halls echo with unexplained sounds; night visitors report seeing figures in 1940s clothing on the platforms.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Canfranc station — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Canfranc_International_railway_station",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "railway",
+          "abandoned",
+          "art_deco",
+          "wwii",
+          "aragon",
+          "pyrenees"
+        ],
+        "date": "1970",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1475,
+          40.5893
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-041",
+        "name": "El Escorial — Royal Monastery",
+        "name_es": "Real Monasterio de El Escorial",
+        "category": "haunted_building",
+        "description": "Philip II's massive 16th-century monastery-palace. Multiple ghosts are reported: Philip II himself, seen shuffling through corridors in black; a ghostly black dog (El Perro del Escorial) heard howling before royal deaths; and spectral monks in the Royal Crypt where 26 kings and queens are buried.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "El Escorial — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/El_Escorial",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "monastery",
+          "palace",
+          "royal",
+          "philip_ii",
+          "madrid",
+          "unesco"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2128,
+          42.4975
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-042",
+        "name": "Castle of Sos del Rey Católico",
+        "name_es": "Castillo de Sos del Rey Católico",
+        "category": "haunted_building",
+        "description": "Birthplace of Ferdinand II of Aragon. The medieval town and castle ruins are associated with ghostly sightings of a queen in mourning dress. The Jewish quarter's narrow streets are said to produce whispers with no identifiable source.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Sos del Rey Católico — turismo",
+            "url": "https://www.sosdelreycatolico.com",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "castle",
+          "medieval",
+          "ferdinand_ii",
+          "aragon",
+          "jewish_quarter"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.2367,
+          28.1125
+        ]
+      },
+      "properties": {
+        "id": "PARA-ES-006",
+        "name": "Garajonay Forest — Silbo and Spirits",
+        "name_es": "Bosque de Garajonay — Silbidos y Espíritus",
+        "category": "paranormal_phenomenon",
+        "description": "Ancient laurel forest on La Gomera (Canary Islands), UNESCO World Heritage Site. Named after the Guanche legend of Gara and Jonay, star-crossed lovers. The perpetual mist and eerie silence inspire reports of ghostly voices, mysterious silhouettes, and the sensation of being followed. The pre-Hispanic Guanche considered it sacred.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Garajonay National Park — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Garajonay_National_Park",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": [
+          "forest",
+          "canary_islands",
+          "guanche",
+          "unesco",
+          "mist",
+          "sacred"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.07,
+          43.39
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-043",
+        "name": "Bellavista Sanatorium (Asturias)",
+        "name_es": "Sanatorio de Bellavista",
+        "category": "haunted_building",
+        "description": "Abandoned tuberculosis sanatorium in rural Asturias. Patients died in large numbers. Urban explorers report shadow figures, doors slamming in windless corridors, and equipment draining batteries inexplicably.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Sanatorio de Bellavista — Asturias",
+            "url": "https://www.lugaresabandonados.com",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned",
+          "sanatorium",
+          "tuberculosis",
+          "asturias"
+        ],
+        "date": "1940",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.325,
+          37.6167
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-044",
+        "name": "Baena Castle — Ghost of the Moor",
+        "name_es": "Castillo de Baena — El Fantasma del Moro",
+        "category": "haunted_building",
+        "description": "Medieval fortress overlooking Baena. Local legend tells of a Moorish lord who refused to leave after the Reconquista and was sealed within the walls. His ghost supposedly roams the battlements on moonless nights.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Castillo de Baena",
+            "url": "https://www.baenacultura.es",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "castle",
+          "moorish",
+          "reconquista",
+          "cordoba",
+          "andalusia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4158,
+          38.5092
+        ]
+      },
+      "properties": {
+        "id": "HAUNT-ES-045",
+        "name": "Abandoned Preventorio de Aguas de Busot",
+        "name_es": "Preventorio de Aguas de Busot",
+        "category": "haunted_building",
+        "description": "Massive abandoned sanatorium built in 1910 in the mountains near Alicante. Used as a children's tuberculosis preventorium during the Franco era. Many children died in harsh conditions. Paranormal investigators have recorded EVPs of children's voices and laughter in the empty wards.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Preventorio de Aguas de Busot",
+            "url": "https://www.atlasobscura.com/places/preventorio-de-aguas-de-busot",
+            "type": "article"
+          }
+        ],
+        "tags": [
+          "abandoned",
+          "sanatorium",
+          "children",
+          "tuberculosis",
+          "alicante",
+          "valencia"
+        ],
+        "date": "1940",
+        "date_precision": "decade"
+      }
+    }
+  ]
+}

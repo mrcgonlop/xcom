@@ -1,0 +1,3803 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Ley Line Candidates — Spain",
+    "description": "Statistically tested ley line candidates across Spain. Each line connects two high-confidence ancient monument anchor points with additional aligned features from paranormal, ancient, and geological layers. Tolerance band: ±500m. Monte Carlo simulations: 5000. P-value threshold: 0.05.",
+    "generated": "2026-03-26T18:22:15.434417Z",
+    "count": 30
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-001",
+        "rank": 1,
+        "name": "Alignment: Dolmen de Menga Gallery Entrance — Cueva de Nerja",
+        "anchor_a": {
+          "id": "ANCH-ES-041",
+          "name": "Dolmen de Menga Gallery Entrance",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-057",
+          "name": "Cueva de Nerja",
+          "category": "cave_site"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 281.9
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 363.1
+          },
+          {
+            "id": "ANCH-ES-038",
+            "name": "Cueva de Nerja (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 281.9
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.9,
+        "bearing": 108.5,
+        "p_value": 0.0,
+        "sigma": 34.01,
+        "mean_random_aligned": 0.04,
+        "score": 145.02,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-002",
+        "rank": 2,
+        "name": "Alignment: Cueva de Nerja (megalithic context) — Dolmen de Menga Gallery Entrance",
+        "anchor_a": {
+          "id": "ANCH-ES-038",
+          "name": "Cueva de Nerja (megalithic context)",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-041",
+          "name": "Dolmen de Menga Gallery Entrance",
+          "category": "megalithic"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 281.9
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 363.1
+          },
+          {
+            "id": "ANCH-ES-057",
+            "name": "Cueva de Nerja",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 281.9
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.9,
+        "bearing": 288.9,
+        "p_value": 0.0,
+        "sigma": 30.45,
+        "mean_random_aligned": 0.05,
+        "score": 134.35,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.6,
+            42.87
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -7.65,
+            43.0
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-003",
+        "rank": 3,
+        "name": "Alignment: Santiago de Compostela Cathedral — Cathedral of Lugo",
+        "anchor_a": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-114",
+          "name": "Cathedral of Lugo",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 100.0
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 123.4
+          },
+          {
+            "id": "ANCH-ES-104",
+            "name": "Santa Eulalia de Boveda",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 171.9
+          },
+          {
+            "id": "ANCH-ES-141",
+            "name": "Dolmen de Mina de Parxubeira",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 191.8
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 81.4,
+        "bearing": 79.4,
+        "p_value": 0.0,
+        "sigma": 25.28,
+        "mean_random_aligned": 0.06,
+        "score": 116.85,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5333,
+            36.9567
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.84,
+            36.85
+          ],
+          [
+            -5.28,
+            36.69
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-004",
+        "rank": 4,
+        "name": "Alignment: Dolmen de Menga Gallery Entrance — Cueva de La Pileta",
+        "anchor_a": {
+          "id": "ANCH-ES-041",
+          "name": "Dolmen de Menga Gallery Entrance",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-054",
+          "name": "Cueva de La Pileta",
+          "category": "cave_site"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 357.6
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 464.3
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 464.3
+          },
+          {
+            "id": "ANCH-ES-003",
+            "name": "Tholos de El Romeral",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 83.8
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 357.6
+          },
+          {
+            "id": "GEO-ES-031",
+            "name": "Carratraca Sulfur Springs",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 258.7
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 71.2,
+        "bearing": 246.2,
+        "p_value": 0.0,
+        "sigma": 24.97,
+        "mean_random_aligned": 0.06,
+        "score": 115.92,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-005",
+        "rank": 5,
+        "name": "Alignment: Dolmen de Menga — Cueva de Nerja",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-057",
+          "name": "Cueva de Nerja",
+          "category": "cave_site"
+        },
+        "point_count": 7,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-038",
+            "name": "Cueva de Nerja (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 358.5
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.6,
+        "bearing": 108.2,
+        "p_value": 0.0,
+        "sigma": 23.92,
+        "mean_random_aligned": 0.04,
+        "score": 110.77,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-006",
+        "rank": 6,
+        "name": "Alignment: Dolmen de Menga — Cueva de Nerja (megalithic context)",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-038",
+          "name": "Cueva de Nerja (megalithic context)",
+          "category": "megalithic"
+        },
+        "point_count": 7,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 358.5
+          },
+          {
+            "id": "ANCH-ES-057",
+            "name": "Cueva de Nerja",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.6,
+        "bearing": 108.2,
+        "p_value": 0.0,
+        "sigma": 23.15,
+        "mean_random_aligned": 0.05,
+        "score": 108.45,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-007",
+        "rank": 7,
+        "name": "Alignment: Dolmen de Viera — Cueva de Nerja",
+        "anchor_a": {
+          "id": "ANCH-ES-002",
+          "name": "Dolmen de Viera",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-057",
+          "name": "Cueva de Nerja",
+          "category": "cave_site"
+        },
+        "point_count": 7,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-038",
+            "name": "Cueva de Nerja (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 365.3
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.5,
+        "bearing": 108.2,
+        "p_value": 0.0,
+        "sigma": 22.47,
+        "mean_random_aligned": 0.05,
+        "score": 106.42,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ],
+          [
+            -3.85,
+            36.76
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-008",
+        "rank": 8,
+        "name": "Alignment: Dolmen de Viera — Cueva de Nerja (megalithic context)",
+        "anchor_a": {
+          "id": "ANCH-ES-002",
+          "name": "Dolmen de Viera",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-038",
+          "name": "Cueva de Nerja (megalithic context)",
+          "category": "megalithic"
+        },
+        "point_count": 7,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 6.7
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 365.3
+          },
+          {
+            "id": "ANCH-ES-057",
+            "name": "Cueva de Nerja",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "GEO-ES-059",
+            "name": "Nerja Caves",
+            "layer": "geology",
+            "category": "crystal_formation",
+            "distance_m": 0.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 65.5,
+        "bearing": 108.2,
+        "p_value": 0.0,
+        "sigma": 22.42,
+        "mean_random_aligned": 0.05,
+        "score": 106.25,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.85,
+            43.18
+          ],
+          [
+            -5.87,
+            41.64
+          ],
+          [
+            -3.7106,
+            40.4275
+          ],
+          [
+            -3.7118,
+            40.4194
+          ],
+          [
+            -3.71,
+            40.42
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.65,
+            40.39
+          ],
+          [
+            -2.81,
+            39.89
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-009",
+        "rank": 9,
+        "name": "Alignment: Dolmen de Dombate — Segobriga",
+        "anchor_a": {
+          "id": "ANCH-ES-016",
+          "name": "Dolmen de Dombate",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-067",
+          "name": "Segobriga",
+          "category": "fortified_settlement"
+        },
+        "point_count": 14,
+        "aligned_points": [
+          {
+            "id": "HAUNT-ES-003",
+            "name": "Casa de las Siete Chimeneas",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 415.3
+          },
+          {
+            "id": "HAUNT-ES-044",
+            "name": "Cuartel del Conde Duque",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 361.0
+          },
+          {
+            "id": "PARA-ES-020",
+            "name": "Teleportation of the Soldier of Manila",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 269.7
+          },
+          {
+            "id": "PARA-ES-010",
+            "name": "Vallecas Poltergeist Case",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 176.4
+          },
+          {
+            "id": "UFO-ES-111",
+            "name": "Multi-city UFO observations — Madrid, Toledo, Cuenca, Pamplona (1968)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-122",
+            "name": "Madrid UFO sighting — 24 January 1969",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-138",
+            "name": "Madrid UFO sighting (March 1975)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-167",
+            "name": "Madrid UFO sighting (March 1993)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-037",
+            "name": "Madrid region sightings (1990)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-055",
+            "name": "Madrid triangle UFO (2010)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 232.7
+          },
+          {
+            "id": "UFO-ES-061",
+            "name": "Starlink confusion reports across Spain (2020)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 232.7
+          },
+          {
+            "id": "ABAN-ES-024",
+            "name": "Salto de Castro (Ghost Village, Zamora)",
+            "layer": "abandoned",
+            "category": "abandoned_village",
+            "distance_m": 23.3
+          }
+        ],
+        "layers_represented": [
+          "abandoned",
+          "ancient",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 622.6,
+        "bearing": 124.0,
+        "p_value": 0.0,
+        "sigma": 17.51,
+        "mean_random_aligned": 0.45,
+        "score": 105.53,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.6,
+            42.87
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -7.65,
+            43.0
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -5.05,
+            43.31
+          ],
+          [
+            -5.05,
+            43.31
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-010",
+        "rank": 10,
+        "name": "Alignment: Santiago de Compostela Cathedral — Covadonga Basilica",
+        "anchor_a": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-100",
+          "name": "Covadonga Basilica",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-027",
+            "name": "Covadonga Cave Phenomena",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 325.6
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 122.2
+          },
+          {
+            "id": "ANCH-ES-104",
+            "name": "Santa Eulalia de Boveda",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 32.3
+          },
+          {
+            "id": "ANCH-ES-114",
+            "name": "Cathedral of Lugo",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 224.8
+          },
+          {
+            "id": "ANCH-ES-141",
+            "name": "Dolmen de Mina de Parxubeira",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 177.9
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 224.8
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 288.4,
+        "bearing": 79.2,
+        "p_value": 0.0,
+        "sigma": 17.24,
+        "mean_random_aligned": 0.21,
+        "score": 96.73,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.67,
+            43.42
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.6,
+            42.87
+          ],
+          [
+            -8.54,
+            42.88
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-011",
+        "rank": 11,
+        "name": "Alignment: Cueva de la Garma — Santiago de Compostela Cathedral",
+        "anchor_a": {
+          "id": "ANCH-ES-061",
+          "name": "Cueva de la Garma",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 11,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 333.7
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 125.7
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 109.8
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 109.8
+          },
+          {
+            "id": "ANCH-ES-114",
+            "name": "Cathedral of Lugo",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 432.0
+          },
+          {
+            "id": "ANCH-ES-141",
+            "name": "Dolmen de Mina de Parxubeira",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 218.5
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 432.0
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 96.4
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 400.8,
+        "bearing": 263.0,
+        "p_value": 0.0,
+        "sigma": 16.05,
+        "mean_random_aligned": 0.3,
+        "score": 95.14,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.6,
+            42.87
+          ],
+          [
+            -8.54,
+            42.88
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-012",
+        "rank": 12,
+        "name": "Alignment: Cueva de Altamira (megalithic context) — Santiago de Compostela Cathedral",
+        "anchor_a": {
+          "id": "ANCH-ES-034",
+          "name": "Cueva de Altamira (megalithic context)",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 358.3
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 125.8
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-114",
+            "name": "Cathedral of Lugo",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 456.5
+          },
+          {
+            "id": "ANCH-ES-141",
+            "name": "Dolmen de Mina de Parxubeira",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 220.0
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 456.5
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 206.3
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 364.1,
+        "bearing": 262.7,
+        "p_value": 0.0,
+        "sigma": 15.13,
+        "mean_random_aligned": 0.27,
+        "score": 90.4,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.6,
+            42.87
+          ],
+          [
+            -8.54,
+            42.88
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-013",
+        "rank": 13,
+        "name": "Alignment: Cueva de Altamira — Santiago de Compostela Cathedral",
+        "anchor_a": {
+          "id": "ANCH-ES-047",
+          "name": "Cueva de Altamira",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 358.3
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 125.8
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-114",
+            "name": "Cathedral of Lugo",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 456.5
+          },
+          {
+            "id": "ANCH-ES-141",
+            "name": "Dolmen de Mina de Parxubeira",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 220.0
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 456.5
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 206.3
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 364.1,
+        "bearing": 262.7,
+        "p_value": 0.0,
+        "sigma": 14.98,
+        "mean_random_aligned": 0.26,
+        "score": 89.95,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.55,
+            39.0
+          ],
+          [
+            -3.78,
+            40.38
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.6921,
+            40.4189
+          ],
+          [
+            -3.69,
+            40.42
+          ],
+          [
+            -3.6884,
+            40.4254
+          ],
+          [
+            -1.64,
+            41.36
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-014",
+        "rank": 14,
+        "name": "Alignment: Dolmen de Lacara — Bilbilis",
+        "anchor_a": {
+          "id": "ANCH-ES-026",
+          "name": "Dolmen de Lacara",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-097",
+          "name": "Bilbilis",
+          "category": "roman_over_ancient"
+        },
+        "point_count": 13,
+        "aligned_points": [
+          {
+            "id": "HAUNT-ES-002",
+            "name": "Palacio de Linares (Casa de América)",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 32.6
+          },
+          {
+            "id": "HAUNT-ES-020",
+            "name": "Palacio de Linares",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 42.4
+          },
+          {
+            "id": "HAUNT-ES-046",
+            "name": "Wax Museum — Passage of Terror",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 480.1
+          },
+          {
+            "id": "PARA-ES-015",
+            "name": "UMMO Letters and Aluche Landing",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 301.3
+          },
+          {
+            "id": "UFO-ES-111",
+            "name": "Multi-city UFO observations — Madrid, Toledo, Cuenca, Pamplona (1968)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-122",
+            "name": "Madrid UFO sighting — 24 January 1969",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-138",
+            "name": "Madrid UFO sighting (March 1975)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-167",
+            "name": "Madrid UFO sighting (March 1993)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-037",
+            "name": "Madrid region sightings (1990)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-055",
+            "name": "Madrid triangle UFO (2010)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 358.0
+          },
+          {
+            "id": "UFO-ES-061",
+            "name": "Starlink confusion reports across Spain (2020)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 358.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "paranormal"
+        ],
+        "layer_diversity": 2,
+        "distance_km": 493.3,
+        "bearing": 56.3,
+        "p_value": 0.0,
+        "sigma": 17.43,
+        "mean_random_aligned": 0.36,
+        "score": 88.3,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.56,
+            36.77
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.1558,
+            40.6422
+          ],
+          [
+            -4.1192,
+            40.9467
+          ],
+          [
+            -4.12,
+            40.95
+          ],
+          [
+            -4.12,
+            40.95
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-015",
+        "rank": 15,
+        "name": "Alignment: Dolmen de Viera — Segovia Aqueduct",
+        "anchor_a": {
+          "id": "ANCH-ES-002",
+          "name": "Dolmen de Viera",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-088",
+          "name": "Segovia Aqueduct",
+          "category": "roman_over_ancient"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "HAUNT-ES-032",
+            "name": "Valley of the Fallen (Cuelgamuros)",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 118.0
+          },
+          {
+            "id": "HAUNT-ES-045",
+            "name": "Casa de los Picos",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 98.2
+          },
+          {
+            "id": "PARA-ES-056",
+            "name": "Ball Lightning at Segovia House (1969)",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 82.6
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 82.6
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 286.5
+          },
+          {
+            "id": "ABAN-ES-005",
+            "name": "Cortijo Jurado (Haunted Estate, Malaga)",
+            "layer": "abandoned",
+            "category": "abandoned_building",
+            "distance_m": 449.2
+          }
+        ],
+        "layers_represented": [
+          "abandoned",
+          "ancient",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 446.0,
+        "bearing": 4.6,
+        "p_value": 0.0,
+        "sigma": 11.87,
+        "mean_random_aligned": 0.32,
+        "score": 78.6,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5333,
+            36.9567
+          ],
+          [
+            -1.86,
+            38.98
+          ],
+          [
+            1.25,
+            41.12
+          ],
+          [
+            1.25,
+            41.12
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-016",
+        "rank": 16,
+        "name": "Alignment: Dolmen de Menga — Cathedral of Tarragona",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-103",
+          "name": "Cathedral of Tarragona",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 197.1
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 79.9
+          },
+          {
+            "id": "ANCH-ES-003",
+            "name": "Tholos de El Romeral",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 85.2
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 427.2
+          },
+          {
+            "id": "ANCH-ES-089",
+            "name": "Tarraco (Tarragona)",
+            "layer": "ancient",
+            "category": "roman_over_ancient",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 197.1
+          },
+          {
+            "id": "GEO-ES-006",
+            "name": "Llanos de Albacete Aquifer",
+            "layer": "geology",
+            "category": "aquifer",
+            "distance_m": 1.1
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 682.9,
+        "bearing": 45.4,
+        "p_value": 0.0,
+        "sigma": 10.85,
+        "mean_random_aligned": 0.47,
+        "score": 77.55,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5333,
+            36.9567
+          ],
+          [
+            -1.86,
+            38.98
+          ],
+          [
+            1.25,
+            41.12
+          ],
+          [
+            1.25,
+            41.12
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-017",
+        "rank": 17,
+        "name": "Alignment: Dolmen de Menga — Tarraco (Tarragona)",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-089",
+          "name": "Tarraco (Tarragona)",
+          "category": "roman_over_ancient"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 197.1
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 79.9
+          },
+          {
+            "id": "ANCH-ES-003",
+            "name": "Tholos de El Romeral",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 85.2
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 427.2
+          },
+          {
+            "id": "ANCH-ES-103",
+            "name": "Cathedral of Tarragona",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 197.1
+          },
+          {
+            "id": "GEO-ES-006",
+            "name": "Llanos de Albacete Aquifer",
+            "layer": "geology",
+            "category": "aquifer",
+            "distance_m": 1.1
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 682.9,
+        "bearing": 45.4,
+        "p_value": 0.0,
+        "sigma": 10.84,
+        "mean_random_aligned": 0.48,
+        "score": 77.52,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.67,
+            43.42
+          ],
+          [
+            -3.7106,
+            40.4275
+          ],
+          [
+            -3.71,
+            40.42
+          ],
+          [
+            -3.7118,
+            40.4194
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.7038,
+            40.4168
+          ],
+          [
+            -3.74,
+            37.78
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-018",
+        "rank": 18,
+        "name": "Alignment: Cueva de la Garma — Oppidum de Puente Tablas",
+        "anchor_a": {
+          "id": "ANCH-ES-061",
+          "name": "Cueva de la Garma",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-076",
+          "name": "Oppidum de Puente Tablas",
+          "category": "fortified_settlement"
+        },
+        "point_count": 12,
+        "aligned_points": [
+          {
+            "id": "HAUNT-ES-003",
+            "name": "Casa de las Siete Chimeneas",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 334.1
+          },
+          {
+            "id": "HAUNT-ES-044",
+            "name": "Cuartel del Conde Duque",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 240.7
+          },
+          {
+            "id": "PARA-ES-020",
+            "name": "Teleportation of the Soldier of Manila",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 182.0
+          },
+          {
+            "id": "UFO-ES-111",
+            "name": "Multi-city UFO observations — Madrid, Toledo, Cuenca, Pamplona (1968)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-122",
+            "name": "Madrid UFO sighting — 24 January 1969",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-138",
+            "name": "Madrid UFO sighting (March 1975)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-167",
+            "name": "Madrid UFO sighting (March 1993)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-037",
+            "name": "Madrid region sightings (1990)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-055",
+            "name": "Madrid triangle UFO (2010)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 347.4
+          },
+          {
+            "id": "UFO-ES-061",
+            "name": "Starlink confusion reports across Spain (2020)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 347.4
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "paranormal"
+        ],
+        "layer_diversity": 2,
+        "distance_km": 626.1,
+        "bearing": 180.6,
+        "p_value": 0.0,
+        "sigma": 14.35,
+        "mean_random_aligned": 0.44,
+        "score": 77.04,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.67,
+            43.42
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.65,
+            43.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-019",
+        "rank": 19,
+        "name": "Alignment: Cueva de la Garma — Santa Eulalia de Boveda",
+        "anchor_a": {
+          "id": "ANCH-ES-061",
+          "name": "Cueva de la Garma",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-104",
+          "name": "Santa Eulalia de Boveda",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 217.5
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 173.3
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 173.3
+          },
+          {
+            "id": "ANCH-ES-114",
+            "name": "Cathedral of Lugo",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 119.7
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 119.7
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 33.0
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 326.8,
+        "bearing": 263.1,
+        "p_value": 0.0,
+        "sigma": 11.94,
+        "mean_random_aligned": 0.23,
+        "score": 76.81,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.67,
+            43.42
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -7.556,
+            43.0096
+          ],
+          [
+            -7.56,
+            43.01
+          ],
+          [
+            -7.65,
+            43.0
+          ],
+          [
+            -7.56,
+            43.01
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-020",
+        "rank": 20,
+        "name": "Alignment: Cueva de la Garma — Cathedral of Lugo",
+        "anchor_a": {
+          "id": "ANCH-ES-061",
+          "name": "Cueva de la Garma",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-114",
+          "name": "Cathedral of Lugo",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "UFO-ES-030",
+            "name": "Lugo province close encounter",
+            "layer": "paranormal",
+            "category": "ufo_encounter",
+            "distance_m": 97.9
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 159.6
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 159.6
+          },
+          {
+            "id": "ANCH-ES-104",
+            "name": "Santa Eulalia de Boveda",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 122.5
+          },
+          {
+            "id": "GEO-ES-024",
+            "name": "Lugo Roman Thermal Baths",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 0.0
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 46.8
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 319.4,
+        "bearing": 263.1,
+        "p_value": 0.0,
+        "sigma": 11.89,
+        "mean_random_aligned": 0.24,
+        "score": 76.67,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -2.59,
+            42.58
+          ],
+          [
+            -0.88,
+            41.65
+          ],
+          [
+            -0.88,
+            41.65
+          ],
+          [
+            -0.8773,
+            41.6488
+          ],
+          [
+            -0.8773,
+            41.6488
+          ],
+          [
+            -0.63,
+            41.5
+          ],
+          [
+            2.9,
+            39.3833
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-021",
+        "rank": 21,
+        "name": "Alignment: Cueva de Altamira — Capocorb Vell",
+        "anchor_a": {
+          "id": "ANCH-ES-047",
+          "name": "Cueva de Altamira",
+          "category": "cave_site"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-128",
+          "name": "Capocorb Vell",
+          "category": "talayotic"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-013",
+            "name": "Duende of Zaragoza",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 328.3
+          },
+          {
+            "id": "PARA-ES-060",
+            "name": "Ball Lightning at Zaragoza Apartment (2001)",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 328.3
+          },
+          {
+            "id": "UFO-ES-109",
+            "name": "Madrid–Barcelona flight UFO encounter (1968)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 356.9
+          },
+          {
+            "id": "UFO-ES-152",
+            "name": "Zaragoza UFO events (March 1980)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-010",
+            "name": "La Chabola de la Hechicera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 317.3
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-151",
+            "name": "Castro de la Corona de Fuentes de Ebro",
+            "layer": "ancient",
+            "category": "fortified_settlement",
+            "distance_m": 428.7
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 187.3
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 735.9,
+        "bearing": 124.8,
+        "p_value": 0.0,
+        "sigma": 10.45,
+        "mean_random_aligned": 0.51,
+        "score": 76.35,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -2.59,
+            42.58
+          ],
+          [
+            -0.88,
+            41.65
+          ],
+          [
+            -0.88,
+            41.65
+          ],
+          [
+            -0.8773,
+            41.6488
+          ],
+          [
+            -0.8773,
+            41.6488
+          ],
+          [
+            -0.63,
+            41.5
+          ],
+          [
+            2.9,
+            39.3833
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-022",
+        "rank": 22,
+        "name": "Alignment: Cueva de Altamira (megalithic context) — Capocorb Vell",
+        "anchor_a": {
+          "id": "ANCH-ES-034",
+          "name": "Cueva de Altamira (megalithic context)",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-128",
+          "name": "Capocorb Vell",
+          "category": "talayotic"
+        },
+        "point_count": 10,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-013",
+            "name": "Duende of Zaragoza",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 328.3
+          },
+          {
+            "id": "PARA-ES-060",
+            "name": "Ball Lightning at Zaragoza Apartment (2001)",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 328.3
+          },
+          {
+            "id": "UFO-ES-109",
+            "name": "Madrid–Barcelona flight UFO encounter (1968)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 356.9
+          },
+          {
+            "id": "UFO-ES-152",
+            "name": "Zaragoza UFO events (March 1980)",
+            "layer": "paranormal",
+            "category": "ufo_military",
+            "distance_m": 356.9
+          },
+          {
+            "id": "ANCH-ES-010",
+            "name": "La Chabola de la Hechicera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 317.3
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-151",
+            "name": "Castro de la Corona de Fuentes de Ebro",
+            "layer": "ancient",
+            "category": "fortified_settlement",
+            "distance_m": 428.7
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 187.3
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 735.9,
+        "bearing": 124.8,
+        "p_value": 0.0,
+        "sigma": 10.23,
+        "mean_random_aligned": 0.54,
+        "score": 75.7,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.84,
+            36.85
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5333,
+            36.9567
+          ],
+          [
+            -0.66,
+            38.19
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-023",
+        "rank": 23,
+        "name": "Alignment: Dolmen de Menga Gallery Entrance — La Fonteta",
+        "anchor_a": {
+          "id": "ANCH-ES-041",
+          "name": "Dolmen de Menga Gallery Entrance",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-085",
+          "name": "La Fonteta",
+          "category": "phoenician_carthaginian"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 347.9
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 464.5
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 464.5
+          },
+          {
+            "id": "ANCH-ES-003",
+            "name": "Tholos de El Romeral",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 103.4
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 347.9
+          },
+          {
+            "id": "GEO-ES-031",
+            "name": "Carratraca Sulfur Springs",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 73.4
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 370.0,
+        "bearing": 66.9,
+        "p_value": 0.0,
+        "sigma": 11.22,
+        "mean_random_aligned": 0.26,
+        "score": 74.65,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.84,
+            36.85
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -0.66,
+            38.19
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-024",
+        "rank": 24,
+        "name": "Alignment: Dolmen de Menga — La Fonteta",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-085",
+          "name": "La Fonteta",
+          "category": "phoenician_carthaginian"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 115.5
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 62.0
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 464.4
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 115.5
+          },
+          {
+            "id": "GEO-ES-031",
+            "name": "Carratraca Sulfur Springs",
+            "layer": "geology",
+            "category": "thermal_spring",
+            "distance_m": 426.4
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 370.1,
+        "bearing": 66.8,
+        "p_value": 0.0,
+        "sigma": 11.05,
+        "mean_random_aligned": 0.26,
+        "score": 74.16,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.85,
+            43.18
+          ],
+          [
+            -8.81,
+            43.18
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -3.94,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-025",
+        "rank": 25,
+        "name": "Alignment: Dolmen de Dombate — Cueva de Altamira (megalithic context)",
+        "anchor_a": {
+          "id": "ANCH-ES-016",
+          "name": "Dolmen de Dombate",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-034",
+          "name": "Cueva de Altamira (megalithic context)",
+          "category": "megalithic"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-045",
+            "name": "Guestia / Huestia — Asturian Ghost Procession",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 256.6
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-059",
+            "name": "Cueva del Pendo",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 196.0
+          },
+          {
+            "id": "ANCH-ES-117",
+            "name": "Santa Cruz de Cangas de Onis",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 256.6
+          },
+          {
+            "id": "ANCH-ES-142",
+            "name": "Pedra da Arca de Malpica",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 277.6
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 210.2
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 384.8,
+        "bearing": 85.1,
+        "p_value": 0.0,
+        "sigma": 11.01,
+        "mean_random_aligned": 0.28,
+        "score": 74.03,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.85,
+            43.18
+          ],
+          [
+            -8.81,
+            43.18
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -3.94,
+            43.38
+          ],
+          [
+            -4.1203,
+            43.3781
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-026",
+        "rank": 26,
+        "name": "Alignment: Dolmen de Dombate — Cueva de Altamira",
+        "anchor_a": {
+          "id": "ANCH-ES-016",
+          "name": "Dolmen de Dombate",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-047",
+          "name": "Cueva de Altamira",
+          "category": "cave_site"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-045",
+            "name": "Guestia / Huestia — Asturian Ghost Procession",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 256.6
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-059",
+            "name": "Cueva del Pendo",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 196.0
+          },
+          {
+            "id": "ANCH-ES-117",
+            "name": "Santa Cruz de Cangas de Onis",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 256.6
+          },
+          {
+            "id": "ANCH-ES-142",
+            "name": "Pedra da Arca de Malpica",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 277.6
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 210.2
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 384.8,
+        "bearing": 85.1,
+        "p_value": 0.0,
+        "sigma": 10.78,
+        "mean_random_aligned": 0.28,
+        "score": 73.34,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.85,
+            43.18
+          ],
+          [
+            -8.81,
+            43.18
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -5.13,
+            43.35
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.1203,
+            43.3781
+          ],
+          [
+            -4.12,
+            43.38
+          ],
+          [
+            -3.94,
+            43.38
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-027",
+        "rank": 27,
+        "name": "Alignment: Dolmen de Dombate — Cueva del Pendo",
+        "anchor_a": {
+          "id": "ANCH-ES-016",
+          "name": "Dolmen de Dombate",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-059",
+          "name": "Cueva del Pendo",
+          "category": "cave_site"
+        },
+        "point_count": 8,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-045",
+            "name": "Guestia / Huestia — Asturian Ghost Procession",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 108.0
+          },
+          {
+            "id": "ANCH-ES-034",
+            "name": "Cueva de Altamira (megalithic context)",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 188.8
+          },
+          {
+            "id": "ANCH-ES-047",
+            "name": "Cueva de Altamira",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 188.8
+          },
+          {
+            "id": "ANCH-ES-117",
+            "name": "Santa Cruz de Cangas de Onis",
+            "layer": "ancient",
+            "category": "christian_over_pagan",
+            "distance_m": 108.0
+          },
+          {
+            "id": "ANCH-ES-142",
+            "name": "Pedra da Arca de Malpica",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 276.0
+          },
+          {
+            "id": "GEO-ES-100",
+            "name": "Altamira Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 399.1
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 399.4,
+        "bearing": 85.1,
+        "p_value": 0.0,
+        "sigma": 10.45,
+        "mean_random_aligned": 0.29,
+        "score": 72.35,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -8.83,
+            42.88
+          ],
+          [
+            -8.5449,
+            42.8782
+          ],
+          [
+            -8.54,
+            42.88
+          ],
+          [
+            -3.7,
+            42.72
+          ],
+          [
+            -3.67,
+            42.72
+          ],
+          [
+            -0.7,
+            42.51
+          ],
+          [
+            -0.6869,
+            42.5089
+          ],
+          [
+            -0.66,
+            42.51
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-028",
+        "rank": 28,
+        "name": "Alignment: Santiago de Compostela Cathedral — San Juan de la Pena Monastery",
+        "anchor_a": {
+          "id": "ANCH-ES-098",
+          "name": "Santiago de Compostela Cathedral",
+          "category": "christian_over_pagan"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-106",
+          "name": "San Juan de la Pena Monastery",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "HAUNT-ES-069",
+            "name": "Ghost of San Juan de la Pena Monastery",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 360.6
+          },
+          {
+            "id": "HAUNT-ES-053",
+            "name": "Monastery of San Juan de la Peña",
+            "layer": "paranormal",
+            "category": "haunted_building",
+            "distance_m": 364.2
+          },
+          {
+            "id": "PARA-ES-030",
+            "name": "Santa Compaña — Galician Procession of the Dead",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "PARA-ES-011",
+            "name": "Cando Event — Tunguska-like Impact",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 354.0
+          },
+          {
+            "id": "UFO-ES-029",
+            "name": "Galicia wave (1980)",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 207.0
+          },
+          {
+            "id": "ANCH-ES-145",
+            "name": "Dolmen de las Arnillas",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 254.5
+          },
+          {
+            "id": "ABAN-ES-009",
+            "name": "Balneario de Valdelateja (Abandoned Spa Hotel)",
+            "layer": "abandoned",
+            "category": "abandoned_building",
+            "distance_m": 437.2
+          }
+        ],
+        "layers_represented": [
+          "abandoned",
+          "ancient",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 646.9,
+        "bearing": 91.0,
+        "p_value": 0.0,
+        "sigma": 9.54,
+        "mean_random_aligned": 0.47,
+        "score": 71.62,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.54,
+            36.95
+          ],
+          [
+            -4.5333,
+            36.9567
+          ],
+          [
+            -1.86,
+            38.98
+          ],
+          [
+            1.25,
+            41.12
+          ],
+          [
+            1.25,
+            41.12
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-029",
+        "rank": 29,
+        "name": "Alignment: Dolmen de Viera — Cathedral of Tarragona",
+        "anchor_a": {
+          "id": "ANCH-ES-002",
+          "name": "Dolmen de Viera",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-103",
+          "name": "Cathedral of Tarragona",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-072",
+            "name": "Anomalous Lights at Torcal de Antequera",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 117.3
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 79.9
+          },
+          {
+            "id": "ANCH-ES-001",
+            "name": "Dolmen de Menga",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 79.9
+          },
+          {
+            "id": "ANCH-ES-003",
+            "name": "Tholos de El Romeral",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 5.4
+          },
+          {
+            "id": "ANCH-ES-089",
+            "name": "Tarraco (Tarragona)",
+            "layer": "ancient",
+            "category": "roman_over_ancient",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-146",
+            "name": "El Torcal de Antequera",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 117.3
+          },
+          {
+            "id": "GEO-ES-006",
+            "name": "Llanos de Albacete Aquifer",
+            "layer": "geology",
+            "category": "aquifer",
+            "distance_m": 42.8
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 682.9,
+        "bearing": 45.4,
+        "p_value": 0.0,
+        "sigma": 9.32,
+        "mean_random_aligned": 0.49,
+        "score": 70.96,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.5472,
+            36.9458
+          ],
+          [
+            -4.5481,
+            36.9461
+          ],
+          [
+            -4.55,
+            36.95
+          ],
+          [
+            -5.05,
+            43.31
+          ],
+          [
+            -5.06,
+            43.46
+          ],
+          [
+            -5.06,
+            43.46
+          ],
+          [
+            -5.06,
+            43.46
+          ],
+          [
+            -5.05,
+            43.31
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LEY-ES-030",
+        "rank": 30,
+        "name": "Alignment: Dolmen de Menga — Covadonga Basilica",
+        "anchor_a": {
+          "id": "ANCH-ES-001",
+          "name": "Dolmen de Menga",
+          "category": "megalithic"
+        },
+        "anchor_b": {
+          "id": "ANCH-ES-100",
+          "name": "Covadonga Basilica",
+          "category": "christian_over_pagan"
+        },
+        "point_count": 9,
+        "aligned_points": [
+          {
+            "id": "PARA-ES-027",
+            "name": "Covadonga Cave Phenomena",
+            "layer": "paranormal",
+            "category": "paranormal_phenomenon",
+            "distance_m": 0.0
+          },
+          {
+            "id": "UFO-ES-098",
+            "name": "Antequera dolmens lights",
+            "layer": "paranormal",
+            "category": "ufo_sighting",
+            "distance_m": 0.0
+          },
+          {
+            "id": "ANCH-ES-002",
+            "name": "Dolmen de Viera",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 78.2
+          },
+          {
+            "id": "ANCH-ES-036",
+            "name": "Cueva de Tito Bustillo rock art",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 270.3
+          },
+          {
+            "id": "ANCH-ES-041",
+            "name": "Dolmen de Menga Gallery Entrance",
+            "layer": "ancient",
+            "category": "megalithic",
+            "distance_m": 144.5
+          },
+          {
+            "id": "ANCH-ES-049",
+            "name": "Cueva de Tito Bustillo",
+            "layer": "ancient",
+            "category": "cave_site",
+            "distance_m": 270.3
+          },
+          {
+            "id": "GEO-ES-101",
+            "name": "Tito Bustillo Cave",
+            "layer": "geology",
+            "category": "cave_system",
+            "distance_m": 270.3
+          }
+        ],
+        "layers_represented": [
+          "ancient",
+          "geology",
+          "paranormal"
+        ],
+        "layer_diversity": 3,
+        "distance_km": 707.8,
+        "bearing": 356.7,
+        "p_value": 0.0,
+        "sigma": 9.21,
+        "mean_random_aligned": 0.5,
+        "score": 70.64,
+        "significance": "highly significant",
+        "tolerance_m": 500
+      }
+    }
+  ]
+}

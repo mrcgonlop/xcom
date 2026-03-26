@@ -1,0 +1,1323 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Paranormal Sightings in Spain — Seed Dataset",
+    "description": "Curated dataset of documented paranormal events in Spain including UFO sightings, haunted locations, and anomalous phenomena. Compiled from declassified military reports, academic investigations, journalistic sources, and folklore archives.",
+    "version": "0.1.0",
+    "created": "2026-03-26",
+    "categories": {
+      "ufo_sighting": "Visual observation of unidentified aerial phenomena",
+      "ufo_encounter": "Close encounter with UFO including physical effects or entities",
+      "ufo_abduction": "Reported abduction or contact experience",
+      "ufo_military": "UFO event involving military personnel or installations",
+      "haunted_building": "Building with reported ghostly activity",
+      "haunted_village": "Entire settlement with paranormal reputation",
+      "paranormal_phenomenon": "Anomalous event not fitting other categories (e.g. faces, lights)",
+      "cryptid_entity": "Sighting of unexplained beings or creatures"
+    },
+    "confidence_levels": {
+      "high": "Multiple independent witnesses, official investigation, physical evidence or military/government documentation",
+      "medium": "Multiple witnesses or credible single witness, some documentation or media coverage",
+      "low": "Single witness, anecdotal, or primarily folkloric"
+    },
+    "coordinate_system": "WGS84 (EPSG:4326)",
+    "notes": "Coordinates represent approximate location of the event. Some rural or historical sites may have ±1km accuracy. Source URLs point to reference material, not necessarily the primary source."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.4616, 39.4907]
+      },
+      "properties": {
+        "id": "UFO-ES-001",
+        "name": "Manises UFO Incident",
+        "name_es": "Incidente OVNI de Manises",
+        "category": "ufo_military",
+        "date": "1979-11-11",
+        "date_precision": "day",
+        "description": "Commercial flight JK-297 (Salzburg to Tenerife) forced to make emergency landing at Manises Airport, Valencia after crew observed red lights on collision course. Spanish Air Force scrambled a Mirage F1 fighter from Los Llanos (Albacete). Pilot reached Mach 1.4 pursuing a cone-shaped object with changing colors. Radar detected three unidentified objects near the airport, each estimated at ~200m diameter. First UFO-related emergency landing of a commercial aircraft. Case reached Spanish Parliament in 1980.",
+        "witnesses": "Flight crew (Capt. Javier Sáenz de Tejada), airport ground crew, Air Force Capt. Fernando Cámara, passengers",
+        "witness_count_estimate": "50+",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": true,
+        "declassified_date": "1994-08",
+        "sources": [
+          {
+            "title": "Wikipedia — Manises UFO incident",
+            "url": "https://en.wikipedia.org/wiki/Manises_UFO_incident",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Fundación Anomalía — El Expediente Manises (Fernández Peris, 2000)",
+            "url": "https://www.fundacionanomalia.org",
+            "type": "research"
+          },
+          {
+            "title": "Spanish Air Force Declassified File",
+            "url": "https://bibliotecavirtualdefensa.es/BVMDefensa/exp_ovni/i18n/consulta/resultados_navegacion.do",
+            "type": "government"
+          }
+        ],
+        "tags": ["military", "radar", "fighter_jet", "emergency_landing", "commercial_aviation", "declassified"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.8167, 38.8833]
+      },
+      "properties": {
+        "id": "UFO-ES-002",
+        "name": "Talavera la Real Air Base Encounter",
+        "name_es": "Encuentro en la Base Aérea de Talavera la Real",
+        "category": "ufo_encounter",
+        "date": "1976-11-12",
+        "date_precision": "day",
+        "description": "At 1:45 AM, soldiers José María Trejo and Juan Carrizosa Luján on patrol heard radio-like interference that became an acute whistle. After 5 minutes, they spotted an intense bright light lasting 15 seconds. A third soldier arrived with a guard dog. The dog was sent to investigate but returned sick and disoriented. Soldiers eventually encountered a ~3m tall humanoid figure emitting a green glow, described as composed of small points of light. They fired their weapons at the entity. One soldier suffered temporary blindness lasting ~20 minutes.",
+        "witnesses": "Soldiers José María Trejo, Juan Carrizosa Luján, José Hidalgo",
+        "witness_count_estimate": "3",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": true,
+        "sources": [
+          {
+            "title": "Wikipedia — UFO sightings in Spain",
+            "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_Spain",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Flying Saucer Review, February 1978",
+            "url": "https://medium.com/@Cristina_Gomez/skies-in-spain-hide-300-years-of-ufo-encounters-f678d7a686a4",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["military", "humanoid", "physical_effects", "entity", "weapon_discharged"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-15.4363, 28.1000]
+      },
+      "properties": {
+        "id": "UFO-ES-003",
+        "name": "1976 Canary Islands Mass UFO Sighting",
+        "name_es": "Avistamiento masivo OVNI de Canarias 1976",
+        "category": "ufo_sighting",
+        "date": "1976-06-22",
+        "date_precision": "day",
+        "description": "Starting at 9:27 PM, hundreds of witnesses across multiple Canary Islands (Tenerife, La Palma, La Gomera, Gran Canaria) and from a Navy corvette (Atrevida) observed a bright luminous object for over 40 minutes. Object shifted colors between yellow and white, tracked on radar at Gando Air Base. Dr. Francisco Padrón León in Gáldar reported a close encounter with a transparent blue sphere (~30m radius) containing two ~2.5-3m tall figures in red working at consoles. Official Spanish Air Force investigation classified the event as 'Unidentified Aerial Phenomenon'. Later analysis by Fundación Anomalía linked the timing to US Poseidon ICBM launches.",
+        "witnesses": "Dr. Francisco Padrón León, Air Force Capt. Rafael Farina, crew of corvette Atrevida, hundreds of civilians",
+        "witness_count_estimate": "500+",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": true,
+        "declassified_date": "1994-06",
+        "sources": [
+          {
+            "title": "Wikipedia — UFO sightings in the Canary Islands",
+            "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_Canary_Islands",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Benítez, J.J. — OVNIS: Documentos Oficiales del Gobierno Español (1977)",
+            "url": "https://archive.org/details/SpanishUFOFiles",
+            "type": "book"
+          },
+          {
+            "title": "Fundación Anomalía — Canary Islands UFOs in the 70s",
+            "url": "http://www.anomalia.org/canen.htm",
+            "type": "research"
+          }
+        ],
+        "tags": ["mass_sighting", "military", "radar", "entity", "navy", "declassified", "multi_island"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-15.4500, 28.0833]
+      },
+      "properties": {
+        "id": "UFO-ES-004",
+        "name": "1976 Canary Islands — Gáldar Close Encounter (Dr. Padrón León)",
+        "name_es": "Encuentro cercano de Gáldar — Dr. Padrón León",
+        "category": "ufo_encounter",
+        "date": "1976-06-22",
+        "date_precision": "day",
+        "description": "During the mass sighting event, Dr. Francisco Padrón León was traveling by taxi from Guía to Las Rosas (Gran Canaria) when he encountered a glowing blue sphere hovering near the ground. He described it as approximately 30m in radius and sufficiently transparent to see two figures inside (~2.5-3m tall, dressed in red) working at consoles on a metal platform. This constitutes one of the most detailed entity reports in the Spanish UFO files.",
+        "witnesses": "Dr. Francisco Padrón León, taxi driver",
+        "witness_count_estimate": "2",
+        "confidence": "medium",
+        "official_investigation": true,
+        "declassified": true,
+        "sources": [
+          {
+            "title": "Spanish Air Force File — Deposition A-01",
+            "url": "https://ufologie.patrickgross.org/htm/canaries.htm",
+            "type": "government"
+          }
+        ],
+        "tags": ["entity", "close_encounter", "transparent_craft", "medical_professional_witness"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.8944, 38.4833]
+      },
+      "properties": {
+        "id": "UFO-ES-005",
+        "name": "La Jara Luminous Sphere — 1703 Inquisition Record",
+        "name_es": "Esfera luminosa de La Jara — Registro de la Inquisición 1703",
+        "category": "ufo_sighting",
+        "date": "1703-01-01",
+        "date_precision": "year",
+        "description": "One of the earliest documented UFO-type sightings in Spain. Street vendor Alejandro Lothergalissimo reported a luminous sphere descending from the sky that emitted a beam of light causing temporary paralysis. The case was documented by the Holy Inquisition. Town archives rediscovered in 2000.",
+        "witnesses": "Alejandro Lothergalissimo",
+        "witness_count_estimate": "1",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Mitrovic, George — UFOs, Humanoids and Strange Phenomena of Andorra, Gibraltar, Spain and Portugal",
+            "url": "https://medium.com/@Cristina_Gomez/skies-in-spain-hide-300-years-of-ufo-encounters-f678d7a686a4",
+            "type": "book"
+          }
+        ],
+        "tags": ["historical", "inquisition", "luminous_sphere", "paralysis", "beam"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.8175, 37.5536]
+      },
+      "properties": {
+        "id": "UFO-ES-006",
+        "name": "Castillo de las Guardas Multi-Sighting",
+        "name_es": "Avistamiento múltiple de Castillo de las Guardas",
+        "category": "ufo_sighting",
+        "date": "1974-03-20",
+        "date_precision": "day",
+        "description": "At 11 AM, salesman Adrián Sánchez reported a 500-foot airship releasing three smaller craft near Castillo de las Guardas (Sevilla). One of the smaller craft reportedly pursued his car. That same evening in nearby Gerena, Antonia Díaz Romas witnessed an egg-shaped craft landing near her home, emitting bright light and revealing two dark figures inside.",
+        "witnesses": "Adrián Sánchez, Antonia Díaz Romas",
+        "witness_count_estimate": "2+",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Spanish UFO wave of 1974 — Multiple sources",
+            "url": "https://medium.com/@Cristina_Gomez/skies-in-spain-hide-300-years-of-ufo-encounters-f678d7a686a4",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["multiple_craft", "pursuit", "entity", "landing"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.0833, 38.9333]
+      },
+      "properties": {
+        "id": "UFO-ES-007",
+        "name": "Los Llanos Air Base — Manises Response Launch",
+        "name_es": "Base Aérea de Los Llanos — Respuesta al incidente de Manises",
+        "category": "ufo_military",
+        "date": "1979-11-11",
+        "date_precision": "day",
+        "description": "Mirage F1 fighter scrambled from Los Llanos Air Base (Albacete) in response to the Manises UFO incident. Pilot Capt. Fernando Cámara reached Mach 1.4 pursuing the object, achieving visual contact with a truncated cone shape displaying changing bright colors. The pilot reported his electronic systems were jammed when he attempted to lock the object with an IR missile.",
+        "witnesses": "Air Force Capt. Fernando Cámara",
+        "witness_count_estimate": "1",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": true,
+        "sources": [
+          {
+            "title": "Wikipedia — Manises UFO incident",
+            "url": "https://en.wikipedia.org/wiki/Manises_UFO_incident",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": ["military", "fighter_jet", "electronic_warfare", "radar_lock_failure"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.7500, 42.8667]
+      },
+      "properties": {
+        "id": "PARA-ES-001",
+        "name": "Ochate — Cursed Village",
+        "name_es": "Ochate — Pueblo maldito",
+        "category": "haunted_village",
+        "date": "1860-01-01",
+        "date_precision": "decade",
+        "description": "Abandoned village in Burgos province, depopulated after three successive epidemics (typhus, smallpox, cholera) from the 1860s onward that mysteriously affected only this village and not neighbors. Final residents left after a gruesome murder. Since abandonment, reports include ghostly apparitions in the bell tower, disembodied voices of women and children, and strange lights in the sky. In 1981, Prudencio Muguruza photographed a bright light striking the tower (published in Mundo Desconocido as 'Lights in the Secret Door'). The Basque name 'Ochate' reportedly means 'secret door'. University of Bilbao analysis found no evidence of photo tampering.",
+        "witnesses": "Various over decades, including Prudencio Muguruza (1981)",
+        "witness_count_estimate": "dozens",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "NoManZone — UFO Sightings in Spain (Ochate section)",
+            "url": "https://nomanzone.com/news/ufo-uap/ufo-sightings-in-spain/",
+            "type": "journalism"
+          },
+          {
+            "title": "The Nomad Today — Ten paranormal places in Spain",
+            "url": "https://www.thenomadtoday.com/articulo/tourism/ten-paranormal-places-that-you-can-actually-visit-in-spain/20221025091557018691.html",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["abandoned_village", "epidemics", "ufo_lights", "ghosts", "voices", "cursed"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.3833, 37.7167]
+      },
+      "properties": {
+        "id": "PARA-ES-002",
+        "name": "Bélmez Faces",
+        "name_es": "Las Caras de Bélmez",
+        "category": "paranormal_phenomenon",
+        "date": "1971-08-23",
+        "date_precision": "day",
+        "description": "At Calle Real 5, Bélmez de la Moraleda (Jaén), resident María Gómez Cámara discovered face-like stains forming spontaneously on her concrete kitchen floor. The first face ('La Pava') was destroyed with a pickaxe and the floor re-cemented, but faces reappeared within a week. Excavation beneath the floor uncovered decapitated skeletons dating to approximately the 13th century — the house was built over a medieval cemetery. Faces continued appearing until María's death in 2004 and reportedly still appear. Chemical analyses yielded contradictory results: ICV found lead and chromium (possible paint pigments); notary-sealed observation showed configuration changes over sealed periods. Described by some researchers as one of the most important paranormal cases of the 20th century; others maintain it was a hoax.",
+        "witnesses": "María Gómez Cámara, family, thousands of visitors, multiple investigative teams",
+        "witness_count_estimate": "1000+",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wikipedia — Bélmez Faces",
+            "url": "https://en.wikipedia.org/wiki/Faces_of_belmez",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Atlas Obscura — Bélmez Faces",
+            "url": "https://www.atlasobscura.com/places/belmez-faces",
+            "type": "guide"
+          }
+        ],
+        "tags": ["faces", "spontaneous_images", "medieval_cemetery", "investigated", "controversial"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-4.5100, 36.7225]
+      },
+      "properties": {
+        "id": "HAUNT-ES-001",
+        "name": "Cortijo Jurado",
+        "name_es": "Cortijo Jurado",
+        "category": "haunted_building",
+        "date": "1850-01-01",
+        "date_precision": "decade",
+        "description": "Neo-Gothic mansion in Campanillas (Málaga), built in the late 18th century by the Heredia family. The property covers 2,500 m² with 365 windows, a chapel, and a watchtower. Between 1890-1920, five women were found murdered near a river close to the property. The family had documented connections to Freemasonry. Reports of underground tunnel networks connecting Heredia and Larios family estates, where torture implements were allegedly found in the 1930s. During the Civil War, used as a hospital with the basements serving as dungeons; executions took place on site. In the 1990s, prominent parapsychologists recorded EVPs (electronic voice phenomena) capturing screams and whipping sounds. Widely considered Spain's most famous haunted house.",
+        "witnesses": "Multiple paranormal investigation teams, security guards, local residents",
+        "witness_count_estimate": "100+",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Redpiso — Casas encantadas en España",
+            "url": "https://www.redpiso.es/news/casas-encantadas-en-espana-i/",
+            "type": "journalism"
+          },
+          {
+            "title": "Olive Press — Ten most haunted houses in Spain",
+            "url": "https://www.theolivepress.es/spain-news/2021/10/29/halloween-these-are-the-ten-most-haunted-houses-around-spain/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["mansion", "murders", "freemasonry", "tunnels", "civil_war", "evp", "satanic_rituals"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.6921, 40.4189]
+      },
+      "properties": {
+        "id": "HAUNT-ES-002",
+        "name": "Palacio de Linares (Casa de América)",
+        "name_es": "Palacio de Linares",
+        "category": "haunted_building",
+        "date": "1900-01-01",
+        "date_precision": "century",
+        "description": "Palatial residence at Plaza de Cibeles, Madrid, now home to the Casa de América cultural institution. Legend holds that the Marqués de Linares married his illegitimate half-sister, and their daughter Raimunda was killed to avoid scandal. The child was supposedly buried within the palace walls. During 1990s renovation work, construction workers reported ghostly presences and paranormal sounds. Audio recordings allegedly captured a child's voice saying 'Mamá'. One of Madrid's most iconic haunted buildings, investigated by multiple paranormal research groups.",
+        "witnesses": "Construction workers, security staff, paranormal investigation teams",
+        "witness_count_estimate": "50+",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Guía del Ocio — 10 lugares para pasar miedo",
+            "url": "https://www.guiadelocio.com/a-fondo/10-lugares-para-pasar-miedo",
+            "type": "guide"
+          },
+          {
+            "title": "Barceló — Halloween lugares encantados España",
+            "url": "https://www.barcelo.com/pinandtravel/es/halloween-lugares-mas-encantados-de-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["palace", "ghost_child", "evp", "madrid", "renovation_phenomena"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.7118, 40.4194]
+      },
+      "properties": {
+        "id": "HAUNT-ES-003",
+        "name": "Casa de las Siete Chimeneas",
+        "name_es": "Casa de las Siete Chimeneas",
+        "category": "haunted_building",
+        "date": "1580-01-01",
+        "date_precision": "decade",
+        "description": "16th-century building in central Madrid near Plaza del Rey. Built for a Captain Zapata whose wife Elena reportedly died under mysterious circumstances shortly after his death in battle. Neighbors claimed to see a ghostly white figure on the rooftop at night, walking among the seven chimneys. During 19th-century renovations, a female skeleton with coins from the era of Philip II was reportedly found beneath the floor. Currently houses the Ministry of Culture.",
+        "witnesses": "Historical accounts, renovation workers (19th century)",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "The Pocket Magazine — 5 casas encantadas en España",
+            "url": "https://www.thepocketmagazine.com/5-casas-encantadas-en-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["historical", "ghost_woman", "rooftop_apparition", "skeleton_discovery", "16th_century"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.4458, 38.5092]
+      },
+      "properties": {
+        "id": "HAUNT-ES-004",
+        "name": "Preventorio de Aigües de Busot",
+        "name_es": "Preventorio de Aigües de Busot",
+        "category": "haunted_building",
+        "date": "1936-01-01",
+        "date_precision": "decade",
+        "description": "Originally built as the luxury Hotel Miramar by the Conde de Casas Rojas in the 19th century near Alicante, featuring a spa, casino, and sports facilities. The Conde allegedly lost the property in a poker game around 1920. After 1936, the State converted it into a children's tuberculosis hospital/preventorium. Reports allege mistreatment of the children. Closed in 1967 when tuberculosis ceased to be a major threat. Since abandonment, visitors report seeing a 'Dama Blanca' (White Lady) in a medical gown walking the corridors, hearing voices, and seeing shadows and strange movements.",
+        "witnesses": "Various visitors and urban explorers",
+        "witness_count_estimate": "dozens",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wimdu Blog — 13 casas encantadas en España",
+            "url": "https://www.wimdu.es/blog/13-casas-encantadas-en-espana",
+            "type": "journalism"
+          },
+          {
+            "title": "WGI — Casas encantadas en España",
+            "url": "https://wgi.es/blog/casas-encantadas-en-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["hospital", "tuberculosis", "white_lady", "children", "abandoned", "hotel"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.0300, 43.1883]
+      },
+      "properties": {
+        "id": "HAUNT-ES-005",
+        "name": "Palacio de los Amézaga (Palacio de las Brujas)",
+        "name_es": "Palacio de los Amézaga / Palacio de las Brujas",
+        "category": "haunted_building",
+        "date": "1709-01-01",
+        "date_precision": "year",
+        "description": "Unfinished palace in Güeñes (Vizcaya), commissioned c.1709 by Baltasar Hurtado de Amézaga to impress King Philip V, who had declared there was no suitable lodging in the town. Architect Martín de Zaldúa designed it, but Amézaga died in Flanders before completion. Every successive family member who attempted to complete the building also died, creating the 'curse' legend. The ruins are overgrown and neighbors report hearing screams and a woman's laments. Known locally as the 'Palace of the Witches'.",
+        "witnesses": "Local residents over centuries",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wimdu Blog — 13 casas encantadas en España",
+            "url": "https://www.wimdu.es/blog/13-casas-encantadas-en-espana",
+            "type": "journalism"
+          },
+          {
+            "title": "Fotocasa — 5 casas encantadas en España",
+            "url": "https://www.fotocasa.es/fotocasa-life/curiosidades/5-casas-encantadas-en-espana-especial-halloween/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["palace", "unfinished", "curse", "royal_connection", "woman_lament", "ruins"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.5603, 41.3019]
+      },
+      "properties": {
+        "id": "HAUNT-ES-006",
+        "name": "Belchite — Ghost Town",
+        "name_es": "Pueblo Viejo de Belchite",
+        "category": "haunted_village",
+        "date": "1937-08-24",
+        "date_precision": "month",
+        "description": "Village in Zaragoza province, site of the devastating Battle of Belchite (August-September 1937) during the Spanish Civil War. Approximately 6,000 soldiers and civilians died. Franco ordered a new village built adjacent rather than rebuilding. The ruins of 'Pueblo Viejo' remain as they were, a preserved war memorial. Visitors report paranormal activity including voices, screams, and apparitions among the ruins. The site has archaeological layers from the Punic Wars through the Civil War.",
+        "witnesses": "Various visitors, paranormal investigators",
+        "witness_count_estimate": "100+",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "The Pocket Magazine — 5 casas encantadas en España",
+            "url": "https://www.thepocketmagazine.com/5-casas-encantadas-en-espana/",
+            "type": "journalism"
+          },
+          {
+            "title": "The Travel Daily — Paranormal places in Spain",
+            "url": "https://www.thetraveldaily.co.uk/article/2022/10/21/halloween-holidays-ten-paranormal-places-you-can-actually-visit-spain",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["civil_war", "battle", "ghost_town", "ruins", "mass_death", "preserved"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-16.3794, 28.3036]
+      },
+      "properties": {
+        "id": "PARA-ES-003",
+        "name": "Barranco de Badajoz",
+        "name_es": "Barranco de Badajoz",
+        "category": "paranormal_phenomenon",
+        "date": "1900-01-01",
+        "date_precision": "century",
+        "description": "Ravine in Güímar, southeast Tenerife, rich in Guanche archaeological sites including mummified remains. Legends claim the barranco contains a portal to a parallel dimension that manifests when fog descends. The area has a long history of strange lights, unexplained disappearances, and entity sightings. Associated with Guanche mythology and pre-Hispanic sacred sites. UFO sightings have also been documented in the area, contributing to its reputation as a paranormal hotspot in the Canary Islands.",
+        "witnesses": "Various over decades",
+        "witness_count_estimate": "dozens",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Guía del Ocio — 10 lugares para pasar miedo",
+            "url": "https://www.guiadelocio.com/a-fondo/10-lugares-para-pasar-miedo",
+            "type": "guide"
+          }
+        ],
+        "tags": ["portal", "guanche", "archaeological", "fog", "disappearances", "lights", "mummies"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-16.2500, 28.3267]
+      },
+      "properties": {
+        "id": "HAUNT-ES-007",
+        "name": "Sanatorio de Abades",
+        "name_es": "Sanatorio de Abades",
+        "category": "haunted_building",
+        "date": "1943-01-01",
+        "date_precision": "decade",
+        "description": "Built as a leprosy sanatorium in southeastern Tenerife during the post-war period. Despite placing Tenerife at the epicenter of leprosy cases in Spain (100+ cases in the 1970s), the sanatorium reportedly never housed a single patient as the disease was brought under control before the facility was completed. The austere post-war architecture and abandoned state have spawned paranormal legends. Now a large abandoned complex attracting urban explorers and paranormal investigators.",
+        "witnesses": "Urban explorers, paranormal investigators",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "The Pocket Magazine — 5 casas encantadas en España",
+            "url": "https://www.thepocketmagazine.com/5-casas-encantadas-en-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["sanatorium", "leprosy", "abandoned", "never_used", "tenerife"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-16.3750, 28.3778]
+      },
+      "properties": {
+        "id": "HAUNT-ES-008",
+        "name": "Casa Lercaro (Museo de Historia de Tenerife)",
+        "name_es": "Casa Lercaro",
+        "category": "haunted_building",
+        "date": "1600-01-01",
+        "date_precision": "century",
+        "description": "Historic mansion in La Orotava (some sources place it in San Cristóbal de La Laguna), Tenerife, now housing the Museum of History of Tenerife. Legend tells of young Catalina Lercaro, forced into an arranged marriage with an older man she despised. On her wedding day, she threw herself into the house's well. Since she died by suicide, the Church refused burial in consecrated ground, so her body remained in the property's courtyard. Museum staff and visitors report seeing Catalina's ghost — a figure in a white robe — wandering the corridors.",
+        "witnesses": "Museum staff, visitors",
+        "witness_count_estimate": "dozens",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Barceló — Halloween lugares encantados",
+            "url": "https://www.barcelo.com/pinandtravel/es/halloween-lugares-mas-encantados-de-espana/",
+            "type": "journalism"
+          },
+          {
+            "title": "Buscarutas — 5 lugares encantados de España",
+            "url": "https://www.buscarutas.com/5-lugares-encantados-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["museum", "ghost_woman", "white_robe", "well", "suicide", "forced_marriage"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.6356, 42.8950]
+      },
+      "properties": {
+        "id": "PARA-ES-004",
+        "name": "Cuevas de Zugarramurdi",
+        "name_es": "Cuevas de Zugarramurdi",
+        "category": "paranormal_phenomenon",
+        "date": "1610-01-01",
+        "date_precision": "year",
+        "description": "Cave complex in Navarra near the French border, historically associated with witchcraft. In 1610, the Spanish Inquisition conducted the Logroño witch trials, prosecuting residents of Zugarramurdi accused of attending 'akelarres' (witches' sabbaths) in these caves. Eleven people were condemned and six burned at the stake. The caves and surrounding area maintain a strong reputation for supernatural phenomena. Now home to the Museo de las Brujas (Witchcraft Museum). The name 'akelarre' (Basque for 'meadow of the male goat') originates from this area.",
+        "witnesses": "Historical Inquisition records",
+        "witness_count_estimate": "unknown",
+        "confidence": "medium",
+        "official_investigation": true,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Barceló — Halloween lugares encantados",
+            "url": "https://www.barcelo.com/pinandtravel/es/halloween-lugares-mas-encantados-de-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["witchcraft", "inquisition", "caves", "akelarre", "museum", "basque"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.6833, 39.7667]
+      },
+      "properties": {
+        "id": "UFO-ES-008",
+        "name": "Serra de Tramuntana UFO Window Area",
+        "name_es": "Zona ventana OVNI de la Serra de Tramuntana",
+        "category": "ufo_sighting",
+        "date": "1978-06-12",
+        "date_precision": "day",
+        "description": "The stretch of Mallorca's Serra de Tramuntana between Deià and Sa Calobra, centered around Puig Major (which houses a military radar station), is considered a 'window area' by UFO researchers — a zone with concentrated sightings. Fishermen in the 1970s reported luminous objects emerging from the sea near Cala Tuent. Researchers have theorized an 'underwater UFO base' off Sa Foradada peninsula near Deià. On June 12, 1978, nearly 6,000 people gathered between Mirador de les Barques and Cúber plain attempting to make contact with extraterrestrials at the foot of Puig Major. A 'mysterious triangle' has been proposed linking Montserrat (Catalonia), the Sóller coast, and an unidentified third point.",
+        "witnesses": "Fishermen, hikers, 6,000 at 1978 gathering",
+        "witness_count_estimate": "6000+",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Serra de Tramuntana — UFOs in the Serra de Tramuntana",
+            "url": "https://serradetramuntana.net/en/-/ovnis-a-la-serra-",
+            "type": "local_authority"
+          }
+        ],
+        "tags": ["window_area", "underwater_base", "military_radar", "mass_gathering", "triangle"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.8367, 41.3742]
+      },
+      "properties": {
+        "id": "HAUNT-ES-009",
+        "name": "Hospital del Tórax de Terrassa",
+        "name_es": "Hospital del Tórax de Terrassa",
+        "category": "haunted_building",
+        "date": "1929-01-01",
+        "date_precision": "year",
+        "description": "Opened in 1929 in Terrassa (Barcelona province) as a sanatorium for tuberculosis and respiratory disease patients. Held the highest suicide rate of any institution in Spain for an extended period, with suicides often triggered by psychosis from prolonged suffering. According to rumors, terminally ill patients were thrown from the ninth floor into the garden area nicknamed 'the Jungle'. The building's architecture was designed to maximize sunlight and fresh air exposure. Now abandoned, the site is a major destination for paranormal investigators who report phenomena in the empty corridors.",
+        "witnesses": "Multiple paranormal investigation teams, former staff",
+        "witness_count_estimate": "dozens",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Olive Press — Ten most haunted houses in Spain",
+            "url": "https://www.theolivepress.es/spain-news/2021/10/29/halloween-these-are-the-ten-most-haunted-houses-around-spain/",
+            "type": "journalism"
+          },
+          {
+            "title": "CatalunyaPress — Casas encantadas de Cataluña",
+            "url": "https://www.catalunyapress.es/texto-diario/mostrar/4909249/descubre-casas-encantadas-famosas-cataluna",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["hospital", "tuberculosis", "suicides", "abandoned", "catalonia"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.0667, 41.2833]
+      },
+      "properties": {
+        "id": "HAUNT-ES-010",
+        "name": "La Mussara — Dimensional Portal Stone",
+        "name_es": "La Mussara — Piedra portal dimensional",
+        "category": "paranormal_phenomenon",
+        "date": "1960-01-01",
+        "date_precision": "decade",
+        "description": "Abandoned village in the Prades mountains (Tarragona). Near the Risco de Les Airasses stands a stone reputed to be a portal to another dimension — the 'Villa del Seis', supposedly inhabited by the Jinn, mystical entities said to have been brought to the peninsula by the Arabs. Enrique Martínez disappeared without a trace while collecting mushrooms with friends near the stone. Months later, his friends returned and experienced paranormal phenomena including ghostly figures in the Church of San Salvador. The village has been abandoned since the 1950s.",
+        "witnesses": "Friends of Enrique Martínez, various visitors",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "CatalunyaPress — Casas encantadas de Cataluña",
+            "url": "https://www.catalunyapress.es/texto-diario/mostrar/4909249/descubre-casas-encantadas-famosas-cataluna",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["abandoned_village", "portal", "disappearance", "jinn", "arab_legend", "stone"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.0833, 41.3750]
+      },
+      "properties": {
+        "id": "HAUNT-ES-011",
+        "name": "Torre Salvana",
+        "name_es": "Torre Salvana / Castillo del Infierno",
+        "category": "haunted_building",
+        "date": "992-01-01",
+        "date_precision": "century",
+        "description": "Medieval castle in Santa Coloma de Cervelló (Barcelona), dating to 992 AD. Known locally as the 'Castle of Hell'. Gothic ruins surrounded by dark legends of knights, murders, and supernatural activity. Multiple paranormal investigation groups have reported phenomena including apparitions, unexplained sounds, and temperature anomalies. The castle's atmospheric medieval architecture and isolation contribute to its reputation as one of Catalonia's most haunted sites.",
+        "witnesses": "Paranormal investigation teams, local residents",
+        "witness_count_estimate": "dozens",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "CatalunyaPress — Casas encantadas de Cataluña",
+            "url": "https://www.catalunyapress.es/texto-diario/mostrar/4909249/descubre-casas-encantadas-famosas-cataluna",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["medieval_castle", "castle_of_hell", "gothic", "ruins", "catalonia"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-15.5333, 27.9333]
+      },
+      "properties": {
+        "id": "HAUNT-ES-012",
+        "name": "Casa de los Miedos de Guía",
+        "name_es": "Casa de los Miedos de Guía",
+        "category": "haunted_building",
+        "date": "1920-01-01",
+        "date_precision": "decade",
+        "description": "Modest rural house in Guía, northern Gran Canaria, built probably in the early 20th century. Legend tells of a newlywed couple of ill temper and great greed who swindled their neighbors. One night, angry neighbors came to the house and killed all the couple's chickens and livestock as retribution. The house fell into ruin and abandonment. Locals report still hearing the cackling of chickens in the abandoned courtyard, along with other strange sounds.",
+        "witnesses": "Local residents",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wimdu Blog — 13 casas encantadas en España",
+            "url": "https://www.wimdu.es/blog/13-casas-encantadas-en-espana",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["rural", "ghost_animals", "chicken_sounds", "gran_canaria", "revenge"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.6487, 37.3772]
+      },
+      "properties": {
+        "id": "HAUNT-ES-013",
+        "name": "Casa de las Sirenas (Alameda de Hércules)",
+        "name_es": "Casa de las Sirenas",
+        "category": "haunted_building",
+        "date": "1861-01-01",
+        "date_precision": "year",
+        "description": "Built in 1861 in Seville's Alameda de Hércules quarter. Legend says a young man of the wealthy family fell ill (possibly mentally ill) and was kept locked and manacled inside by his family to avoid social stigma. After his death and the family's departure, the abandoned house became associated with paranormal activity — passersby reported seeing a figure watching from the ruined windows, and hearing voices. The decorative mermaid statues that gave it its name were eventually sold to an antiques dealer. Demolished and reconstructed as a cultural center in 1992, but security guards continued to report a wandering figure heading toward the old stables.",
+        "witnesses": "Security guards, passersby",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wimdu Blog — 13 casas encantadas en España",
+            "url": "https://www.wimdu.es/blog/13-casas-encantadas-en-espana",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["seville", "confinement", "mental_illness", "cultural_center", "security_guard_reports"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-8.0833, 42.9833]
+      },
+      "properties": {
+        "id": "UFO-ES-009",
+        "name": "Cando Event (Tunguska-type)",
+        "name_es": "Evento de Cando",
+        "category": "paranormal_phenomenon",
+        "date": "1994-01-18",
+        "date_precision": "day",
+        "description": "A Tunguska-like event occurred near Cando in Galicia. An explosion caused a significant impact on the landscape. The cause remains debated — hypotheses include a meteorite, a piece of space debris, or unknown phenomena. The event is notable for its physical evidence (ground deformation) and has been compared to the 1908 Tunguska event in Siberia, though on a smaller scale.",
+        "witnesses": "Local residents",
+        "witness_count_estimate": "unknown",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Wikipedia — UFO sightings in Spain",
+            "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_Spain",
+            "type": "encyclopedia"
+          }
+        ],
+        "tags": ["explosion", "ground_impact", "tunguska_type", "galicia", "physical_evidence"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-8.2500, 43.3167]
+      },
+      "properties": {
+        "id": "UFO-ES-010",
+        "name": "Polvorín de As Gándaras — Military Triangle Lights",
+        "name_es": "Polvorín de As Gándaras — Luces triangulares militares",
+        "category": "ufo_military",
+        "date": "1995-12-01",
+        "date_precision": "month",
+        "description": "Between December 1995 and March 1996, a major wave of UFO sightings occurred at and around the Polvorín (ammunition depot) of As Gándaras in Galicia. Military personnel observed triangular light formations, some captured on infrared equipment. This is considered one of the most prolific UFO events of the 1990s in Spain, with military witnesses adding credibility to the reports.",
+        "witnesses": "Military personnel at the installation",
+        "witness_count_estimate": "10+",
+        "confidence": "high",
+        "official_investigation": true,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08: UFOs in Spain",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["military", "triangle_lights", "infrared", "wave", "galicia", "ammunition_depot"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.8389, 41.5958]
+      },
+      "properties": {
+        "id": "UFO-ES-011",
+        "name": "Montserrat UFO Hotspot",
+        "name_es": "Zona OVNI de Montserrat",
+        "category": "ufo_sighting",
+        "date": "1977-01-01",
+        "date_precision": "decade",
+        "description": "The sacred mountain of Montserrat in Catalonia has been the site of repeated UFO sightings spanning decades, from the 1970s onwards. The mountain is also one of the points of a proposed 'mysterious triangle' linking Montserrat, the Sóller coast (Mallorca), and possibly a third point. Montserrat has deep spiritual significance — it houses a Benedictine monastery dating to the 11th century and the Black Madonna of Montserrat. Some researchers connect the UFO activity to the mountain's unique geological formation (conglomerate rock, unusual mineral composition) and its ancient sacred status.",
+        "witnesses": "Various over decades",
+        "witness_count_estimate": "100+",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          },
+          {
+            "title": "Serra de Tramuntana — UFOs and the Montserrat triangle",
+            "url": "https://serradetramuntana.net/en/-/ovnis-a-la-serra-",
+            "type": "local_authority"
+          }
+        ],
+        "tags": ["sacred_mountain", "triangle", "recurring", "monastery", "geological_anomaly"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-16.5167, 28.2000]
+      },
+      "properties": {
+        "id": "UFO-ES-012",
+        "name": "Cañadas del Teide UFO Sightings",
+        "name_es": "Avistamientos OVNI en las Cañadas del Teide",
+        "category": "ufo_sighting",
+        "date": "1970-01-01",
+        "date_precision": "decade",
+        "description": "The caldera of Mount Teide in Tenerife (Spain's highest peak, 3,718m) has been a recurring site for UFO sightings over several decades. The high-altitude volcanic landscape, clear skies, and remote location contribute to both ideal observation conditions and a history of aerial anomaly reports. The area is also of significant pre-Hispanic (Guanche) sacred importance.",
+        "witnesses": "Various over decades",
+        "witness_count_estimate": "dozens",
+        "confidence": "medium",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["volcanic", "teide", "recurring", "guanche", "high_altitude"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.3667, 39.4167]
+      },
+      "properties": {
+        "id": "UFO-ES-013",
+        "name": "Cáceres Daylight Attack — Nicolás Sánchez Martín",
+        "name_es": "Ataque diurno de Cáceres — Nicolás Sánchez Martín",
+        "category": "ufo_encounter",
+        "date": "1976-01-01",
+        "date_precision": "year",
+        "description": "One of the reported 'aggressive encounter' cases from the 1970s Spanish UFO wave. Nicolás Sánchez Martín in the Cáceres area reported a hostile daytime encounter with an anomalous entity or craft. Details come primarily from documentary and investigative journalism sources covering the broader wave of 1970s encounters across Extremadura.",
+        "witnesses": "Nicolás Sánchez Martín",
+        "witness_count_estimate": "1",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["hostile_encounter", "daylight", "extremadura", "1970s_wave"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.0081, 41.5653]
+      },
+      "properties": {
+        "id": "UFO-ES-014",
+        "name": "Tarrasa (Terrassa) Encounters — Joan Turu & José Félix Rodríguez",
+        "name_es": "Encuentros de Terrassa",
+        "category": "ufo_encounter",
+        "date": "1976-01-01",
+        "date_precision": "year",
+        "description": "Terrassa (Barcelona province) was the location of reported aggressive entity encounters involving witnesses Joan Turu and José Félix Rodríguez during the 1970s Spanish UFO wave. These cases are documented in the broader literature covering the wave of encounters across Catalonia and other regions of Spain.",
+        "witnesses": "Joan Turu, José Félix Rodríguez",
+        "witness_count_estimate": "2",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["hostile_encounter", "catalonia", "1970s_wave"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-14.0167, 28.4333]
+      },
+      "properties": {
+        "id": "PARA-ES-005",
+        "name": "La Mafasca — Fuerteventura Ghost Light",
+        "name_es": "La Mafasca",
+        "category": "paranormal_phenomenon",
+        "date": "1800-01-01",
+        "date_precision": "century",
+        "description": "A persistent tradition on Fuerteventura (Canary Islands) of an intelligent nocturnal light known as 'La Mafasca' that appears to follow or interact with observers. Described as a luminous phenomenon that moves purposefully and seems aware of witnesses. Part of a broader category of 'foo-fighter' type lights reported across Spain (see also Pardal in Albacete, Cayón in Cantabria).",
+        "witnesses": "Various over centuries",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["ghost_light", "intelligent_light", "foo_fighter", "fuerteventura", "folklore"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.0000, 38.8500]
+      },
+      "properties": {
+        "id": "PARA-ES-006",
+        "name": "El Pardal — Albacete Ghost Light",
+        "name_es": "El Pardal de Albacete",
+        "category": "paranormal_phenomenon",
+        "date": "1800-01-01",
+        "date_precision": "century",
+        "description": "A tradition in the Albacete region of La Mancha of an intelligent nocturnal light known as 'El Pardal'. Similar to La Mafasca (Fuerteventura) and the lights of Cayón (Cantabria), it's described as following observers and appearing to display purposeful behavior. Part of the broader Spanish 'foo-fighter' light tradition.",
+        "witnesses": "Various over generations",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["ghost_light", "intelligent_light", "foo_fighter", "albacete", "la_mancha"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.5333, 43.3333]
+      },
+      "properties": {
+        "id": "PARA-ES-007",
+        "name": "Cayón — Cantabria Ghost Light",
+        "name_es": "Luces de Cayón (Cantabria)",
+        "category": "paranormal_phenomenon",
+        "date": "1800-01-01",
+        "date_precision": "century",
+        "description": "Recurring reports of intelligent nocturnal lights in the Cayón area of Cantabria. Like La Mafasca and El Pardal, these lights are described as following or responding to observers. Part of Spain's widespread tradition of anomalous lights in rural areas.",
+        "witnesses": "Various over generations",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["ghost_light", "intelligent_light", "foo_fighter", "cantabria"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.6847, 40.4310]
+      },
+      "properties": {
+        "id": "HAUNT-ES-014",
+        "name": "Teatro Pavón / Barceló Theatre (Madrid)",
+        "name_es": "Teatro Pavón (Madrid)",
+        "category": "haunted_building",
+        "date": "1922-03-02",
+        "date_precision": "day",
+        "description": "On March 2, 1922, playwright Luis Antón del Olmet was shot dead by writer Alfonso Vidal y Planas in this Madrid theatre during an argument over a woman and a literary rivalry. The spirit of Olmet is said to wander the building. Now a popular nightclub and concert venue.",
+        "witnesses": "Staff, visitors",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Olive Press — Ten most haunted houses in Spain",
+            "url": "https://www.theolivepress.es/spain-news/2021/10/29/halloween-these-are-the-ten-most-haunted-houses-around-spain/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["theatre", "murder", "playwright", "madrid", "nightclub"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.5333, 37.3833]
+      },
+      "properties": {
+        "id": "HAUNT-ES-015",
+        "name": "Monasterio del Diablo — Carmona",
+        "name_es": "Convento de Santa Clara / Monasterio del Diablo (Carmona)",
+        "category": "haunted_building",
+        "date": "1628-01-01",
+        "date_precision": "year",
+        "description": "A convent in Carmona (Sevilla) associated with a documented 1628 haunting during the Inquisition era. For 87 consecutive nights, witnesses reported a ghostly female figure appearing to swaddle a sleeping infant — the crib moved on its own and background choral sounds were heard. A friar was sent to investigate and supposedly witnessed the phenomenon. According to the legend, the ghost had 'unfinished business' and departed after resolving it on the 87th night. Some claim the sounds continue on certain nights.",
+        "witnesses": "Household members, a friar, Inquisition-era records",
+        "witness_count_estimate": "5+",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Barceló — Halloween lugares encantados",
+            "url": "https://www.barcelo.com/pinandtravel/es/halloween-lugares-mas-encantados-de-espana/",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["convent", "inquisition", "ghost_mother", "87_nights", "historical"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-8.6500, 42.2833]
+      },
+      "properties": {
+        "id": "PARA-ES-008",
+        "name": "Porta do Alén — Gateway to the Underworld",
+        "name_es": "Porta do Alén — Portal al inframundo",
+        "category": "paranormal_phenomenon",
+        "date": "1000-01-01",
+        "date_precision": "millennium",
+        "description": "A location in Pontevedra (Galicia) identified in Celtic-Galician tradition as a gateway to the underworld or otherworld. Galicia's Celtic heritage contributes to rich folklore about thin places between worlds, and this site is among the most notable. Connected to broader Galician traditions about the Santa Compaña (ghostly procession of the dead).",
+        "witnesses": "Folkloric tradition",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "The Travel Daily — Paranormal places in Spain",
+            "url": "https://www.thetraveldaily.co.uk/article/2022/10/21/halloween-holidays-ten-paranormal-places-you-can-actually-visit-spain",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["portal", "underworld", "celtic", "galicia", "folklore", "santa_compana"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.1500, 41.9333]
+      },
+      "properties": {
+        "id": "UFO-ES-015",
+        "name": "Próspera Muñoz Abduction Case",
+        "name_es": "Caso de abducción de Próspera Muñoz",
+        "category": "ufo_abduction",
+        "date": "1975-01-01",
+        "date_precision": "decade",
+        "description": "One of Spain's most notable reported abduction cases. Próspera Muñoz described being taken aboard a craft against her will, with detailed accounts of the interior and the beings she encountered. The case is highlighted in Spanish UFO literature as one of the more credible fourth-phase (abduction) accounts, distinct from the majority of Spanish cases which tend to be first- or second-phase sightings.",
+        "witnesses": "Próspera Muñoz",
+        "witness_count_estimate": "1",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["abduction", "fourth_phase", "female_witness"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.1697, 41.3874]
+      },
+      "properties": {
+        "id": "HAUNT-ES-016",
+        "name": "Casa Argelich (Rambla de Catalunya 34)",
+        "name_es": "Casa Argelich",
+        "category": "haunted_building",
+        "date": "1896-01-01",
+        "date_precision": "year",
+        "description": "Residential building constructed in 1896 on Barcelona's Rambla de Catalunya. The building has become an emblem of horror cinema in Spain and maintains an enigmatic presence in popular culture. Associated with dark legends and reported paranormal activity, contributing to Barcelona's catalogue of haunted properties.",
+        "witnesses": "Various residents and visitors",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "CatalunyaPress — Casas encantadas de Cataluña",
+            "url": "https://www.catalunyapress.es/texto-diario/mostrar/4909249/descubre-casas-encantadas-famosas-cataluna",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["barcelona", "residential", "horror_cinema", "rambla"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.4167, 41.6000]
+      },
+      "properties": {
+        "id": "PARA-ES-009",
+        "name": "Vallgorguina — Witchcraft Center",
+        "name_es": "Vallgorguina — Centro de brujería",
+        "category": "paranormal_phenomenon",
+        "date": "1500-01-01",
+        "date_precision": "century",
+        "description": "A town in the Vallès Oriental (Barcelona province) historically known as a center of witchcraft and occult practices. The area features prominently in Catalonia's folklore of bruixeria (witchcraft), with traditions of gatherings, herbal knowledge, and supernatural occurrences stretching back centuries.",
+        "witnesses": "Historical and folkloric tradition",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "CatalunyaPress — Casas encantadas de Cataluña",
+            "url": "https://www.catalunyapress.es/texto-diario/mostrar/4909249/descubre-casas-encantadas-famosas-cataluna",
+            "type": "journalism"
+          }
+        ],
+        "tags": ["witchcraft", "catalonia", "folklore", "occult"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.1622, 41.7464]
+      },
+      "properties": {
+        "id": "UFO-ES-016",
+        "name": "El Condesito Farm Encounter",
+        "name_es": "Encuentro en la finca El Condesito",
+        "category": "ufo_encounter",
+        "date": "1970-01-01",
+        "date_precision": "decade",
+        "description": "A farm location in Soria province where multiple witnesses reported encounters with strange beings. The case is documented within the broader literature of the 1970s Spanish UFO wave and involves entity sightings in a rural agricultural setting.",
+        "witnesses": "Farm workers, residents",
+        "witness_count_estimate": "unknown",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "Tubi — EXtraterrestrials S01E08",
+            "url": "https://tubitv.com/tv-shows/200120424/s01-e08-ufos-in-spain-the-last-great-wave",
+            "type": "documentary"
+          }
+        ],
+        "tags": ["entity", "farm", "rural", "soria", "1970s_wave"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.9000, 39.0000]
+      },
+      "properties": {
+        "id": "UFO-ES-017",
+        "name": "Albacete Province — Timermans Michelin Man Encounter",
+        "name_es": "Encuentro de Timermans — Seres tipo Michelin",
+        "category": "cryptid_entity",
+        "date": "1974-07-01",
+        "date_precision": "month",
+        "description": "Witness Timermans, traveling by motorcycle, observed two humanoid figures crossing a white earthen road. The beings displayed distinctive ringed outlines reminiscent of the Michelin Man mascot. The encounter lasted approximately 30 seconds; when he approached on his motorcycle, the entities vanished. Documented by Miguel Peyro Garcia in the June 1980 APRO Bulletin. Similar 'Michelin Man' entities have been reported in France, England, and the USA.",
+        "witnesses": "Timermans",
+        "witness_count_estimate": "1",
+        "confidence": "low",
+        "official_investigation": false,
+        "declassified": false,
+        "sources": [
+          {
+            "title": "APRO Bulletin, June 1980 (via Medium)",
+            "url": "https://medium.com/@Cristina_Gomez/skies-in-spain-hide-300-years-of-ufo-encounters-f678d7a686a4",
+            "type": "research"
+          }
+        ],
+        "tags": ["humanoid", "michelin_man", "vanished", "motorcycle", "ringed_body"]
+      }
+    }
+  ]
+}

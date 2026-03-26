@@ -1,0 +1,5283 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Ancient Monuments of Spain",
+    "description": "Comprehensive dataset of ancient monuments in Spain (>=3000 years old or modern structures built over ancient sacred sites). Covers megalithic sites, cave sites, fortified settlements, Phoenician/Carthaginian colonies, Roman-over-ancient sites, churches over pre-Christian sites, and Talayotic Balearic sites.",
+    "generated": "2026-03-26T15:12:46.379229Z",
+    "count": 155
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5481,
+          36.9461
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-001",
+        "name": "Dolmen de Menga",
+        "name_es": "Dolmen de Menga",
+        "category": "megalithic",
+        "description": "One of the largest known ancient megalithic structures in Europe. UNESCO World Heritage Site since 2016. A large gallery dolmen dating to ~3750-3650 BC, 27.5m long, 6m wide, 3.5m high.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Antequera Dolmens Site",
+            "url": "https://whc.unesco.org/en/list/1501",
+            "type": "heritage"
+          },
+          {
+            "title": "Megalithic Portal - Menga",
+            "url": "https://www.megalithic.co.uk/article.php?sid=8262",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "dolmen",
+          "UNESCO",
+          "neolithic",
+          "antequera"
+        ],
+        "date": "-3700-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5472,
+          36.9458
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-002",
+        "name": "Dolmen de Viera",
+        "name_es": "Dolmen de Viera",
+        "category": "megalithic",
+        "description": "Corridor dolmen at Antequera, discovered 1903 by brothers Viera. 21m long passage aligned with sunrise on the spring equinox. UNESCO World Heritage Site.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Antequera Dolmens Site",
+            "url": "https://whc.unesco.org/en/list/1501",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "dolmen",
+          "UNESCO",
+          "neolithic",
+          "antequera"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5333,
+          36.9567
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-003",
+        "name": "Tholos de El Romeral",
+        "name_es": "Tholos de El Romeral",
+        "category": "megalithic",
+        "description": "False-cupola tholos tomb at Antequera, the oldest known in the Iberian Peninsula. Two circular chambers covered by corbelled vaults. Aligned with El Torcal mountain. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Antequera Dolmens Site",
+            "url": "https://whc.unesco.org/en/list/1501",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "tholos",
+          "UNESCO",
+          "chalcolithic",
+          "antequera"
+        ],
+        "date": "-2500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0667,
+          37.4167
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-004",
+        "name": "Valencina de la Concepcion Megalithic Complex",
+        "name_es": "Conjunto Megalitico de Valencina de la Concepcion",
+        "category": "megalithic",
+        "description": "Major Copper Age settlement and necropolis near Seville. Includes the tholos of La Pastora, Matarrubilla, Montelirio, and Ontiveros. One of the largest chalcolithic sites in Iberia, spanning ~450 ha.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Valencina-Castilleja Research",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "sevilla",
+          "chalcolithic",
+          "necropolis",
+          "tholos",
+          "copper_age"
+        ],
+        "date": "-3200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6167,
+          37.2667
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-005",
+        "name": "Dolmen de Soto",
+        "name_es": "Dolmen de Soto",
+        "category": "megalithic",
+        "description": "Large corridor dolmen near Trigueros, Huelva. Discovered 1922 by Armando de Soto. Contains engraved stones with anthropomorphic figures and geometric motifs. 20.9m long gallery.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Megalithic Portal - Soto",
+            "url": "https://www.megalithic.co.uk/article.php?sid=6232",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "huelva",
+          "dolmen",
+          "neolithic",
+          "rock_art"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.05,
+          37.4917
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-006",
+        "name": "Dolmenes de Gorafe",
+        "name_es": "Dolmenes de Gorafe",
+        "category": "megalithic",
+        "description": "The largest concentration of megalithic monuments in Spain with over 240 documented dolmens and tombs spread across the Gorafe basin in Granada province. Dates range from 3000-2000 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Gorafe Megalithic Park",
+            "url": "https://www.gorafe.es/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "granada",
+          "dolmen",
+          "necropolis",
+          "neolithic",
+          "chalcolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.52,
+          36.96
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-007",
+        "name": "Los Millares",
+        "name_es": "Los Millares",
+        "category": "megalithic",
+        "description": "Copper Age fortified settlement and necropolis in Almeria. Occupied ~3200-2200 BC. Contains over 80 passage tombs, a citadel with concentric walls, and aqueduct. One of the most important chalcolithic sites in Western Europe.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia - Los Millares",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "almeria",
+          "chalcolithic",
+          "copper_age",
+          "necropolis",
+          "fortified"
+        ],
+        "date": "-3200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.85,
+          36.73
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-008",
+        "name": "Dolmen de Alberite",
+        "name_es": "Dolmen de Alberite",
+        "category": "megalithic",
+        "description": "Large gallery dolmen near Villamartin, Cadiz. One of the earliest megalithic constructions in the Iberian Peninsula, dating to ~4000 BC. Contains ochre paintings and ritual artifacts.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal - Alberite",
+            "url": "https://www.megalithic.co.uk/article.php?sid=28006",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "cadiz",
+          "dolmen",
+          "neolithic",
+          "rock_art"
+        ],
+        "date": "-4000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6,
+          38.71
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-009",
+        "name": "Dolmen de Cancho Roano",
+        "name_es": "Cancho Roano",
+        "category": "megalithic",
+        "description": "Tartessian sanctuary-palace near Zalamea de la Serena, Badajoz. Built in three successive phases (6th-5th century BC) over an earlier sacred site. Destroyed ritually by fire. Unique in Iberia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Ministerio de Cultura - Cancho Roano",
+            "url": "https://www.culturaydeporte.gob.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "badajoz",
+          "tartessian",
+          "sanctuary",
+          "iron_age"
+        ],
+        "date": "-0600-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.59,
+          42.58
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-010",
+        "name": "La Chabola de la Hechicera",
+        "name_es": "La Chabola de la Hechicera",
+        "category": "megalithic",
+        "description": "Well-preserved dolmen in Elvillar, Alava, Basque Country. Name means 'The Witch's Hut'. Passage tomb with a large capstone. Part of the Rioja Alavesa dolmen group. ~3500 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/article.php?sid=6228",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "alava",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.35,
+          42.83
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-011",
+        "name": "Sorginetxe Dolmen",
+        "name_es": "Dolmen de Sorginetxe",
+        "category": "megalithic",
+        "description": "Dolmen near Agurain (Salvatierra), Alava. Name means 'House of the Witch' in Basque. Simple dolmen with large capstone, dating to late Neolithic. Basque Country cultural heritage.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal - Sorginetxe",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "alava",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.79,
+          42.65
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-012",
+        "name": "Dolmen de Artajona",
+        "name_es": "Dolmen de Artajona (Portillo de Enériz)",
+        "category": "megalithic",
+        "description": "Dolmen near Artajona, Navarra. Also known as Portillo de Eneriz. Passage tomb with corridor and circular chamber. Neolithic.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Turismo Navarra",
+            "url": "https://www.turismo.navarra.es/",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "navarra",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.35,
+          43.04
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-013",
+        "name": "Dolmen de Otsoportillo",
+        "name_es": "Dolmen de Otsoportillo",
+        "category": "megalithic",
+        "description": "Dolmen in the Aralar mountains, Navarra. Part of a cluster of megalithic monuments in the Pyrenean foothills. Late Neolithic.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "navarra",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.52,
+          42.89
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-014",
+        "name": "Dolmen de Sakulo",
+        "name_es": "Dolmen de Sakulo",
+        "category": "megalithic",
+        "description": "Dolmen near the village of Sakulo in Navarra. Simple chamber tomb typical of the western Pyrenean megalithic tradition.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "navarra",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.58,
+          42.57
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-015",
+        "name": "Cromlech of Elvillar",
+        "name_es": "Cromlech de Elvillar",
+        "category": "megalithic",
+        "description": "Stone circle near Elvillar, Rioja Alavesa, Basque Country. Part of the rich megalithic landscape of the Alava region.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "alava",
+          "stone_circle",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.85,
+          43.18
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-016",
+        "name": "Dolmen de Dombate",
+        "name_es": "Dolmen de Dombate",
+        "category": "megalithic",
+        "description": "One of the finest megalithic monuments in Galicia, near Cabana de Bergantiños, A Coruña. Double-chambered passage tomb with polychrome paintings and engravings inside. ~3800-3600 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Xunta de Galicia - Dombate",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "dolmen",
+          "neolithic",
+          "rock_art",
+          "passage_tomb"
+        ],
+        "date": "-3700-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.95,
+          42.67
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-017",
+        "name": "Dolmen de Axeitos",
+        "name_es": "Dolmen de Axeitos (Pedra do Arca)",
+        "category": "megalithic",
+        "description": "Also known as Pedra do Arca, near Riveira, A Coruña. One of the best-known dolmens in Galicia. Simple chamber with large granite capstone.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Turismo de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.05,
+          43.3
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-018",
+        "name": "Mamoas de A Mourela",
+        "name_es": "Mamoas de A Mourela",
+        "category": "megalithic",
+        "description": "Group of burial mounds (mamoas) in As Pontes, A Coruña. Part of the extensive Galician megalithic tradition. Over 20 documented mounds.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "mamoa",
+          "burial_mound",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.86,
+          42.34
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-019",
+        "name": "Dolmen de Casa dos Mouros",
+        "name_es": "Dolmen de Casa dos Mouros",
+        "category": "megalithic",
+        "description": "Passage tomb near Ourense, Galicia. Name means 'House of the Moors', a common Galician folk name for megalithic monuments. Well-preserved chamber and corridor.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "ourense",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.65,
+          42.43
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-020",
+        "name": "Mamoas de Chan de Armada",
+        "name_es": "Mamoas de Chan de Armada",
+        "category": "megalithic",
+        "description": "Cluster of Neolithic burial mounds near Pontevedra, Galicia. Illustrates the dense distribution of megalithic culture in northwest Iberia.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "pontevedra",
+          "mamoa",
+          "burial_mound",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.17,
+          42.26
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-021",
+        "name": "Creu d'en Cobertella",
+        "name_es": "Creu d'en Cobertella",
+        "category": "megalithic",
+        "description": "Largest dolmen in Catalonia, near Roses, Girona. The capstone weighs approximately 17 tonnes. Late Neolithic, ~3000-2700 BC. Part of the Alt Emporda megalithic cluster.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Generalitat de Catalunya",
+            "url": "https://patrimoni.gencat.cat/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "girona",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.42,
+          41.78
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-022",
+        "name": "Dolmen de la Cabana del Moro",
+        "name_es": "Dolmen de la Cabana del Moro",
+        "category": "megalithic",
+        "description": "Gallery dolmen near Torrent, Lleida. Also known as Cabana del Moro (The Moor's Hut). Catalan cultural heritage site.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "lleida",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.33,
+          41.73
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-023",
+        "name": "Pedra Gentil",
+        "name_es": "Pedra Gentil",
+        "category": "megalithic",
+        "description": "Dolmen near Vallgorguina, Barcelona. Also known as Pedra Arca. One of the best-known megalithic monuments near Barcelona. Simple chamber type.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "barcelona",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.03,
+          41.87
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-024",
+        "name": "Dolmen de la Cova d'en Daina",
+        "name_es": "Dolmen de la Cova d'en Daina",
+        "category": "megalithic",
+        "description": "Well-preserved gallery dolmen near Romanya de la Selva, Girona. Named after a legendary local character. Passage and chamber are clearly visible. Late Neolithic.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Generalitat de Catalunya",
+            "url": "https://patrimoni.gencat.cat/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "girona",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-2800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.23,
+          42.25
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-025",
+        "name": "Dolmen de Llanera",
+        "name_es": "Dolmen de Llanera",
+        "category": "megalithic",
+        "description": "Gallery dolmen near Sort, Lleida, in the Catalan Pyrenees. Part of the Pyrenean megalithic tradition linking Iberian and French megalithic cultures.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "lleida",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.55,
+          39.0
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-026",
+        "name": "Dolmen de Lacara",
+        "name_es": "Dolmen de Lacara",
+        "category": "megalithic",
+        "description": "One of the largest and most impressive passage tombs in Extremadura, near Merida. Long corridor (20m) leading to a circular chamber. Built ~4000-3000 BC. Well-preserved.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Extremadura",
+            "url": "https://www.juntaex.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "badajoz",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.02,
+          39.43
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-027",
+        "name": "Anta de la Marquesa",
+        "name_es": "Anta de la Marquesa",
+        "category": "megalithic",
+        "description": "Megalithic tomb near Valencia de Alcantara, Caceres. Part of a cluster of over 40 dolmens in the Alcantara area, one of the densest megalithic landscapes in Iberia.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "caceres",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.24,
+          39.41
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-028",
+        "name": "Dolmenes de Valencia de Alcantara",
+        "name_es": "Dolmenes de Valencia de Alcantara",
+        "category": "megalithic",
+        "description": "Cluster of over 40 megalithic monuments near Valencia de Alcantara, Caceres. One of the largest concentrations of dolmens in western Iberia. Neolithic to Chalcolithic period.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Extremadura",
+            "url": "https://www.juntaex.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "caceres",
+          "dolmen",
+          "neolithic",
+          "cluster"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.17,
+          40.5
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-029",
+        "name": "Menhir de Ulaca",
+        "name_es": "Menhir de Ulaca",
+        "category": "megalithic",
+        "description": "Standing stone near the Vetton oppidum of Ulaca in Avila. Located in the Sierra de Gredos region. May have served as a boundary or ritual marker for the Iron Age settlement.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "menhir",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.28,
+          40.67
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-030",
+        "name": "Dolmen del Prado de las Cruces",
+        "name_es": "Dolmen del Prado de las Cruces",
+        "category": "megalithic",
+        "description": "Megalithic tomb near Bernuy-Salinero, Avila. Typical corridor dolmen from the late Neolithic period in the northern Meseta.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.55,
+          42.08
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-031",
+        "name": "Dolmen de Cubillejo de Lara",
+        "name_es": "Dolmen de Cubillejo de Lara",
+        "category": "megalithic",
+        "description": "Dolmen near Lara de los Infantes, Burgos. Part of the Castilian megalithic tradition in the upper Duero valley.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "burgos",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.27,
+          42.6
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-032",
+        "name": "Dolmen de Tella",
+        "name_es": "Dolmen de Tella",
+        "category": "megalithic",
+        "description": "Dolmen near Tella, Huesca, in the central Pyrenees. One of several megalithic monuments in the Sobrarbe region. Altitude ~1300m. Late Neolithic.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Turismo de Aragon",
+            "url": "https://www.turismodearagon.com/",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "aragon",
+          "huesca",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.15,
+          42.38
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-033",
+        "name": "Dolmen de Ibirque",
+        "name_es": "Dolmen de Ibirque",
+        "category": "megalithic",
+        "description": "Dolmen near Sabinanigo, Huesca. Part of the Pyrenean megalithic corridor linking Atlantic and Mediterranean cultures. ~3000 BC.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "aragon",
+          "huesca",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1203,
+          43.3781
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-034",
+        "name": "Cueva de Altamira (megalithic context)",
+        "name_es": "Cueva de Altamira",
+        "category": "megalithic",
+        "description": "Rock art site near Santillana del Mar, Cantabria. World-famous Paleolithic cave paintings (bison, horses, deer) dating to ~36,000-13,000 years ago. UNESCO World Heritage Site since 1985.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Cave of Altamira",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "cave_art",
+          "paleolithic",
+          "UNESCO",
+          "rock_art"
+        ],
+        "date": "-36000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.97,
+          43.29
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-035",
+        "name": "Cueva de El Castillo rock art",
+        "name_es": "Cueva de El Castillo (arte rupestre)",
+        "category": "megalithic",
+        "description": "Monte Castillo cave complex, Puente Viesgo, Cantabria. Contains some of the oldest known cave art in Europe, hand stencils dated to ~40,800 years ago (possibly Neanderthal). UNESCO.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Cave of Altamira and Paleolithic Cave Art",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "cave_art",
+          "paleolithic",
+          "UNESCO",
+          "rock_art"
+        ],
+        "date": "-40000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.06,
+          43.46
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-036",
+        "name": "Cueva de Tito Bustillo rock art",
+        "name_es": "Cueva de Tito Bustillo (arte rupestre)",
+        "category": "megalithic",
+        "description": "Cave near Ribadesella, Asturias with outstanding Paleolithic art including paintings, engravings, and sculptural reliefs. Dated ~22,000-10,000 years ago. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "cave_art",
+          "paleolithic",
+          "UNESCO",
+          "rock_art"
+        ],
+        "date": "-22000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.83,
+          37.33
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-037",
+        "name": "Conjunto Megalitico de Trigueros",
+        "name_es": "Conjunto Megalitico de Trigueros",
+        "category": "megalithic",
+        "description": "Group of megalithic monuments near Trigueros, Huelva. Includes several dolmens and burial structures from the Neolithic and Chalcolithic periods. Near Dolmen de Soto.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "huelva",
+          "dolmen",
+          "neolithic",
+          "cluster"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.85,
+          36.76
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-038",
+        "name": "Cueva de Nerja (megalithic context)",
+        "name_es": "Cueva de Nerja",
+        "category": "megalithic",
+        "description": "Large cave system near Nerja, Malaga. Contains Paleolithic art including possible depictions of seals. Occupation evidence from 25,000 years ago. Cave formations and archaeological deposits.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cueva de Nerja Foundation",
+            "url": "https://www.cuevadenerja.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "cave_art",
+          "paleolithic",
+          "rock_art"
+        ],
+        "date": "-25000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2,
+          37.51
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-039",
+        "name": "Necropolis de Panoría",
+        "name_es": "Necropolis de Panoría",
+        "category": "megalithic",
+        "description": "Megalithic necropolis near Darro, Granada. Cluster of passage tombs with aligned orientations, possibly astronomically significant. Part of the Gorafe megalithic landscape.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Universidad de Granada",
+            "url": "https://www.ugr.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "granada",
+          "necropolis",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.07,
+          37.42
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-040",
+        "name": "Dolmen de la Pastora",
+        "name_es": "Dolmen de la Pastora",
+        "category": "megalithic",
+        "description": "Tholos tomb within the Valencina de la Concepcion megalithic complex, Seville. Features an exceptionally long corridor (~42m). One of the longest passage tombs in Iberia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "sevilla",
+          "tholos",
+          "chalcolithic",
+          "passage_tomb"
+        ],
+        "date": "-2800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.55,
+          36.95
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-041",
+        "name": "Dolmen de Menga Gallery Entrance",
+        "name_es": "Cueva de Menga (galeria)",
+        "category": "megalithic",
+        "description": "Extended gallery and entrance area of the Menga dolmen complex at Antequera. Deep well inside the dolmen may have had ritual significance. Aligned with La Pena de los Enamorados rock face.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/1501",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "dolmen",
+          "UNESCO",
+          "neolithic"
+        ],
+        "date": "-3700-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19,
+          41.54
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-042",
+        "name": "Menhir de Mollet del Valles",
+        "name_es": "Menhir de Mollet del Valles",
+        "category": "megalithic",
+        "description": "Standing stone near Mollet del Valles, Barcelona. One of several menhirs documented in the Valles Oriental region of Catalonia.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "barcelona",
+          "menhir",
+          "neolithic"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.83,
+          37.42
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-043",
+        "name": "Dolmen de El Pozuelo",
+        "name_es": "Dolmen de El Pozuelo",
+        "category": "megalithic",
+        "description": "Group of megalithic tombs near Zalamea la Real, Huelva. One of the richest Neolithic funerary complexes in western Andalusia.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "huelva",
+          "dolmen",
+          "neolithic",
+          "necropolis"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.82,
+          43.3
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-044",
+        "name": "Cromlechs of Oianleku",
+        "name_es": "Cromlechs de Oianleku",
+        "category": "megalithic",
+        "description": "Group of stone circles (cromlechs or baratz in Basque) in the Oiartzun valley, Gipuzkoa. Bronze Age ritual/funerary monuments.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Gobierno Vasco",
+            "url": "https://www.euskadi.eus/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "gipuzkoa",
+          "stone_circle",
+          "bronze_age"
+        ],
+        "date": "-1500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.62,
+          42.58
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-045",
+        "name": "Dolmen de la Huesera",
+        "name_es": "Dolmen de la Huesera (El Sotillo)",
+        "category": "megalithic",
+        "description": "Passage tomb near Elvillar, Alava. Also called El Sotillo. Part of the Rioja Alavesa megalithic cluster alongside La Chabola de la Hechicera.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "alava",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.52,
+          42.35
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-046",
+        "name": "Atapuerca Archaeological Site",
+        "name_es": "Yacimientos de Atapuerca",
+        "category": "cave_site",
+        "description": "One of the most important paleoanthropological sites in the world. Contains evidence of the earliest known hominins in Europe (Homo antecessor, ~800,000 years ago). UNESCO World Heritage Site. Includes Sima de los Huesos, Gran Dolina, Sima del Elefante.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Atapuerca",
+            "url": "https://whc.unesco.org/en/list/989",
+            "type": "heritage"
+          },
+          {
+            "title": "Atapuerca Foundation",
+            "url": "https://www.atapuerca.org/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "burgos",
+          "paleolithic",
+          "UNESCO",
+          "hominid",
+          "atapuerca"
+        ],
+        "date": "-800000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1203,
+          43.3781
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-047",
+        "name": "Cueva de Altamira",
+        "name_es": "Cueva de Altamira",
+        "category": "cave_site",
+        "description": "The 'Sistine Chapel of Paleolithic Art'. Cave near Santillana del Mar with polychrome paintings of bison, horses, and deer. Occupied from ~36,000 to 13,000 years ago. UNESCO since 1985.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-36000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.97,
+          43.29
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-048",
+        "name": "Cueva del Castillo",
+        "name_es": "Cueva del Castillo",
+        "category": "cave_site",
+        "description": "Cave in Monte Castillo complex, Puente Viesgo. Contains some of the oldest cave art in the world — hand stencils dated to ~40,800 BP, possibly made by Neanderthals. Part of UNESCO site.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "paleolithic",
+          "UNESCO",
+          "cave_art",
+          "neanderthal"
+        ],
+        "date": "-40000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.06,
+          43.46
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-049",
+        "name": "Cueva de Tito Bustillo",
+        "name_es": "Cueva de Tito Bustillo",
+        "category": "cave_site",
+        "description": "Major Paleolithic cave near Ribadesella, Asturias. Outstanding art gallery with horses, deer, and abstract symbols. Occupied ~22,000-10,000 BP. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-22000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.33,
+          43.38
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-050",
+        "name": "Cueva de El Sidron",
+        "name_es": "Cueva de El Sidron",
+        "category": "cave_site",
+        "description": "Cave near Pilona, Asturias containing Neanderthal remains of at least 13 individuals, ~49,000 years old. Key site for Neanderthal genetics (first ancient DNA from Iberian Neanderthals).",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "CSIC Research",
+            "url": "https://www.csic.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "paleolithic",
+          "neanderthal",
+          "genetics"
+        ],
+        "date": "-49000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.29,
+          37.44
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-051",
+        "name": "Cueva de los Murcielagos",
+        "name_es": "Cueva de los Murcielagos",
+        "category": "cave_site",
+        "description": "Cave of the Bats near Zuheros, Cordoba. Neolithic occupation with human burials, esparto grass artifacts, and ceramic finds. One of the most important Neolithic sites in Andalusia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "cordoba",
+          "neolithic",
+          "burial"
+        ],
+        "date": "-5000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.38,
+          39.47
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-052",
+        "name": "Cueva de Maltravieso",
+        "name_es": "Cueva de Maltravieso",
+        "category": "cave_site",
+        "description": "Cave in Caceres with hand stencils dated to ~66,700 years ago, making them possibly the oldest known cave art in the world. Attributed to Neanderthals. Also contains later paintings.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Science Magazine - Neanderthal Cave Art",
+            "url": "https://www.science.org/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "caceres",
+          "paleolithic",
+          "neanderthal",
+          "cave_art"
+        ],
+        "date": "-66000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.85,
+          36.87
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-053",
+        "name": "Cueva de Ardales",
+        "name_es": "Cueva de Ardales",
+        "category": "cave_site",
+        "description": "Cave near Ardales, Malaga with Paleolithic paintings including red-ochre stained stalagmites attributed to Neanderthals (~65,000 BP). Also Upper Paleolithic and Neolithic occupation.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "PNAS - Neanderthal cave art",
+            "url": "https://www.pnas.org/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "paleolithic",
+          "neanderthal",
+          "cave_art"
+        ],
+        "date": "-65000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.28,
+          36.69
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-054",
+        "name": "Cueva de La Pileta",
+        "name_es": "Cueva de La Pileta",
+        "category": "cave_site",
+        "description": "Cave near Benaojan, Malaga. Contains Paleolithic art spanning ~28,000-8,000 years ago: fish, horses, goats, abstract symbols. Unique 'pregnant mare' figure.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cueva de La Pileta",
+            "url": "https://cuevadelapileta.org/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "paleolithic",
+          "cave_art"
+        ],
+        "date": "-28000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.63,
+          43.34
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-055",
+        "name": "Cueva de Santimamine",
+        "name_es": "Cueva de Santimamine",
+        "category": "cave_site",
+        "description": "Cave near Kortezubi, Vizcaya, Basque Country. Outstanding Paleolithic paintings of bison and other animals. Occupied from Aurignacian to Bronze Age (~30,000-2,000 BC).",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Gobierno Vasco",
+            "url": "https://www.euskadi.eus/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "vizcaya",
+          "paleolithic",
+          "cave_art"
+        ],
+        "date": "-30000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.28,
+          43.26
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-056",
+        "name": "Cueva de Ekain",
+        "name_es": "Cueva de Ekain",
+        "category": "cave_site",
+        "description": "Cave near Deba, Gipuzkoa. Contains exceptional Magdalenian paintings (~14,000 BP), especially horses considered among the finest in European cave art. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "basque_country",
+          "gipuzkoa",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-14000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.85,
+          36.76
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-057",
+        "name": "Cueva de Nerja",
+        "name_es": "Cueva de Nerja",
+        "category": "cave_site",
+        "description": "Major cave system near Nerja, Malaga. Evidence of human occupation from ~25,000 years ago. Contains Paleolithic art, massive cavern chambers, and extensive formations.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cueva de Nerja Foundation",
+            "url": "https://www.cuevadenerja.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "paleolithic",
+          "cave_art"
+        ],
+        "date": "-25000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.09,
+          39.93
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-058",
+        "name": "Cova des Pas",
+        "name_es": "Cova des Pas",
+        "category": "cave_site",
+        "description": "Burial cave in Ferreries, Menorca. Contains exceptionally preserved Talayotic-era burials (~1000 BC) with hair, textiles, and organic remains in remarkable condition.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "talayotic",
+          "burial",
+          "bronze_age"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.94,
+          43.38
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-059",
+        "name": "Cueva del Pendo",
+        "name_es": "Cueva del Pendo",
+        "category": "cave_site",
+        "description": "Cave near Escobedo, Cantabria. Contains a rich archaeological sequence from Mousterian to Bronze Age. Rock art frieze with deer and other animals. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-30000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.46,
+          43.27
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-060",
+        "name": "Cueva de Covalanas",
+        "name_es": "Cueva de Covalanas",
+        "category": "cave_site",
+        "description": "Cave near Ramales de la Victoria, Cantabria. Contains beautiful red-outline paintings of deer (~20,000 BP). Known as the 'Cave of the Red Deer'. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-20000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67,
+          43.42
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-061",
+        "name": "Cueva de la Garma",
+        "name_es": "Cueva de la Garma",
+        "category": "cave_site",
+        "description": "Cave complex near Omon, Cantabria. Exceptional Paleolithic site with a sealed living floor, art, and a Lower Gallery with undisturbed archaeological remains. UNESCO.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/310",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "cantabria",
+          "paleolithic",
+          "UNESCO",
+          "cave_art"
+        ],
+        "date": "-30000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.87,
+          41.89
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-062",
+        "name": "Castro de Santa Tecla",
+        "name_es": "Castro de Santa Trega",
+        "category": "fortified_settlement",
+        "description": "Large hilltop castro overlooking the Mino river mouth at A Guarda, Pontevedra. Occupied from ~4th century BC. Over 2,000 circular stone structures. Panoramic Atlantic views.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo de Santa Trega",
+            "url": "https://www.santategra.org/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "pontevedra",
+          "castro",
+          "iron_age",
+          "celtic"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.03,
+          42.66
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-063",
+        "name": "Castro de Barona",
+        "name_es": "Castro de Barona",
+        "category": "fortified_settlement",
+        "description": "Spectacularly located coastal castro on a peninsula near Porto do Son, A Coruna. Circular stone houses with defensive walls. Iron Age, ~1st century BC - 1st century AD.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "castro",
+          "iron_age",
+          "celtic",
+          "coastal"
+        ],
+        "date": "-0100-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.39,
+          43.14
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-064",
+        "name": "Castro de Viladonga",
+        "name_es": "Castro de Viladonga",
+        "category": "fortified_settlement",
+        "description": "Large castro near Castro de Rei, Lugo. Occupied from Iron Age through Roman period (~4th century BC - 5th century AD). Well-preserved circular houses and defensive structures. Museum.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo Castro de Viladonga",
+            "url": "https://www.castroviladonga.xunta.gal/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "lugo",
+          "castro",
+          "iron_age",
+          "celtic",
+          "romanized"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.74,
+          43.5
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-065",
+        "name": "Castro de Coana",
+        "name_es": "Castro de Coana (Castillon de Coana)",
+        "category": "fortified_settlement",
+        "description": "Castro near Coana, Asturias. Occupied from Iron Age. Notable for its pedras formosas (ritual sauna stones). One of the best-documented Asturian castros.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Gobierno del Principado de Asturias",
+            "url": "https://www.turismoasturias.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "castro",
+          "iron_age",
+          "celtic"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.44,
+          41.81
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-066",
+        "name": "Numancia",
+        "name_es": "Numancia",
+        "category": "fortified_settlement",
+        "description": "Legendary Celtiberian city near Garray, Soria. Famous for its resistance against Rome (153-133 BC). Besieged by Scipio Aemilianus. Inhabitants chose mass suicide over surrender. Symbol of resistance in Spanish culture.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Numancia Archaeological Site",
+            "url": "https://www.numanciasoria.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "soria",
+          "celtiberian",
+          "iron_age",
+          "roman_siege"
+        ],
+        "date": "-0800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.81,
+          39.89
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-067",
+        "name": "Segobriga",
+        "name_es": "Segobriga",
+        "category": "fortified_settlement",
+        "description": "Celtic-Iberian oppidum later Romanized, near Saelices, Cuenca. Major city of Celtiberia with theater, amphitheater, and forum. Pre-Roman origins as ritual center and mining settlement.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Parque Arqueologico de Segobriga",
+            "url": "https://www.segobriga.org/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "castilla_la_mancha",
+          "cuenca",
+          "celtiberian",
+          "iron_age",
+          "romanized"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.17,
+          42.11
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-068",
+        "name": "Contrebia Leucade",
+        "name_es": "Contrebia Leucade",
+        "category": "fortified_settlement",
+        "description": "Celtiberian fortified city near Aguilar del Rio Alhama, La Rioja. Rock-cut defenses including subterranean passages. One of the most impressive Iron Age fortifications in Iberia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Gobierno de La Rioja",
+            "url": "https://www.larioja.org/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "la_rioja",
+          "celtiberian",
+          "iron_age",
+          "rock_cut"
+        ],
+        "date": "-0600-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.57,
+          38.59
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-069",
+        "name": "El Cerro de los Santos",
+        "name_es": "El Cerro de los Santos",
+        "category": "fortified_settlement",
+        "description": "Iberian sanctuary site near Montealegre del Castillo, Albacete. Major votive deposit site with hundreds of Iberian sculptures including the famous Gran Dama Oferente. 5th-2nd century BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo Arqueologico Nacional",
+            "url": "https://www.man.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "castilla_la_mancha",
+          "albacete",
+          "iberian",
+          "iron_age",
+          "sanctuary"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.17,
+          40.5
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-070",
+        "name": "Ulaca",
+        "name_es": "Castro de Ulaca",
+        "category": "fortified_settlement",
+        "description": "Vetton oppidum near Solosancho, Avila. One of the largest pre-Roman settlements in the Meseta at ~70 hectares. Contains a rock-cut altar, sauna structure, and defensive walls. Granite architecture.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "vetton",
+          "iron_age",
+          "oppidum"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.79,
+          40.71
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-071",
+        "name": "Las Cogotas",
+        "name_es": "Castro de las Cogotas",
+        "category": "fortified_settlement",
+        "description": "Vetton castro near Cardenosa, Avila. Type site for the Cogotas culture. Iron Age settlement with verracos (stone animal sculptures), necropolis, and defensive walls.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "vetton",
+          "iron_age",
+          "cogotas_culture"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2,
+          40.72
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-072",
+        "name": "Mesa de Miranda",
+        "name_es": "Castro de la Mesa de Miranda",
+        "category": "fortified_settlement",
+        "description": "Large Vetton oppidum near Chamartín de la Sierra, Avila. Three defensive enclosures on a mesa. Important necropolis with warrior graves. Iron Age, 5th-1st century BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "vetton",
+          "iron_age",
+          "oppidum"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.49,
+          40.77
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-073",
+        "name": "Yecla de Yeltes",
+        "name_es": "Castro de Yecla de Yeltes",
+        "category": "fortified_settlement",
+        "description": "Vetton castro near Yecla de Yeltes, Salamanca. Notable for rock engravings (petroglyph panels) showing animals and symbols. Iron Age with continued use into Roman period.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "salamanca",
+          "vetton",
+          "iron_age",
+          "petroglyphs"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12,
+          41.46
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-074",
+        "name": "Castro de la Pena del Moro",
+        "name_es": "Castro de la Pena del Moro",
+        "category": "fortified_settlement",
+        "description": "Iberian fortified settlement near Sant Just Desvern, Barcelona. Layetan Iberian culture. Remains of houses and defensive walls. Strategically located on a hilltop overlooking the Llobregat plain.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Generalitat de Catalunya",
+            "url": "https://patrimoni.gencat.cat/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "barcelona",
+          "iberian",
+          "iron_age"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.02,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-075",
+        "name": "Castro de San Cibran de Las",
+        "name_es": "Castro de San Cibran de Las",
+        "category": "fortified_settlement",
+        "description": "Large Gallaecian castro near San Amaro, Ourense. Features two concentric walls, paved streets, and a central plaza. One of the best-preserved castros in Galicia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "ourense",
+          "castro",
+          "iron_age",
+          "celtic"
+        ],
+        "date": "-0200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74,
+          37.78
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-076",
+        "name": "Oppidum de Puente Tablas",
+        "name_es": "Oppidum de Puente Tablas",
+        "category": "fortified_settlement",
+        "description": "Large Iberian fortified settlement near Jaen. Major political center of the Oretani people. Monumental gateway, sanctuary, and palace structures. 7th-3rd century BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Universidad de Jaen",
+            "url": "https://www.ujaen.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "jaen",
+          "iberian",
+          "iron_age",
+          "oppidum"
+        ],
+        "date": "-0700-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.25,
+          40.18
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-077",
+        "name": "Castro de El Raso",
+        "name_es": "Castro de El Raso de Candeleda",
+        "category": "fortified_settlement",
+        "description": "Vetton settlement near Candeleda, Avila, at the foot of Sierra de Gredos. Contains houses, defensive walls, and a necropolis. Occupied 4th-1st century BC.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "vetton",
+          "iron_age"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.29,
+          36.53
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-078",
+        "name": "Gadir (Ancient Cadiz)",
+        "name_es": "Gadir (Cadiz fenicio)",
+        "category": "phoenician_carthaginian",
+        "description": "One of the oldest continuously inhabited cities in Western Europe. Founded by Phoenicians from Tyre ~1104 BC (traditional date). Temple of Melqart. Sarcophagi found in city center.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo de Cadiz",
+            "url": "https://www.museosdeandalucia.es/web/museodecadiz",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "cadiz",
+          "phoenician",
+          "bronze_age",
+          "temple"
+        ],
+        "date": "-1104-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69,
+          36.73
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-079",
+        "name": "Sexi (Ancient Almunecar)",
+        "name_es": "Sexi (Almunecar fenicio)",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician colony on the Granada coast founded ~8th century BC. Important Phoenician necropolis at Laurita and Puente de Noy with Egyptian alabaster vessels. Fish salting factory.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo Arqueologico de Almunecar",
+            "url": "https://www.almunecar.info/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "granada",
+          "phoenician",
+          "iron_age",
+          "necropolis"
+        ],
+        "date": "-0800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.42,
+          36.72
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-080",
+        "name": "Malaka (Ancient Malaga)",
+        "name_es": "Malaka (Malaga fenicia)",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician trading post established ~8th century BC. Name possibly from Phoenician 'mlk' (salt/to salt). Archaeological remains found beneath the modern city center.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo de Malaga",
+            "url": "https://www.museosdeandalucia.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "phoenician",
+          "iron_age"
+        ],
+        "date": "-0770-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.02,
+          36.75
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-081",
+        "name": "Abdera (Ancient Adra)",
+        "name_es": "Abdera (Adra fenicia)",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician colony near modern Adra, Almeria. Founded ~8th century BC. Later became important Roman city. Fish salting industry. Archaeological museum with Phoenician artifacts.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "almeria",
+          "phoenician",
+          "iron_age"
+        ],
+        "date": "-0800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.31,
+          38.86
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-082",
+        "name": "Sa Caleta Phoenician Settlement",
+        "name_es": "Poblado fenicio de Sa Caleta",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician settlement on Ibiza, founded ~7th century BC. UNESCO World Heritage Site. One of the best-preserved Phoenician urban layouts in the western Mediterranean. Abandoned ~600 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Ibiza Biodiversity and Culture",
+            "url": "https://whc.unesco.org/en/list/417",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "ibiza",
+          "phoenician",
+          "iron_age",
+          "UNESCO"
+        ],
+        "date": "-0650-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.43,
+          38.91
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-083",
+        "name": "Necropolis of Puig des Molins",
+        "name_es": "Necropolis de Puig des Molins",
+        "category": "phoenician_carthaginian",
+        "description": "Punic-Phoenician necropolis in Ibiza. UNESCO World Heritage Site. Over 3,000 tombs spanning 7th century BC to Roman period. Largest and best-preserved Phoenician necropolis in Mediterranean.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/417",
+            "type": "heritage"
+          },
+          {
+            "title": "Museo Puig des Molins",
+            "url": "https://www.ibiza.travel/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "ibiza",
+          "phoenician",
+          "punic",
+          "necropolis",
+          "UNESCO"
+        ],
+        "date": "-0700-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.48,
+          36.7
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-084",
+        "name": "Cerro del Villar",
+        "name_es": "Cerro del Villar",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician colony at the mouth of the Guadalhorce river, Malaga. Important trading center ~8th-6th century BC. Abandoned due to river flooding. Well-preserved stratigraphic sequence.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Universidad de Malaga",
+            "url": "https://www.uma.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "phoenician",
+          "iron_age",
+          "trading_post"
+        ],
+        "date": "-0750-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.66,
+          38.19
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-085",
+        "name": "La Fonteta",
+        "name_es": "La Fonteta",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician settlement near Guardamar del Segura, Alicante. 8th-6th century BC. Fortified town with monumental walls, metalworking workshops. Important easternmost Phoenician settlement on the Spanish coast.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "MARQ Museo Arqueologico de Alicante",
+            "url": "https://www.marqalicante.com/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "valencia",
+          "alicante",
+          "phoenician",
+          "iron_age",
+          "fortified"
+        ],
+        "date": "-0750-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1,
+          36.74
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-086",
+        "name": "Toscanos",
+        "name_es": "Toscanos",
+        "category": "phoenician_carthaginian",
+        "description": "Phoenician settlement near Torre del Mar, Malaga. Major trading post ~8th-6th century BC. Excavated by the German Archaeological Institute. Warehouse and residential structures.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "DAI - German Archaeological Institute",
+            "url": "https://www.dainst.org/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "phoenician",
+          "iron_age",
+          "trading_post"
+        ],
+        "date": "-0750-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34,
+          38.92
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-087",
+        "name": "Augusta Emerita (Merida)",
+        "name_es": "Augusta Emerita (Merida)",
+        "category": "roman_over_ancient",
+        "description": "Roman colony founded 25 BC over pre-Roman Lusitanian/Celtic settlement. UNESCO World Heritage. Temple of Diana, theater, amphitheater, aqueducts. Pre-Roman sacred spring documented.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Merida",
+            "url": "https://whc.unesco.org/en/list/664",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "badajoz",
+          "roman",
+          "UNESCO",
+          "lusitanian"
+        ],
+        "date": "-0025-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.12,
+          40.95
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-088",
+        "name": "Segovia Aqueduct",
+        "name_es": "Acueducto de Segovia",
+        "category": "roman_over_ancient",
+        "description": "Iconic Roman aqueduct (~1st century AD) in Segovia, built over a Celtiberian settlement. The city's pre-Roman name was possibly Segouia (Celtic for 'victory city'). UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Segovia",
+            "url": "https://whc.unesco.org/en/list/311",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "segovia",
+          "roman",
+          "UNESCO",
+          "celtiberian"
+        ],
+        "date": "0050-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.25,
+          41.12
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-089",
+        "name": "Tarraco (Tarragona)",
+        "name_es": "Tarraco (Tarragona)",
+        "category": "roman_over_ancient",
+        "description": "Roman provincial capital built over Iberian settlement of Kesse/Cesse (~218 BC). UNESCO World Heritage. Roman walls, circus, amphitheater, forum. Pre-Roman Iberian sanctuary beneath.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Tarraco",
+            "url": "https://whc.unesco.org/en/list/875",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "tarragona",
+          "roman",
+          "UNESCO",
+          "iberian"
+        ],
+        "date": "-0218-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.28,
+          39.68
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-090",
+        "name": "Saguntum",
+        "name_es": "Sagunto",
+        "category": "roman_over_ancient",
+        "description": "Roman city over the Iberian town of Arse. Famous for the siege by Hannibal (219 BC) that triggered the Second Punic War. Roman theater, forum, and castle over Iberian acropolis.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo Arqueologico de Sagunto",
+            "url": "https://www.sagunto.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "valencia",
+          "valencia",
+          "roman",
+          "iberian",
+          "punic_war"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.77,
+          42.46
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-091",
+        "name": "Las Medulas",
+        "name_es": "Las Medulas",
+        "category": "roman_over_ancient",
+        "description": "Roman gold mines in Leon, UNESCO World Heritage. Largest open-pit gold mine of the Roman Empire, using ruina montium technique. Pre-Roman Astur settlement existed before Roman exploitation began in 1st century AD.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Las Medulas",
+            "url": "https://whc.unesco.org/en/list/803",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "leon",
+          "roman",
+          "UNESCO",
+          "mining",
+          "astur"
+        ],
+        "date": "0025-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.12,
+          42.13
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-092",
+        "name": "Empuries",
+        "name_es": "Empuries",
+        "category": "roman_over_ancient",
+        "description": "Greek colony of Emporion (founded ~575 BC), later Roman Emporiae, built over earlier Iberian settlement. Unique site showing Greek, Roman, and Iberian layers. Museum.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museu d'Arqueologia de Catalunya",
+            "url": "https://www.mac.cat/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "girona",
+          "greek",
+          "roman",
+          "iberian"
+        ],
+        "date": "-0575-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.12,
+          39.85
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-093",
+        "name": "Pollentia",
+        "name_es": "Pollentia (Alcudia)",
+        "category": "roman_over_ancient",
+        "description": "Roman city near Alcudia, Mallorca, founded 123 BC over earlier Talayotic settlement. Forum, theater, and residential area excavated. Key site for understanding Roman conquest of the Balearic Islands.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museu de Pollentia",
+            "url": "https://www.alcudia.net/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "mallorca",
+          "roman",
+          "talayotic"
+        ],
+        "date": "-0123-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.37,
+          41.78
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-094",
+        "name": "Clunia",
+        "name_es": "Clunia Sulpicia",
+        "category": "roman_over_ancient",
+        "description": "Roman city near Penarranda de Duero, Burgos, over Celtiberian oppidum. Became conventus iuridicus capital. Large theater carved into rock, thermal complex. Galba proclaimed emperor here.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "burgos",
+          "roman",
+          "celtiberian"
+        ],
+        "date": "-0075-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.05,
+          37.44
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-095",
+        "name": "Italica",
+        "name_es": "Italica",
+        "category": "roman_over_ancient",
+        "description": "First Roman city founded in Hispania (206 BC) by Scipio Africanus, near Santiponce, Seville. Birthplace of emperors Trajan and Hadrian. Built over or beside earlier Turdetani settlement. Magnificent mosaics and amphitheater.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia - Italica",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "sevilla",
+          "roman",
+          "turdetani",
+          "UNESCO_tentative"
+        ],
+        "date": "-0206-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.77,
+          36.09
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-096",
+        "name": "Baelo Claudia",
+        "name_es": "Baelo Claudia",
+        "category": "roman_over_ancient",
+        "description": "Roman city near Bolonia beach, Cadiz. Built over earlier Phoenician/Punic settlement. Complete Roman urban layout: forum, basilica, temples, theater, fish salting factory.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia - Baelo Claudia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "cadiz",
+          "roman",
+          "phoenician",
+          "fish_salting"
+        ],
+        "date": "-0200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.64,
+          41.36
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-097",
+        "name": "Bilbilis",
+        "name_es": "Bilbilis (Calatayud)",
+        "category": "roman_over_ancient",
+        "description": "Roman city near Calatayud, Zaragoza, over Celtiberian settlement. Birthplace of poet Martial. Monumental theater and forum on terraced hillside. Celtiberian origins visible.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo de Calatayud",
+            "url": "https://www.calatayud.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "aragon",
+          "zaragoza",
+          "roman",
+          "celtiberian"
+        ],
+        "date": "-0200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.54,
+          42.88
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-098",
+        "name": "Santiago de Compostela Cathedral",
+        "name_es": "Catedral de Santiago de Compostela",
+        "category": "christian_over_pagan",
+        "description": "Major pilgrimage cathedral built over a pre-Roman necropolis. Tradition claims the tomb of St. James, but archaeological evidence shows the site was a Roman cemetery, possibly with earlier Priscillianist or pagan shrine. The pre-Christian significance of the site likely contributed to its sacredness.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cathedral of Santiago",
+            "url": "https://catedraldesantiago.es/",
+            "type": "heritage"
+          },
+          {
+            "title": "UNESCO",
+            "url": "https://whc.unesco.org/en/list/347",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "cathedral",
+          "pre_roman",
+          "necropolis",
+          "camino",
+          "UNESCO"
+        ],
+        "date": "0829-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.84,
+          41.59
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-099",
+        "name": "Montserrat Monastery",
+        "name_es": "Monasterio de Montserrat",
+        "category": "christian_over_pagan",
+        "description": "Benedictine monastery on a pre-Christian sacred mountain near Barcelona. The distinctive serrated rock formations were venerated in Iberian and possibly earlier cults. Roman temple of Venus documented. Black Madonna (La Moreneta) may reflect earlier earth-goddess worship.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Montserrat Monastery",
+            "url": "https://www.montserratvisita.com/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "barcelona",
+          "monastery",
+          "sacred_mountain",
+          "iberian",
+          "black_madonna"
+        ],
+        "date": "0880-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.05,
+          43.31
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-100",
+        "name": "Covadonga Basilica",
+        "name_es": "Basilica de Covadonga",
+        "category": "christian_over_pagan",
+        "description": "Basilica and holy cave in Asturias, built at a sacred spring in a dramatic mountain setting. Pre-Christian cave shrine, likely dedicated to a water deity. Associated with the legend of the Battle of Covadonga (722) and the beginning of the Reconquista. The sacred spring still flows through the cave.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Basilica de Covadonga",
+            "url": "https://www.covadonga.com/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "basilica",
+          "sacred_spring",
+          "cave_shrine",
+          "pre_christian"
+        ],
+        "date": "0722-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.33,
+          39.45
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-101",
+        "name": "Guadalupe Monastery",
+        "name_es": "Real Monasterio de Guadalupe",
+        "category": "christian_over_pagan",
+        "description": "Royal monastery in Caceres, UNESCO World Heritage. Built on a pre-Roman sacred site. Visigothic settlement preceded the Christian foundation. Legend attributes the statue's discovery to a buried image from Visigothic times, suggesting continuity of sacred veneration at this location.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Guadalupe",
+            "url": "https://whc.unesco.org/en/list/665",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "caceres",
+          "monastery",
+          "UNESCO",
+          "visigothic",
+          "pre_roman"
+        ],
+        "date": "1340-01-01",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.78,
+          37.88
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-102",
+        "name": "Mosque-Cathedral of Cordoba",
+        "name_es": "Mezquita-Catedral de Cordoba",
+        "category": "christian_over_pagan",
+        "description": "Extraordinary palimpsest of sacred architecture: Roman temple of Janus (1st century) -> Visigothic church of San Vicente (6th century) -> Great Mosque (8th-10th century) -> Catholic Cathedral (13th century). Each layer built directly over the previous. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Cordoba",
+            "url": "https://whc.unesco.org/en/list/313",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "cordoba",
+          "mosque",
+          "cathedral",
+          "roman_temple",
+          "UNESCO",
+          "visigothic"
+        ],
+        "date": "-0100-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.25,
+          41.12
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-103",
+        "name": "Cathedral of Tarragona",
+        "name_es": "Catedral de Tarragona",
+        "category": "christian_over_pagan",
+        "description": "Gothic cathedral built directly over the Roman Temple of Augustus (1st century BC), which itself was built over an Iberian sacred precinct. Roman temple podium visible in the cloister. UNESCO World Heritage context.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Catedral de Tarragona",
+            "url": "https://www.catedraldetarragona.com/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "tarragona",
+          "cathedral",
+          "roman_temple",
+          "iberian"
+        ],
+        "date": "1171-01-01",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.65,
+          43.0
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-104",
+        "name": "Santa Eulalia de Boveda",
+        "name_es": "Santa Eulalia de Boveda",
+        "category": "christian_over_pagan",
+        "description": "Unique monument near Lugo: a Visigothic church (7th century) built directly over a Roman nymphaeum (3rd century) dedicated to a water cult. Underground chamber with pool, polychrome paintings of birds and vegetation. Evidence of pre-Roman sacred spring veneration.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "lugo",
+          "nymphaeum",
+          "visigothic",
+          "sacred_spring",
+          "roman"
+        ],
+        "date": "0300-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.53,
+          41.39
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-105",
+        "name": "San Baudelio de Berlanga",
+        "name_es": "Ermita de San Baudelio de Berlanga",
+        "category": "christian_over_pagan",
+        "description": "Mozarabic hermitage near Casillas de Berlanga, Soria, built over a cave sanctuary. The cave beneath the church shows evidence of earlier veneration. Unique palm-tree column supporting the vault. Romanesque frescoes (many now in US museums).",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Ministerio de Cultura",
+            "url": "https://www.culturaydeporte.gob.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "soria",
+          "mozarabic",
+          "cave_sanctuary",
+          "frescoes"
+        ],
+        "date": "1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.66,
+          42.51
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-106",
+        "name": "San Juan de la Pena Monastery",
+        "name_es": "Monasterio de San Juan de la Pena",
+        "category": "christian_over_pagan",
+        "description": "Monastery dramatically built under a massive rock overhang near Jaca, Huesca. Pre-Christian sacred cliff site. The natural rock shelter was likely venerated before Christian era. Romanesque cloister with carved capitals. Royal pantheon of Aragon. Holy Grail legend.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Monasterio de San Juan de la Pena",
+            "url": "https://www.monasteriosanjuan.com/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "aragon",
+          "huesca",
+          "monastery",
+          "sacred_cliff",
+          "pre_christian",
+          "romanesque"
+        ],
+        "date": "0920-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.99,
+          37.39
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-107",
+        "name": "Cathedral of Seville",
+        "name_es": "Catedral de Sevilla",
+        "category": "christian_over_pagan",
+        "description": "Largest Gothic cathedral in the world, built over the Almohad Great Mosque (12th century), which was built over a Visigothic church, over a Roman temple. The Giralda minaret/bell tower preserves the Islamic structure. UNESCO World Heritage.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Seville",
+            "url": "https://whc.unesco.org/en/list/383",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "sevilla",
+          "cathedral",
+          "mosque",
+          "roman_temple",
+          "UNESCO"
+        ],
+        "date": "1401-01-01",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.36,
+          39.71
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-108",
+        "name": "Santa Maria de Melque",
+        "name_es": "Santa Maria de Melque",
+        "category": "christian_over_pagan",
+        "description": "Visigothic church near San Martin de Montalban, Toledo. Built ~7th century over a pre-Roman sacred site. Cruciform plan, horseshoe arches. One of the best-preserved Visigothic churches in Spain. Nearby Roman villa and earlier settlement.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla-La Mancha",
+            "url": "https://www.castillalamancha.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_la_mancha",
+          "toledo",
+          "visigothic",
+          "pre_roman"
+        ],
+        "date": "0680-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.98,
+          41.49
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-109",
+        "name": "San Pedro de la Nave",
+        "name_es": "San Pedro de la Nave",
+        "category": "christian_over_pagan",
+        "description": "Visigothic church near Campillo, Zamora. Built ~7th century. Contains exceptional carved capitals with biblical scenes and pre-Christian Celtic-influenced decorative motifs (interlace, animal figures). Relocated in 1930 due to reservoir.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "zamora",
+          "visigothic",
+          "celtic_motifs"
+        ],
+        "date": "0680-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.87,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-110",
+        "name": "San Millan de la Cogolla",
+        "name_es": "Monasterio de San Millan de la Cogolla",
+        "category": "christian_over_pagan",
+        "description": "Twin monasteries (Suso and Yuso) in La Rioja. UNESCO World Heritage. San Millan (St. Emilian) established his hermitage in a pre-existing sacred cave with a spring, ~6th century. The cave was likely venerated in pre-Christian times. Birthplace of written Spanish (Glosas Emilianenses).",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - San Millan",
+            "url": "https://whc.unesco.org/en/list/805",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "la_rioja",
+          "monastery",
+          "sacred_cave",
+          "sacred_spring",
+          "UNESCO"
+        ],
+        "date": "0537-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.17,
+          42.63
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-111",
+        "name": "Leyre Monastery",
+        "name_es": "Monasterio de Leyre",
+        "category": "christian_over_pagan",
+        "description": "Monastery near Yesa, Navarra. Pre-Roman sacred site. The Romanesque crypt (11th century) is built over earlier structures. Archaeological evidence suggests pre-Christian sacred use of the site. Important Navarrese royal pantheon.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Monasterio de Leyre",
+            "url": "https://www.monasteriodeleyre.com/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "navarra",
+          "monastery",
+          "pre_roman",
+          "romanesque",
+          "crypt"
+        ],
+        "date": "0842-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.95,
+          42.95
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-112",
+        "name": "San Miguel de Aralar",
+        "name_es": "Santuario de San Miguel de Aralar",
+        "category": "christian_over_pagan",
+        "description": "Mountain sanctuary in the Sierra de Aralar, Navarra. Built at ~1300m elevation on a pre-Christian mountain sanctuary. Associated with dragon-slaying legend (pre-Christian serpent cult?). Contains exceptional Romanesque enameled altar retable.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Turismo Navarra",
+            "url": "https://www.turismo.navarra.es/",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "navarra",
+          "sanctuary",
+          "sacred_mountain",
+          "pre_christian",
+          "romanesque"
+        ],
+        "date": "0900-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.82,
+          43.15
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-113",
+        "name": "Santa Cristina de Lena",
+        "name_es": "Santa Cristina de Lena",
+        "category": "christian_over_pagan",
+        "description": "Pre-Romanesque church near Pola de Lena, Asturias. UNESCO World Heritage. Built ~9th century on a sacred hilltop with panoramic views. The elevated, isolated location suggests earlier veneration of the site. Unique iconostasis.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "UNESCO - Asturian Pre-Romanesque",
+            "url": "https://whc.unesco.org/en/list/312",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "pre_romanesque",
+          "UNESCO",
+          "sacred_hilltop"
+        ],
+        "date": "0850-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.56,
+          43.01
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-114",
+        "name": "Cathedral of Lugo",
+        "name_es": "Catedral de Lugo",
+        "category": "christian_over_pagan",
+        "description": "Cathedral in Lugo built over the site of a Celtic sacred grove (lucus). The city name itself derives from 'Lucus Augusti' (sacred grove of Augustus), indicating the Roman consecration of a pre-existing Celtic holy place. Roman walls are UNESCO.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Roman Walls of Lugo",
+            "url": "https://whc.unesco.org/en/list/987",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "lugo",
+          "cathedral",
+          "celtic_grove",
+          "roman",
+          "UNESCO"
+        ],
+        "date": "1129-01-01",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34,
+          38.92
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-115",
+        "name": "Temple of Diana, Merida",
+        "name_es": "Templo de Diana, Merida",
+        "category": "christian_over_pagan",
+        "description": "Roman temple (1st century BC) in Merida, misnamed 'Temple of Diana'. Actually the imperial cult temple. Built over a Lusitanian sacred site. Later incorporated into a Renaissance palace. The only Roman temple in Spain with standing colonnade.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Merida",
+            "url": "https://whc.unesco.org/en/list/664",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "extremadura",
+          "badajoz",
+          "roman_temple",
+          "lusitanian",
+          "UNESCO"
+        ],
+        "date": "-0025-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.41,
+          42.27
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-116",
+        "name": "San Martin de Fromista",
+        "name_es": "Iglesia de San Martin de Fromista",
+        "category": "christian_over_pagan",
+        "description": "Romanesque church on the Camino de Santiago in Palencia. Built 1066 on the pre-Roman route later adopted by the Camino. The location on an ancient path suggests earlier waypoint significance. Considered a masterpiece of Spanish Romanesque.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "palencia",
+          "romanesque",
+          "camino",
+          "pre_roman_route"
+        ],
+        "date": "1066-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.13,
+          43.35
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-117",
+        "name": "Santa Cruz de Cangas de Onis",
+        "name_es": "Iglesia de Santa Cruz de Cangas de Onis",
+        "category": "christian_over_pagan",
+        "description": "Visigothic church (737 AD) in Cangas de Onis, Asturias, built directly over a megalithic dolmen. One of the clearest examples of Christianization of a pre-existing sacred site in Spain. The dolmen is visible beneath the church floor.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Gobierno del Principado de Asturias",
+            "url": "https://www.turismoasturias.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "visigothic",
+          "dolmen",
+          "christianization"
+        ],
+        "date": "0737-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.77,
+          38.19
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-118",
+        "name": "Ermita de Nuestra Senora de la Cabeza",
+        "name_es": "Ermita de Nuestra Senora de la Cabeza (Andujar)",
+        "category": "christian_over_pagan",
+        "description": "Hilltop hermitage in the Sierra de Andujar, Jaen. Built on an Iberian sanctuary site (Cerro del Cabezo). Evidence of pre-Roman votive offerings found at the location. Annual pilgrimage (romeria) may continue pre-Christian traditions.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Turismo de Jaen",
+            "url": "https://www.jaenparaisointerior.es/",
+            "type": "tourism"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "jaen",
+          "hermitage",
+          "iberian_sanctuary",
+          "romeria"
+        ],
+        "date": "1227-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.47,
+          41.76
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-119",
+        "name": "San Saturio Hermitage (Soria)",
+        "name_es": "Ermita de San Saturio (Soria)",
+        "category": "christian_over_pagan",
+        "description": "Octagonal hermitage built into a cliff over the Duero river in Soria. Pre-existing cave was used by hermits and before that likely had pre-Christian sacred significance. Frescoes depicting the life of San Saturio.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Ayuntamiento de Soria",
+            "url": "https://www.soria.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "soria",
+          "hermitage",
+          "cave_shrine",
+          "cliff"
+        ],
+        "date": "1100-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.87,
+          43.38
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-120",
+        "name": "Santa Maria del Naranco",
+        "name_es": "Santa Maria del Naranco",
+        "category": "christian_over_pagan",
+        "description": "Pre-Romanesque palace/church near Oviedo, Asturias. UNESCO World Heritage. Built 848 AD on Monte Naranco, a hilltop with likely pre-Christian significance. Originally a royal reception hall, later converted to church. Exceptional Asturian pre-Romanesque architecture.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "UNESCO - Asturian Pre-Romanesque",
+            "url": "https://whc.unesco.org/en/list/312",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "pre_romanesque",
+          "UNESCO",
+          "sacred_hilltop",
+          "palace"
+        ],
+        "date": "0848-01-01",
+        "date_precision": "year"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7,
+          40.66
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-121",
+        "name": "Basilica de San Vicente (Avila)",
+        "name_es": "Basilica de San Vicente (Avila)",
+        "category": "christian_over_pagan",
+        "description": "Romanesque basilica in Avila built over a Roman necropolis and possibly earlier Vetton sacred ground. The cenotaph depicts scenes mixing Christian and pre-Christian symbolism. Rock-cut ritual basin (crypt) suggests continuity of veneration.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Basilica de San Vicente",
+            "url": "https://www.basilicadesanvicente.es/",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "avila",
+          "romanesque",
+          "roman_necropolis",
+          "vetton"
+        ],
+        "date": "1130-01-01",
+        "date_precision": "decade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8917,
+          39.9986
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-122",
+        "name": "Naveta des Tudons",
+        "name_es": "Naveta des Tudons",
+        "category": "talayotic",
+        "description": "Funerary monument in Ciutadella, Menorca. One of the oldest roofed buildings in Europe (~1200-750 BC). Boat-shaped ossuary containing remains of over 100 individuals. UNESCO Talayotic Menorca candidate.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO Tentative - Talayotic Menorca",
+            "url": "https://whc.unesco.org/en/tentativelists/6174/",
+            "type": "heritage"
+          },
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "naveta",
+          "bronze_age",
+          "funerary",
+          "UNESCO_tentative"
+        ],
+        "date": "-1200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.1167,
+          39.9333
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-123",
+        "name": "Talati de Dalt",
+        "name_es": "Talati de Dalt",
+        "category": "talayotic",
+        "description": "Talayotic settlement near Mao, Menorca. Features a taula (T-shaped stone monument), talaiot (watchtower), and hypostyle hall. The leaning support stone against the taula is unique. Occupied ~1000 BC to Roman conquest.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "taula",
+          "talaiot",
+          "bronze_age"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2667,
+          39.8667
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-124",
+        "name": "Trepuco",
+        "name_es": "Trepuco",
+        "category": "talayotic",
+        "description": "Talayotic village near Mao, Menorca. Contains one of the largest taulas in Menorca (4.2m tall, 1.4m wide). Major settlement from ~1000 BC. Partially excavated.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "taula",
+          "talaiot",
+          "iron_age"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.1333,
+          39.9
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-125",
+        "name": "Torre d'en Galmes",
+        "name_es": "Torre d'en Galmes",
+        "category": "talayotic",
+        "description": "Largest talayotic settlement in Menorca, near Alaior. Over 25 hectares. Three talaiots, taula enclosure, hypostyle halls, water collection systems. Occupied from ~1300 BC to medieval period. Outstanding panoramic views.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "talaiot",
+          "taula",
+          "bronze_age"
+        ],
+        "date": "-1300-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.9667,
+          39.9333
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-126",
+        "name": "Son Catlar",
+        "name_es": "Son Catlar",
+        "category": "talayotic",
+        "description": "Largest walled talayotic settlement in Menorca, near Ciutadella. Complete enclosing wall (~900m perimeter). Five talaiots, taula, hypostyle hall. Occupied ~1000 BC to Roman period.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "talaiot",
+          "walled",
+          "iron_age"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.35,
+          39.6833
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-127",
+        "name": "Ses Paisses",
+        "name_es": "Ses Paisses",
+        "category": "talayotic",
+        "description": "Talayotic settlement near Arta, Mallorca. Impressive cyclopean wall enclosing an area of ~13,500 sq m. Central talaiot and multiple house structures. Occupied ~1000-300 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Ajuntament d'Arta",
+            "url": "https://www.arta.cat/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "mallorca",
+          "talaiot",
+          "iron_age",
+          "cyclopean"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9,
+          39.3833
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-128",
+        "name": "Capocorb Vell",
+        "name_es": "Capocorb Vell",
+        "category": "talayotic",
+        "description": "Talayotic settlement near Llucmajor, Mallorca. One of the oldest talayotic villages (~1500-800 BC). Five talaiots (three square, two round) and 28 rooms. Well-preserved.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Govern Illes Balears",
+            "url": "https://www.caib.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "mallorca",
+          "talaiot",
+          "bronze_age"
+        ],
+        "date": "-1500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.14,
+          39.88
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-129",
+        "name": "Torralba d'en Salort",
+        "name_es": "Torralba d'en Salort",
+        "category": "talayotic",
+        "description": "Talayotic village near Alaior, Menorca. Contains the best-preserved taula in Menorca (5m tall). Sacred enclosure with evidence of ritual animal sacrifice. Bronze figurines found.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "taula",
+          "sanctuary",
+          "bronze_age"
+        ],
+        "date": "-1000-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.88,
+          39.71
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-130",
+        "name": "Son Fornes",
+        "name_es": "Son Fornes",
+        "category": "talayotic",
+        "description": "Talayotic settlement near Montuiri, Mallorca. Contains one of the largest talaiots in the Balearic Islands (17m diameter). Important archaeological museum on site.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museu Arqueologic de Son Fornes",
+            "url": "https://www.sonfornes.mallorca.museum/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "mallorca",
+          "talaiot",
+          "iron_age"
+        ],
+        "date": "-0900-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.38,
+          39.6
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-131",
+        "name": "Poblat Talaiotic de S'Illot",
+        "name_es": "Poblat Talaiotic de S'Illot",
+        "category": "talayotic",
+        "description": "Coastal talayotic settlement near Sant Llorenc, Mallorca. Central talaiot surrounded by houses. Naviform (boat-shaped) structures indicate pre-talayotic occupation. Occupied ~1500-123 BC.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Govern Illes Balears",
+            "url": "https://www.caib.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "mallorca",
+          "talaiot",
+          "naviform",
+          "bronze_age"
+        ],
+        "date": "-1500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.19,
+          39.87
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-132",
+        "name": "Taula de Binissafullet",
+        "name_es": "Taula de Binissafullet",
+        "category": "talayotic",
+        "description": "Taula enclosure near Sant Lluis, Menorca. Small but well-preserved taula sanctuary with enclosing wall. Ritual space of the talayotic culture.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "taula",
+          "sanctuary",
+          "iron_age"
+        ],
+        "date": "-0800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.85,
+          40.05
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-133",
+        "name": "Cala Morell Necropolis",
+        "name_es": "Necropolis de Cala Morell",
+        "category": "talayotic",
+        "description": "Pre-talayotic and talayotic necropolis near Ciutadella, Menorca. 14 hypogea (rock-cut tombs) carved into the cliff face above the sea. Some feature carved pilasters and facades. ~1800-200 BC.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Consell Insular de Menorca",
+            "url": "https://www.menorca.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "balearic_islands",
+          "menorca",
+          "necropolis",
+          "hypogeum",
+          "bronze_age"
+        ],
+        "date": "-1800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.65,
+          28.14
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-134",
+        "name": "Cueva Pintada de Galdar",
+        "name_es": "Cueva Pintada de Galdar",
+        "category": "cave_site",
+        "description": "Painted cave in Galdar, Gran Canaria. Aboriginal Canarian (Guanche) site with unique geometric polychrome paintings. Major aboriginal settlement. Museum and archaeological park.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cueva Pintada Museum",
+            "url": "https://www.cuevapintada.com/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "gran_canaria",
+          "guanche",
+          "cave_art",
+          "aboriginal"
+        ],
+        "date": "-0600-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.58,
+          28.12
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-135",
+        "name": "Cenobio de Valeron",
+        "name_es": "Cenobio de Valeron",
+        "category": "cave_site",
+        "description": "Large granary complex of 298 caves carved into volcanic tuff near Santa Maria de Guia, Gran Canaria. Aboriginal Canarian construction for grain storage. Impressive multi-level design.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cabildo de Gran Canaria",
+            "url": "https://www.grancanaria.com/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "gran_canaria",
+          "guanche",
+          "granary",
+          "aboriginal"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.64,
+          27.97
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-136",
+        "name": "Roque Bentayga",
+        "name_es": "Roque Bentayga",
+        "category": "fortified_settlement",
+        "description": "Sacred mountain and fortified site of the aboriginal Canarians in Tejeda, Gran Canaria. Ritual almogarenes (sacrificial sites) and cave dwellings. Central place of aboriginal religious life.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cabildo de Gran Canaria",
+            "url": "https://www.grancanaria.com/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "gran_canaria",
+          "guanche",
+          "sacred_mountain",
+          "aboriginal"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.78,
+          28.58
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-137",
+        "name": "Cueva de Belmaco",
+        "name_es": "Cueva de Belmaco",
+        "category": "cave_site",
+        "description": "Aboriginal Benahoarita cave site in Mazo, La Palma. Contains petroglyphs (geometric spiral and meander motifs) unique to the Canarian aboriginal culture. One of the first heritage sites protected in the Canary Islands (1895).",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cabildo de La Palma",
+            "url": "https://www.lapalma.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "la_palma",
+          "benahoarita",
+          "petroglyphs",
+          "aboriginal"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.38,
+          28.32
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-138",
+        "name": "Piramides de Guimar",
+        "name_es": "Piramides de Guimar",
+        "category": "megalithic",
+        "description": "Complex of six rectangular step-pyramids in Guimar, Tenerife. Origin debated: possibly aboriginal Guanche ceremonial structures or 19th-century agricultural features. Astronomically aligned with solstices. Museum by Thor Heyerdahl.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Piramides de Guimar Museum",
+            "url": "https://www.piramidesdeguimar.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "tenerife",
+          "guanche",
+          "pyramid",
+          "controversial"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.56,
+          27.83
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-139",
+        "name": "Necropolis de Arteara",
+        "name_es": "Necropolis de Arteara",
+        "category": "megalithic",
+        "description": "Aboriginal Canarian tumulus necropolis near Fataga, Gran Canaria. Over 800 stone-covered tombs in a basalt landscape. One of the largest aboriginal cemeteries in the Canaries.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Cabildo de Gran Canaria",
+            "url": "https://www.grancanaria.com/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "canary_islands",
+          "gran_canaria",
+          "guanche",
+          "necropolis",
+          "tumulus"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.43,
+          43.33
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-140",
+        "name": "Castro de Elviña",
+        "name_es": "Castro de Elvina",
+        "category": "fortified_settlement",
+        "description": "Iron Age castro within the urban area of A Coruna. Well-preserved defensive walls and round houses. Strategic location on a hilltop. Partially excavated, urban park.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Concello da Coruna",
+            "url": "https://www.coruna.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "castro",
+          "iron_age",
+          "urban"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6,
+          42.87
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-141",
+        "name": "Dolmen de Mina de Parxubeira",
+        "name_es": "Dolmen de Mina de Parxubeira",
+        "category": "megalithic",
+        "description": "Passage dolmen near Mazaricos, A Coruna. Well-preserved with a tumulus (mamoa). Representative of the Galician megalithic tradition. Late Neolithic.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Xunta de Galicia",
+            "url": "https://www.turismo.gal/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.81,
+          43.18
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-142",
+        "name": "Pedra da Arca de Malpica",
+        "name_es": "Dolmen de Pedra da Arca (Malpica)",
+        "category": "megalithic",
+        "description": "Dolmen near Malpica, A Coruna. Large capstone balanced on uprights. Typical Atlantic megalithic monument. Part of the coastal megalithic route of Galicia.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "galicia",
+          "a_coruna",
+          "dolmen",
+          "neolithic"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.14,
+          41.35
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-143",
+        "name": "Tiermes (Celtiberian-Roman city)",
+        "name_es": "Tiermes",
+        "category": "fortified_settlement",
+        "description": "Rock-cut Celtiberian and Roman city near Montejo de Tiermes, Soria. Houses, gates, and structures carved into sandstone. Pre-Roman sacred site with rock-cut altar. Occupied from Iron Age through Visigothic period.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla y Leon",
+            "url": "https://www.jcyl.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "soria",
+          "celtiberian",
+          "roman",
+          "rock_cut"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66,
+          40.97
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-144",
+        "name": "Castro de Salmantica (Salamanca)",
+        "name_es": "Castro de Salmantica",
+        "category": "fortified_settlement",
+        "description": "Vetton settlement that preceded the Roman and medieval city of Salamanca. Archaeological evidence beneath the cathedral and old town. Mentioned by Polybius in relation to Hannibal's campaign (220 BC).",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Universidad de Salamanca",
+            "url": "https://www.usal.es/",
+            "type": "academic"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "salamanca",
+          "vetton",
+          "iron_age"
+        ],
+        "date": "-0600-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7,
+          42.72
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-145",
+        "name": "Dolmen de las Arnillas",
+        "name_es": "Dolmen de las Arnillas",
+        "category": "megalithic",
+        "description": "Large passage tomb near Moradillo de Sedano, Burgos. 11m long passage, ~3500 BC. One of the most impressive megalithic monuments in northern Castilla y Leon.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "castilla_y_leon",
+          "burgos",
+          "dolmen",
+          "neolithic",
+          "passage_tomb"
+        ],
+        "date": "-3500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.54,
+          36.95
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-146",
+        "name": "El Torcal de Antequera",
+        "name_es": "El Torcal de Antequera",
+        "category": "cave_site",
+        "description": "Karst landscape near Antequera, Malaga with evidence of prehistoric human habitation in caves and shelters. Neolithic and later occupation. Connected to the Antequera dolmens UNESCO site. Natural monument.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "karst",
+          "neolithic",
+          "natural_monument"
+        ],
+        "date": "-5000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.28,
+          36.72
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-147",
+        "name": "Cueva del Tesoro (Rincon de la Victoria)",
+        "name_es": "Cueva del Tesoro",
+        "category": "cave_site",
+        "description": "Cave near Rincon de la Victoria, Malaga. One of only three known submarine-origin caves in the world. Paleolithic rock art and evidence of Neanderthal and early human occupation.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "title": "Cueva del Tesoro",
+            "url": "https://www.cuevadeltesoro.com/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "malaga",
+          "paleolithic",
+          "cave_art"
+        ],
+        "date": "-20000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64,
+          37.47
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-148",
+        "name": "Necropolis de Carmona",
+        "name_es": "Necropolis Romana de Carmona",
+        "category": "roman_over_ancient",
+        "description": "Roman necropolis at Carmona, Seville, with over 900 tombs including the Tomb of Servilia and Elephant Tomb. Built over a Turdetani/Carthaginian settlement area. Remarkable rock-cut architecture.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Andalucia",
+            "url": "https://www.juntadeandalucia.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "andalucia",
+          "sevilla",
+          "roman",
+          "necropolis",
+          "turdetani"
+        ],
+        "date": "-0200-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.07,
+          42.0
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-149",
+        "name": "Poblat Iberic d'Ullastret",
+        "name_es": "Poblat Iberic d'Ullastret",
+        "category": "fortified_settlement",
+        "description": "Major Iberian settlement near Ullastret, Girona. Capital of the Indigetes people. Walled oppidum with streets, houses, temples. 6th-2nd century BC. Museum on site.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museu d'Arqueologia de Catalunya",
+            "url": "https://www.mac.cat/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "girona",
+          "iberian",
+          "iron_age",
+          "oppidum"
+        ],
+        "date": "-0600-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.73,
+          42.4
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-150",
+        "name": "Dolmen de la Creu de la Llosa",
+        "name_es": "Dolmen de la Creu de la Llosa",
+        "category": "megalithic",
+        "description": "Dolmen near La Seu d'Urgell, Lleida. Located in the Pyrenees at ~900m elevation. Part of the high-altitude megalithic tradition of the eastern Pyrenees. Late Neolithic.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Megalithic Portal",
+            "url": "https://www.megalithic.co.uk/",
+            "type": "database"
+          }
+        ],
+        "tags": [
+          "catalonia",
+          "lleida",
+          "dolmen",
+          "neolithic",
+          "pyrenees"
+        ],
+        "date": "-3000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.63,
+          41.5
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-151",
+        "name": "Castro de la Corona de Fuentes de Ebro",
+        "name_es": "Corona de Fuentes de Ebro",
+        "category": "fortified_settlement",
+        "description": "Iberian hilltop settlement near Fuentes de Ebro, Zaragoza. Strategic location overlooking the Ebro valley. Sedetani Iberian culture. Iron Age.",
+        "confidence": "low",
+        "sources": [
+          {
+            "title": "Gobierno de Aragon",
+            "url": "https://www.aragon.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "aragon",
+          "zaragoza",
+          "iberian",
+          "iron_age"
+        ],
+        "date": "-0500-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.42,
+          38.35
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-152",
+        "name": "Cueva de la Serreta de Cieza",
+        "name_es": "Abrigos del Pozo (Cueva de la Serreta)",
+        "category": "cave_site",
+        "description": "Rock shelters near Cieza, Murcia with Levantine rock art (UNESCO). Scenes of hunting, gathering, and dancing. Among the finest examples of post-Paleolithic rock art in Spain.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "UNESCO - Rock Art of Mediterranean Arc",
+            "url": "https://whc.unesco.org/en/list/874",
+            "type": "heritage"
+          }
+        ],
+        "tags": [
+          "murcia",
+          "rock_art",
+          "levantine_art",
+          "UNESCO",
+          "neolithic"
+        ],
+        "date": "-6000-01-01",
+        "date_precision": "millennium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.71,
+          38.8
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-153",
+        "name": "Bastida de les Alcusses",
+        "name_es": "Bastida de les Alcusses",
+        "category": "fortified_settlement",
+        "description": "Iberian walled settlement near Moixent, Valencia. Contestani culture. Well-preserved 4th century BC oppidum with houses and streets. Important for understanding Iberian urbanism.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museu de Prehistoria de Valencia",
+            "url": "https://www.museuprehistoriavalencia.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "valencia",
+          "valencia",
+          "iberian",
+          "iron_age",
+          "oppidum"
+        ],
+        "date": "-0400-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.88,
+          43.26
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-154",
+        "name": "Castro de Chao Samartin",
+        "name_es": "Castro de Chao Samartin",
+        "category": "fortified_settlement",
+        "description": "Castro near Grandas de Salime, Asturias. Exceptional preservation of pre-Roman and Roman-era structures. Gold torques and other luxury items found. Museum on site.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Museo Castro Chao Samartin",
+            "url": "https://www.turismoasturias.es/",
+            "type": "museum"
+          }
+        ],
+        "tags": [
+          "asturias",
+          "castro",
+          "iron_age",
+          "celtic",
+          "gold"
+        ],
+        "date": "-0800-01-01",
+        "date_precision": "century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.22,
+          38.88
+        ]
+      },
+      "properties": {
+        "id": "ANCH-ES-155",
+        "name": "Motilla del Azuer",
+        "name_es": "Motilla del Azuer",
+        "category": "fortified_settlement",
+        "description": "Unique Bronze Age fortified settlement near Daimiel, Ciudad Real. Central well (~14m deep) surrounded by concentric walls. One of the motillas — fortified water-access structures unique to La Mancha. ~2200-1300 BC. Oldest known well in Iberia.",
+        "confidence": "high",
+        "sources": [
+          {
+            "title": "Junta de Castilla-La Mancha",
+            "url": "https://www.castillalamancha.es/",
+            "type": "government"
+          }
+        ],
+        "tags": [
+          "castilla_la_mancha",
+          "ciudad_real",
+          "bronze_age",
+          "motilla",
+          "well"
+        ],
+        "date": "-2200-01-01",
+        "date_precision": "century"
+      }
+    }
+  ]
+}

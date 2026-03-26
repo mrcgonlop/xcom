@@ -1,0 +1,10 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+geopandas>=0.14.0
+shapely>=2.0.0
+geopy>=2.4.0
+numpy>=1.24.0
+scipy>=1.11.0
+pyproj>=3.6.0
+lxml>=4.9.0

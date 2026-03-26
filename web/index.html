@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spain Paranormal-Ancient-Geological Map</title>
+
+  <!-- Leaflet core -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Marker clustering -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+  <!-- Heatmap -->
+  <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-tabs">
+      <button class="sidebar-tab active" data-tab="layers" title="Layers">&#9776;</button>
+      <button class="sidebar-tab" data-tab="filters" title="Filters">&#9881;</button>
+      <button class="sidebar-tab" data-tab="search" title="Search">&#128269;</button>
+      <button class="sidebar-tab" data-tab="stats" title="Statistics">&#128202;</button>
+    </div>
+
+    <div class="sidebar-content">
+      <!-- Layers Tab -->
+      <div class="sidebar-pane active" id="tab-layers">
+        <h2>Layers</h2>
+
+        <div class="layer-group" data-layer="paranormal">
+          <label class="layer-toggle">
+            <input type="checkbox" checked data-layer-toggle="paranormal">
+            <span class="layer-swatch" style="background: var(--paranormal-primary)"></span>
+            Paranormal Sightings <span class="layer-count" id="count-paranormal">0</span>
+          </label>
+          <div class="subcategory-list" id="sub-paranormal"></div>
+        </div>
+
+        <div class="layer-group" data-layer="ancient">
+          <label class="layer-toggle">
+            <input type="checkbox" checked data-layer-toggle="ancient">
+            <span class="layer-swatch" style="background: var(--ancient-primary)"></span>
+            Ancient Monuments <span class="layer-count" id="count-ancient">0</span>
+          </label>
+          <div class="subcategory-list" id="sub-ancient"></div>
+        </div>
+
+        <div class="layer-group" data-layer="geology">
+          <label class="layer-toggle">
+            <input type="checkbox" checked data-layer-toggle="geology">
+            <span class="layer-swatch" style="background: var(--geology-primary)"></span>
+            Geological Features <span class="layer-count" id="count-geology">0</span>
+          </label>
+          <div class="subcategory-list" id="sub-geology"></div>
+        </div>
+
+        <div class="layer-group" data-layer="abandoned">
+          <label class="layer-toggle">
+            <input type="checkbox" checked data-layer-toggle="abandoned">
+            <span class="layer-swatch" style="background: var(--abandoned-primary)"></span>
+            Abandoned &amp; Military <span class="layer-count" id="count-abandoned">0</span>
+          </label>
+          <div class="subcategory-list" id="sub-abandoned"></div>
+        </div>
+
+        <div class="layer-group" data-layer="leylines">
+          <label class="layer-toggle">
+            <input type="checkbox" data-layer-toggle="leylines">
+            <span class="layer-swatch" style="background: var(--leyline-color)"></span>
+            Ley Line Candidates <span class="layer-count" id="count-leylines">0</span>
+          </label>
+        </div>
+
+        <div class="view-mode-toggle">
+          <span>View:</span>
+          <label><input type="radio" name="viewMode" value="markers" checked> Markers</label>
+          <label><input type="radio" name="viewMode" value="heatmap"> Heatmap</label>
+        </div>
+
+        <div class="base-layer-select">
+          <label>Base Map:</label>
+          <select id="baseLayerSelect">
+            <option value="dark" selected>CartoDB Dark</option>
+            <option value="osm">OpenStreetMap</option>
+            <option value="satellite">Esri Satellite</option>
+            <option value="terrain">Terrain</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Filters Tab -->
+      <div class="sidebar-pane" id="tab-filters">
+        <h2>Filters</h2>
+
+        <fieldset>
+          <legend>Confidence</legend>
+          <label><input type="checkbox" checked data-confidence="high"> <span class="badge badge-high">High</span></label>
+          <label><input type="checkbox" checked data-confidence="medium"> <span class="badge badge-medium">Medium</span></label>
+          <label><input type="checkbox" checked data-confidence="low"> <span class="badge badge-low">Low</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Date Range</legend>
+          <div class="date-range-display">
+            <span id="dateMinLabel">1000 BC</span> &mdash; <span id="dateMaxLabel">2026 AD</span>
+          </div>
+          <input type="range" id="dateMin" min="-1000" max="2026" value="-1000" step="10">
+          <input type="range" id="dateMax" min="-1000" max="2026" value="2026" step="10">
+        </fieldset>
+
+        <fieldset>
+          <legend>Special Filters</legend>
+          <label><input type="checkbox" id="filterOfficial"> Official investigation only</label>
+          <label><input type="checkbox" id="filterDeclassified"> Has declassified files</label>
+        </fieldset>
+
+        <button class="btn" id="clearFilters">Clear all filters</button>
+      </div>
+
+      <!-- Search Tab -->
+      <div class="sidebar-pane" id="tab-search">
+        <h2>Search</h2>
+        <input type="text" id="searchInput" placeholder="Search by name or place..." autocomplete="off">
+        <div id="searchResults" class="search-results"></div>
+      </div>
+
+      <!-- Stats Tab -->
+      <div class="sidebar-pane" id="tab-stats">
+        <h2>Statistics</h2>
+        <div id="statsContent"></div>
+      </div>
+    </div>
+
+    <button class="sidebar-collapse" id="sidebarCollapse" title="Toggle sidebar">&lsaquo;</button>
+  </div>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Status bar -->
+  <div id="statusBar">
+    Showing <span id="statusCount">0</span> of <span id="statusTotal">0</span> features | <span id="statusLayers">3</span> layers active
+  </div>
+
+  <script src="js/map.js"></script>
+</body>
+</html>

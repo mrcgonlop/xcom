@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/analyze_alignments.py)",
+      "Bash(python scripts/scrape_abandoned.py)",
+      "Bash(tasklist)"
+    ]
+  }
+}
