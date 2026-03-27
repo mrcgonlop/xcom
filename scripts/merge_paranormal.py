@@ -38,6 +38,8 @@ INPUT_FILES = [
     ("Anomalía/Phenomena", DATA_PROCESSED / "anomalia_phenomena.geojson"),
     ("Haunted locations", DATA_PROCESSED / "haunted_locations.geojson"),
     ("Expanded paranormal", DATA_PROCESSED / "expanded_paranormal.geojson"),
+    ("Additional paranormal", DATA_PROCESSED / "additional_paranormal.geojson"),
+    ("GEIPAN border cases", DATA_PROCESSED / "geipan_border_cases.geojson"),
 ]
 
 

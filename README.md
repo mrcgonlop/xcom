@@ -17,13 +17,13 @@ Or deploy to any static hosting (GitHub Pages, Netlify, etc.).
 
 | Layer | Features | Categories |
 |-------|----------|------------|
-| **Paranormal** | 350 | UFO sightings, military encounters, haunted buildings, ghost processions (Santa Compaña), ball lightning, earthquake lights, cryptid entities, anomalous phenomena |
-| **Ancient Monuments** | 155 | Megalithic sites, cave sites, castros, Phoenician ruins, churches over pagan sites, Talayotic sites |
+| **Paranormal** | 551 | UFO sightings, military encounters, haunted buildings, ghost processions (Santa Compaña), ball lightning, earthquake lights, cryptid entities, anomalous phenomena, GEIPAN French border cases (183) |
+| **Ancient Monuments** | 1,920 | Megalithic sites (dolmens, menhirs, megaliths, talayots), cave/rock art, hillforts/castros, oppida, Phoenician ruins, churches over pagan sites |
 | **Geology** | 101 | Aquifers, thermal springs, volcanic zones, mineral deposits, fault lines, cave systems |
 | **Abandoned & Military** | 45 | Ghost villages, Civil War bunkers, military bases, underground tunnels, abandoned mines, derelict buildings |
 | **Ley Lines** | 30 | Statistically significant spatial alignments across all four layers |
 
-**Total: 651 geolocated features + 30 ley line candidates**
+**Total: 2,617 geolocated features + 30 ley line candidates**
 
 ## Features
 
@@ -44,16 +44,18 @@ Or deploy to any static hosting (GitHub Pages, Netlify, etc.).
 
 The analysis identifies statistically significant spatial alignments:
 
-1. All 651 points projected to UTM coordinates (meters)
-2. Every pair of high-confidence ancient sites tested as anchor points (5,460 pairs)
-3. Points within +/-500m of connecting line identified
+1. All 2,617 points projected to UTM coordinates (meters)
+2. Every pair of high-confidence ancient sites tested as anchor points (5,151 pairs)
+3. Points within ±500m of connecting line identified
 4. Monte Carlo simulation (5,000 iterations) establishes null distribution
 5. Alignments ranked by point count, layer diversity, and statistical significance
 
-**Top findings (expanded dataset, 606 points):**
-- Cueva de la Garma to Santiago de Compostela Cathedral (401km, 11 aligned points from all 3 layers, p < 0.0001)
-- Dolmen de Lacara to Bilbilis (493km, 13 aligned points, p < 0.0001)
-- Santiago de Compostela Cathedral to Covadonga Basilica (288km, 10 points from all 3 layers, p < 0.0001)
+**Top findings (Phase 10 dataset, 2,607 points):**
+- Creu d'en Cobertella to Cueva de Altamira (609km, 25 aligned points, ancient+geology+paranormal, p < 0.0001, 15.65σ)
+- Creu d'en Cobertella to Cueva del Castillo (607km, 24 points, p < 0.0001, 13.64σ)
+- Dolmen de Dombate to Cueva del Pendo (399km, 18 points, ancient+geology+paranormal, p < 0.0001, 13.64σ)
+- Empuries to Santa Cruz de Cangas de Onis (689km, 21 points, ancient+paranormal, p < 0.0001, 11.60σ)
+- The expanded ancient monuments layer (1,920 sites vs 155 previously) revealed dense Pyrenean megalithic alignments
 
 See [docs/ley_line_report.md](docs/ley_line_report.md) for the full analysis report.
 
@@ -64,8 +66,8 @@ data/
   seed/                    # Original curated paranormal dataset (42 entries)
   raw/                     # Intermediate data from scraping/compilation
   processed/               # Final GeoJSON layers
-    paranormal.geojson     # 350 features
-    ancient_monuments.geojson  # 155 features
+    paranormal.geojson     # 551 features (incl. 183 GEIPAN border cases)
+    ancient_monuments.geojson  # 1,920 features (incl. 2,198 from Wikidata)
     geology.geojson        # 101 features
   analysis/
     ley_lines.geojson      # 30 ley line candidates
@@ -79,7 +81,10 @@ scripts/
   scrape_abandoned.py      # Abandoned buildings, military, mines, underground
   scrape_monuments.py      # Ancient monuments compilation
   scrape_geology.py        # Geological features compilation
+  scrape_wikidata_ancient.py  # Wikidata SPARQL bulk ancient sites (Phase 10)
+  scrape_geipan.py         # GEIPAN French border UAP cases (Phase 10)
   merge_paranormal.py      # Merge all paranormal sources
+  merge_ancient.py         # Merge ancient monuments + Wikidata (Phase 10)
   analyze_alignments.py    # Ley line detection algorithm
 web/
   index.html               # Single-page app
@@ -104,6 +109,8 @@ docs/
 - IGME (Instituto Geologico y Minero de Espana) geological data
 - IGN (Instituto Geografico Nacional) seismic/volcanic data
 - Megalithic Portal archaeological database
+- **Wikidata SPARQL** — 2,198 prehistoric/ancient sites (dolmens, menhirs, hillforts, rock art, necropolises)
+- **GEIPAN** — French government UAP case database, 183 border-region A/B cases (1976-2025)
 - Academic and journalistic paranormal research
 
 See [docs/sources.md](docs/sources.md) for the complete bibliography.

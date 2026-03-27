@@ -248,6 +248,40 @@
   - Extract zones with highest magnetic anomaly values
   - Particularly relevant for correlation with paranormal sightings
 
+### SRC-A06: Wikidata SPARQL — Prehistoric & Ancient Sites (Session 4 / Phase 10)
+- **Source**: Wikidata Knowledge Graph (Wikimedia Foundation)
+- **URL**: https://query.wikidata.org/sparql
+- **Script**: `scripts/scrape_wikidata_ancient.py`
+- **Query types (correct QIDs verified 2026-03-27)**:
+  - Dolmens (Q101659): 1,635 in Spain
+  - Menhirs (Q193475): 328 in Spain
+  - Megaliths (Q164240): 164 in Spain
+  - Taialots/Talayots (Q1234547): 119 in Spain
+  - Hillforts (Q744099): 562 in Spain
+  - Oppida (Q192601): 13 in Spain
+  - Rock art (Q1211146): 619 in Spain
+  - Necropolises (Q200141): 273 in Spain
+- **Output**: 2,198 features → merged to 1,920 unique in ancient_monuments.geojson
+- **Notes**: All entries have confidence=medium. IDs use ANCH-WD-{QID} format.
+  Type→category mapping: dolmen/menhir/megalith/talaiot → megalithic;
+  hillfort/oppidum → fortified_settlement; rock art/cave painting → cave_site.
+
+### SRC-P07: GEIPAN — French Government UAP Case Database (Session 4 / Phase 10)
+- **Source**: GEIPAN (Groupe d'Études et d'Informations sur les Phénomènes Aérospatiaux Non identifiés), CNES
+- **URL**: https://www.geipan.fr/fr/recherche/cas
+- **Script**: `scripts/scrape_geipan.py`
+- **Filter criteria**:
+  - Classifications: A (unexplained) and B (probable explanation)
+  - Departments bordering Spain: 09 (Ariège), 11 (Aude), 31 (Haute-Garonne),
+    40 (Landes), 64 (Pyrénées-Atlantiques), 65 (Hautes-Pyrénées), 66 (Pyrénées-Orientales)
+- **Total database**: ~4,400 A+B cases (all years, all departments)
+- **Border region A/B cases**: 184 found, 183 geocoded
+- **Output**: data/processed/geipan_border_cases.geojson (183 features)
+- **Coordinate strategy**: French commune geocoded with Nominatim, coordinates mirrored
+  0.3 deg south into Spanish border zone; tagged with cross_border=True
+- **ID format**: UFO-FR-{DEPT_NUM}-{NNN}
+- **Date range**: 1976–2025
+
 ---
 
 ## Geocoding Configuration

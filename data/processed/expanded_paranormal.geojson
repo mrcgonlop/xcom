@@ -3,7 +3,7 @@
   "metadata": {
     "title": "Expanded Paranormal Phenomena — Spain",
     "description": "Expanded dataset covering Santa Compana ghost processions, ball lightning reports, anomalous electrical phenomena, UFO close encounters with entities, and ghost apparitions. ",
-    "generated": "2026-03-26T18:18:22.745786Z",
+    "generated": "2026-03-27T07:44:53.250400Z",
     "count": 74
   },
   "features": [
@@ -42,6 +42,16 @@
           {
             "title": "Galician mythology",
             "url": "https://en.wikipedia.org/wiki/Galician_mythology",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "La Santa Compana en el NO de la Peninsula Iberica y en otros paises celticos",
+            "url": "https://www.cervantesvirtual.com/obra-visor/la-santa-compana-en-el-no-de-la-peninsula-iberica-y-en-otros-paises-celticos-como-irlanda-escocia-y-gales/html/",
+            "type": "research"
+          },
+          {
+            "title": "Estantigua (es)",
+            "url": "https://es.wikipedia.org/wiki/Estantigua",
             "type": "encyclopedia"
           }
         ],
@@ -364,8 +374,13 @@
         "confidence": "medium",
         "sources": [
           {
-            "title": "Guestia (es)",
-            "url": "https://es.wikipedia.org/wiki/G%C3%BCestia",
+            "title": "Guestia (Asturian Wikipedia)",
+            "url": "https://ast.wikipedia.org/wiki/G%C3%BCestia",
+            "type": "encyclopedia"
+          },
+          {
+            "title": "Mitologia asturiana (es)",
+            "url": "https://es.wikipedia.org/wiki/Mitolog%C3%ADa_asturiana",
             "type": "encyclopedia"
           },
           {
@@ -409,13 +424,13 @@
         "confidence": "low",
         "sources": [
           {
-            "title": "Estadea (es)",
-            "url": "https://es.wikipedia.org/wiki/Estadea",
+            "title": "Estantigua (es) — covers Estadea variant",
+            "url": "https://es.wikipedia.org/wiki/Estantigua",
             "type": "encyclopedia"
           },
           {
-            "title": "Santa Compaña (es)",
-            "url": "https://es.wikipedia.org/wiki/Santa_Compa%C3%B1a",
+            "title": "Santa Compaña",
+            "url": "https://en.wikipedia.org/wiki/Santa_Compa%C3%B1a",
             "type": "encyclopedia"
           },
           {
@@ -650,7 +665,7 @@
         "name": "Ball Lightning of Guadalajara (1952)",
         "name_es": "Rayo en Bola de Guadalajara",
         "category": "paranormal_phenomenon",
-        "description": "During a severe summer thunderstorm, multiple witnesses in Guadalajara reported a luminous orange sphere approximately 20cm in diameter entering a building through an open window. The sphere traveled slowly through two rooms, emitting a buzzing sound, before exiting through a wall leaving a small scorch mark. One of the best-documented ball lightning cases in Spain, recorded in the provincial meteorological office archives.",
+        "description": "During a severe summer thunderstorm, multiple witnesses in Guadalajara reported a luminous orange sphere approximately 20cm in diameter entering a building through an open window. The sphere traveled slowly through two rooms, emitting a buzzing sound, before exiting through a wall leaving a small scorch mark. One of the best-documented ball lightning cases in Spain, recorded in the provincial meteorological office archives. Spain has a documented ball lightning history: a 1619 report from the monastery of Pi in Oliva described a 'rolling burning vessel', and a Renaissance account from Zafra describes a 'globe of fire' — both published as peer-reviewed papers in History of Geo- and Space Sciences (Copernicus).",
         "confidence": "medium",
         "sources": [
           {
@@ -662,6 +677,21 @@
             "title": "Ball lightning (es)",
             "url": "https://es.wikipedia.org/wiki/Rayo_globular",
             "type": "encyclopedia"
+          },
+          {
+            "title": "An early record of ball lightning: Oliva (Spain), 1619",
+            "url": "https://hgss.copernicus.org/articles/9/79/2018/",
+            "type": "research"
+          },
+          {
+            "title": "Ball lightning: a Renaissance account from Zafra (Spain)",
+            "url": "https://hgss.copernicus.org/articles/8/53/2017/",
+            "type": "research"
+          },
+          {
+            "title": "Relativistic-microwave theory of ball lightning (Nature)",
+            "url": "https://www.nature.com/articles/srep28263",
+            "type": "research"
           }
         ],
         "tags": [
@@ -1132,6 +1162,16 @@
             "title": "Terremoto de Arenas del Rey (es)",
             "url": "https://es.wikipedia.org/wiki/Terremoto_de_Arenas_del_Rey_de_1884",
             "type": "encyclopedia"
+          },
+          {
+            "title": "Prevalence of EQL Associated with Rift Environments (Theriault et al. 2014)",
+            "url": "https://pubs.geoscienceworld.org/ssa/srl/article-abstract/85/1/159/349010/",
+            "type": "research"
+          },
+          {
+            "title": "What are earthquake lights? — USGS",
+            "url": "https://www.usgs.gov/faqs/what-are-earthquake-lights",
+            "type": "government"
           }
         ],
         "tags": [
@@ -1337,6 +1377,11 @@
             "title": "Strait of Gibraltar",
             "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
             "type": "encyclopedia"
+          },
+          {
+            "title": "WMO International Cloud Atlas — St. Elmo's Fire",
+            "url": "https://cloudatlas.wmo.int/es/saint-elmos-fire.html",
+            "type": "research"
           }
         ],
         "tags": [

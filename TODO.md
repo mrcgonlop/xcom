@@ -254,7 +254,8 @@
 | 7. Deploy | 3 | 3 | **Complete** |
 | 8. Expanded paranormal | 8 | 8 | **Complete** |
 | 9. Abandoned + enrichment | 11 | 11 | **Complete** |
-| **Total** | **53** | **53** | **100%** |
+| 10. Ancient expansion + GEIPAN | 6 | 6 | **Complete** |
+| **Total** | **59** | **59** | **100%** |
 
 ---
 
@@ -282,6 +283,147 @@
 - [x] **9.9** Update deploy workflow for new GeoJSON
 - [x] **9.10** Re-run ley line analysis with 4-layer dataset (651 points)
 - [x] **9.11** Update documentation (README, sources.md, TODO.md)
+
+---
+
+## Phase 10: Ancient Sites Expansion (Wikidata) + French UAP Border Data (GEIPAN)
+> Depends on: 3.5 (ancient_monuments.geojson), 2.5 (paranormal.geojson)
+> **START HERE next session.** Read this phase fully before writing any code.
+
+### Context & current state
+- `data/processed/ancient_monuments.geojson` — existing ancient layer (check count with: `python -c "import json; d=json.load(open('data/processed/ancient_monuments.geojson',encoding='utf-8')); print(len(d['features']))"`)
+- `data/processed/paranormal.geojson` — 383 entries after Session 3 expansion
+- `scripts/merge_paranormal.py` — already has `additional_paranormal.geojson` in INPUT_FILES (added Session 3)
+- The ancient monuments layer is the **most data-sparse** relative to the paranormal layer; more ancient anchors = tighter ley line candidates
+
+---
+
+- [x] **10.1** Query Wikidata SPARQL for prehistoric & ancient sites in Spain
+  - Model: Sonnet | Effort: medium
+  - Endpoint: `https://query.wikidata.org/sparql` (public, no auth, returns JSON)
+  - Use the `SPARQLWrapper` Python library (`pip install sparqlwrapper` or install in xcom conda env)
+  - Run **multiple targeted queries** — one per type — rather than one huge query (avoids 60-second timeout):
+
+  **Query set (run each separately, concatenate results):**
+  ```sparql
+  -- Query A: Megalithic structures
+  SELECT ?item ?itemLabel ?itemLabelEs ?coord ?typeLabel WHERE {
+    ?item wdt:P17 wd:Q29; wdt:P625 ?coord; wdt:P31 ?type.
+    VALUES ?type { wd:Q184207 wd:Q46383 wd:Q79007 wd:Q3057067 wd:Q2427936 wd:Q1362025 }
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es".
+      ?item rdfs:label ?itemLabel. ?type rdfs:label ?typeLabel. }
+    OPTIONAL { ?item rdfs:label ?itemLabelEs. FILTER(LANG(?itemLabelEs)="es") }
+  } LIMIT 1000
+  -- Types: dolmen(Q184207), menhir(Q46383), megalith(Q79007), talayot(Q3057067),
+  --        passage grave(Q2427936), tholos tomb(Q1362025)
+
+  -- Query B: Hillforts and fortified settlements
+  SELECT ?item ?itemLabel ?itemLabelEs ?coord ?typeLabel WHERE {
+    ?item wdt:P17 wd:Q29; wdt:P625 ?coord; wdt:P31 ?type.
+    VALUES ?type { wd:Q866867 wd:Q2945154 wd:Q16748731 wd:Q1477959 }
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es".
+      ?item rdfs:label ?itemLabel. ?type rdfs:label ?typeLabel. }
+    OPTIONAL { ?item rdfs:label ?itemLabelEs. FILTER(LANG(?itemLabelEs)="es") }
+  } LIMIT 500
+  -- Types: castro(Q866867), oppidum(Q2945154), hillfort(Q16748731), tower(Q1477959)
+
+  -- Query C: Cave and rock art sites
+  SELECT ?item ?itemLabel ?itemLabelEs ?coord ?typeLabel WHERE {
+    ?item wdt:P17 wd:Q29; wdt:P625 ?coord; wdt:P31 ?type.
+    VALUES ?type { wd:Q5010720 wd:Q210272 wd:Q1702234 }
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es".
+      ?item rdfs:label ?itemLabel. ?type rdfs:label ?typeLabel. }
+    OPTIONAL { ?item rdfs:label ?itemLabelEs. FILTER(LANG(?itemLabelEs)="es") }
+  } LIMIT 500
+  -- Types: cave painting(Q5010720), prehistoric art(Q210272), rock art(Q1702234)
+
+  -- Query D: Necropolises and burial sites
+  SELECT ?item ?itemLabel ?itemLabelEs ?coord ?typeLabel WHERE {
+    ?item wdt:P17 wd:Q29; wdt:P625 ?coord; wdt:P31 ?type.
+    VALUES ?type { wd:Q188509 wd:Q207326 wd:Q3304758 }
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es".
+      ?item rdfs:label ?itemLabel. ?type rdfs:label ?typeLabel. }
+    OPTIONAL { ?item rdfs:label ?itemLabelEs. FILTER(LANG(?itemLabelEs)="es") }
+  } LIMIT 500
+  -- Types: necropolis(Q188509), tumulus(Q207326), burial mound(Q3304758)
+  ```
+
+  - **Type → category mapping** for our schema:
+    - dolmen / menhir / megalith / tholos / passage grave / talayot → `megalithic`
+    - castro / oppidum / hillfort → `fortified_settlement`
+    - cave painting / rock art / prehistoric art → `cave_site`
+    - necropolis / tumulus / burial mound → `megalithic` (if prehistoric) or `cave_site`
+  - **Coordinate parsing**: Wikidata returns `Point(lon lat)` format — parse with regex `r'Point\(([^ ]+) ([^ ]+)\)'`
+  - **ID format**: `ANCH-WD-{wikidata_qid}` e.g. `ANCH-WD-Q12345`
+  - **Confidence**: `"medium"` for all Wikidata entries (structured source but not field-verified)
+  - **Source**: `{"title": "Wikidata — {itemLabel}", "url": "https://www.wikidata.org/wiki/{qid}", "type": "database"}`
+  - **Filter**: drop any result whose coordinates fall outside Spain bbox `(-18.2, 27.6, 4.4, 43.8)`
+  - Output raw JSON: `data/raw/wikidata_ancient_spain.json`
+  - Output processed GeoJSON: `data/processed/wikidata_ancient.geojson`
+  - Acceptance: ≥300 features in output (expect 600-900 total across all queries)
+
+- [x] **10.2** Deduplicate Wikidata results against existing ancient_monuments.geojson and merge
+  - Model: Sonnet | Effort: medium
+  - Deduplication rule (same as paranormal merge): same category + coords within 0.01° → keep higher-confidence entry, merge sources
+  - Existing ancient monuments use IDs: `ANCH-ES-NNN` — Wikidata entries use `ANCH-WD-QNNN` — no numeric collision risk
+  - Write `scripts/merge_ancient.py` analogous to `scripts/merge_paranormal.py`
+  - INPUT_FILES: `data/raw/megalithic_portal_spain.json`, `data/raw/ministerio_cultura_arqueologico.json`, `data/processed/wikidata_ancient.geojson`, plus any other existing ancient sources
+  - Output: overwrite `data/processed/ancient_monuments.geojson`
+  - Acceptance: final count ≥ 400 features (existing ~100-150 + ~300 new from Wikidata)
+
+- [x] **10.3** Scrape GEIPAN public database for Pyrenean / Atlantic border region cases
+  - Model: Sonnet | Effort: medium
+  - GEIPAN is the French government's official UAP investigation body (CNES). Their case database is public.
+  - **Primary data source** — OpenData CSV download (most reliable, no scraping needed):
+    - `https://www.data.gouv.fr/fr/datasets/enquetes-du-geipan/` → download the CSV export
+    - Alternatively: `https://www.geipan.fr/les-cas/les-cas-en-base-de-donnees/` with pagination (HTML scrape fallback)
+  - **Filter criteria** — keep cases where the French department code is in the border-adjacent set:
+    ```python
+    BORDER_DEPTS = {
+        '64',  # Pyrénées-Atlantiques (borders Basque Country + Navarre)
+        '65',  # Hautes-Pyrénées (borders Aragon)
+        '31',  # Haute-Garonne (borders Aragon + Catalonia)
+        '09',  # Ariège (borders Catalonia)
+        '66',  # Pyrénées-Orientales (borders Catalonia)
+        '40',  # Landes (Basque coast, 80km from Spain)
+        '11',  # Aude (Mediterranean approach to Catalonia)
+    }
+    ```
+  - **Coordinate strategy**: GEIPAN cases may have commune-level location (French municipality name). Use Nominatim to geocode the French commune name, then **mirror** the case to the nearest Spanish equivalent location across the border (+/- 50km adjustment toward Spain). Tag with `"cross_border": true` in properties.
+  - **Category mapping** from GEIPAN classification codes:
+    - GEIPAN classe A/B (unexplained) → `ufo_sighting` (confidence: "medium")
+    - GEIPAN classe C (likely explained) → `ufo_sighting` (confidence: "low")
+    - GEIPAN classe D (explained) → skip
+    - Entity/CE-3 reports → `ufo_encounter`
+  - **ID format**: `UFO-FR-NNN` (distinct prefix to keep French origin clear)
+  - **Source**: `{"title": "GEIPAN case {id}", "url": "https://www.geipan.fr/les-cas/", "type": "government"}`
+  - Add tag `"geipan"`, `"french_border"`, `"pyrenees"` to all entries
+  - Output raw: `data/raw/geipan_border_cases.json`
+  - Output processed: `data/processed/geipan_border_cases.geojson`
+  - Acceptance: ≥20 unexplained/unclassified cases from the border departments
+  - Note: If the OpenData CSV is unavailable or stale, fall back to scraping the HTML case list at `https://www.geipan.fr/les-cas/les-cas-en-base-de-donnees/?page=N` — paginated at ~20 cases/page, ~780 total cases in the database
+
+- [x] **10.4** Add GEIPAN cases to paranormal merge pipeline and re-merge
+  - Model: Sonnet | Effort: low
+  - Add `("GEIPAN border cases", DATA_PROCESSED / "geipan_border_cases.geojson")` to `INPUT_FILES` in `scripts/merge_paranormal.py`
+  - Note: coordinates of GEIPAN entries are near (but inside) the Spain bbox — verify all pass `coords_in_spain()` check; if not, nudge coordinates inward by 0.1°
+  - Re-run: `python scripts/merge_paranormal.py`
+  - Acceptance: paranormal.geojson count increases by ≥15 (after deduplication)
+
+- [x] **10.5** Re-run ley line analysis with expanded datasets
+  - Model: **Opus** | Effort: **high**
+  - Run: `python scripts/analyze_alignments.py` (or equivalent)
+  - Both inputs are now significantly larger: ancient_monuments +300 sites, paranormal +15-30 French border cases
+  - Expected improvement: more ancient anchor points → tighter alignment bands → higher-scoring ley line candidates
+  - Pay particular attention to **Pyrenean alignments** — the new GEIPAN points may extend existing Spanish ley line candidates northward into France
+  - Update `data/analysis/ley_lines.geojson`
+  - Document top 5 new or improved candidates in `docs/ley_line_report.md`
+
+- [x] **10.6** Update documentation
+  - Model: Sonnet | Effort: low
+  - Add Wikidata and GEIPAN to `SOURCES.md` source manifest
+  - Update `README.md` counts (ancient monuments total, paranormal total, ley line candidates)
+  - Update this TODO.md progress summary
 
 ---
 
@@ -343,9 +485,7 @@
 
 - [ ] **W-HP13** Compile **psicofonias (EVP) recording locations** — Spain has a strong EVP research tradition. Known hotspots with documented recordings: Belchite, Cortijo Jurado, Castillo de Cardona, Hospital del Torax, Cementerio de Comillas. Could add location-specific EVP evidence metadata to existing haunted entries and discover new sites
 
-- [ ] **W-HP14** Scrape **GEIPAN** (French UFO office, geipan.fr) for Pyrenean border-region cases — France's official government UAP investigation body publishes a public database with coordinates. Filter for cases near the Spanish border (Pyrenees, Basque Country, Catalonia)
-  - URL: https://www.geipan.fr/
-  - Their database is structured and scrapable
+- [x] **W-HP14** ~~Scrape **GEIPAN**~~ → **Promoted to Phase 10 (tasks 10.3–10.4).** Full scraping strategy, department filter list, coordinate handling, and merge pipeline spec are defined there.
 
 - [ ] **W-HP15** Access **Spanish military UFO research beyond Air Force** — the Spanish Navy (Armada) also investigated USOs (Unidentified Submerged Objects) particularly around the Strait of Gibraltar and Canary Islands. Less well-documented than Air Force files but referenced in J.J. Benitez's publications
 
@@ -358,8 +498,7 @@
 
 ### Ancient Monuments Expansion
 
-- [ ] **W-A01** Query **Wikidata SPARQL endpoint** for all archaeological sites in Spain with coordinates — could yield 500+ new entries with structured metadata
-  - Query: `?item wdt:P17 wd:Q29; wdt:P31/wdt:P279* wd:Q839954; wdt:P625 ?coords`
+- [x] **W-A01** ~~Query **Wikidata SPARQL endpoint**~~ → **Promoted to Phase 10 (tasks 10.1–10.2).** Full SPARQL query set, type mapping, and merge script spec are defined there.
 - [ ] **W-A02** Scrape **Megalithic Portal** programmatically (500+ entries for Spain) — we have ~50 from manual compilation, this would 10x the megalithic layer
 - [ ] **W-A03** Add **Iberian Rock Art of the Mediterranean Arc** sites — UNESCO serial property with 758 sites across eastern Spain, mostly with published coordinates
 - [ ] **W-A04** Compile **Guanche aboriginal sites** in the Canary Islands — currently underrepresented with only 6 entries; at least 30-40 documented sites exist (Cueva Pintada, Cenobio de Valerón, Roque Bentayga, etc.)

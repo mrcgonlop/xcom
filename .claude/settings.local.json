@@ -3,7 +3,37 @@
     "allow": [
       "Bash(python scripts/analyze_alignments.py)",
       "Bash(python scripts/scrape_abandoned.py)",
-      "Bash(tasklist)"
+      "Bash(tasklist)",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(python scripts/scrape_expanded_paranormal.py)",
+      "Bash(python scripts/merge_paranormal.py)",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/paranormal.geojson''\\)\\); cats={}; [cats.__setitem__\\(f[''properties''][''category''], cats.get\\(f[''properties''][''category''],0\\)+1\\) for f in d[''features'']]; print\\(f''Total: {len\\(d[\"\"features\"\"]\\)}''\\); [print\\(f''  {k}: {v}''\\) for k,v in sorted\\(cats.items\\(\\)\\)]\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/paranormal.geojson'', encoding=''utf-8''\\)\\); cats={}; [cats.__setitem__\\(f[''properties''][''category''], cats.get\\(f[''properties''][''category''],0\\)+1\\) for f in d[''features'']]; print\\(f''Total: {len\\(d[\"\"features\"\"]\\)}''\\); [print\\(f''  {k}: {v}''\\) for k,v in sorted\\(cats.items\\(\\)\\)]\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/expanded_paranormal.geojson'', encoding=''utf-8''\\)\\); cats={}; [cats.__setitem__\\(f[''properties''][''category''], cats.get\\(f[''properties''][''category''],0\\)+1\\) for f in d[''features'']]; print\\(f''Total: {len\\(d[\"\"features\"\"]\\)}''\\); [print\\(f''  {k}: {v}''\\) for k,v in sorted\\(cats.items\\(\\)\\)]\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/paranormal.geojson'',''r'',encoding=''utf-8''\\)\\); print\\(f''Total features: {len\\(d[\"\"features\"\"]\\)}''\\); cats={}; sources_used=set\\(\\); [cats.update\\({f[''properties''].get\\(''category'',''unknown''\\): cats.get\\(f[''properties''].get\\(''category'',''unknown''\\),0\\)+1}\\) for f in d[''features'']]; print\\(''Categories:''\\); [print\\(f''  {k}: {v}''\\) for k,v in sorted\\(cats.items\\(\\), key=lambda x:-x[1]\\)]\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/expanded_paranormal.geojson'',''r'',encoding=''utf-8''\\)\\); print\\(f''Total features: {len\\(d[\"\"features\"\"]\\)}''\\); cats={}; [cats.update\\({f[''properties''].get\\(''category'',''unknown''\\): cats.get\\(f[''properties''].get\\(''category'',''unknown''\\),0\\)+1}\\) for f in d[''features'']]; print\\(''Categories:''\\); [print\\(f''  {k}: {v}''\\) for k,v in sorted\\(cats.items\\(\\), key=lambda x:-x[1]\\)]\")",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:ufologie.patrickgross.org)",
+      "WebFetch(domain:www.anomalia.org)",
+      "WebFetch(domain:www.fundacionanomalia.org)",
+      "WebFetch(domain:nuforc.org)",
+      "WebFetch(domain:es.wikipedia.org)",
+      "WebFetch(domain:www.bibliotecavirtualdefensa.es)",
+      "WebFetch(domain:archive.org)",
+      "Bash(python -c \":*)",
+      "WebFetch(domain:www.atlasobscura.com)",
+      "Bash(python scripts/scrape_additional_paranormal.py)",
+      "Bash(conda run:*)",
+      "Bash(source ~/anaconda3/etc/profile.d/conda.sh)",
+      "Bash(source ~/miniconda3/etc/profile.d/conda.sh)",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''data/processed/ancient_monuments.geojson'',encoding=''utf-8''\\)\\); print\\(''Ancient monuments:'', len\\(d[''features'']\\)\\)\")",
+      "Bash(python scripts/scrape_wikidata_ancient.py)",
+      "Bash(where python:*)",
+      "Bash(pip list:*)",
+      "Bash(python -m pip install geopy sparqlwrapper geopandas shapely scipy)",
+      "Bash(python -u scripts/scrape_wikidata_ancient.py)",
+      "Bash(python -u scripts/merge_ancient.py)",
+      "Bash(python -u scripts/scrape_geipan.py)"
     ]
   }
 }

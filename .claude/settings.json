@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -u scripts/merge_paranormal.py)",
+      "Bash(python -u scripts/analyze_alignments.py)",
+      "Bash(python -c \":*)"
+    ]
+  }
+}
