@@ -3,7 +3,9 @@
     "allow": [
       "Bash(python -u scripts/merge_paranormal.py)",
       "Bash(python -u scripts/analyze_alignments.py)",
-      "Bash(python -c \":*)"
+      "Bash(python -c \":*)",
+      "Bash(python -u scripts/export_single_html.py)",
+      "Bash(python scripts/export_single_html.py)"
     ]
   }
 }
